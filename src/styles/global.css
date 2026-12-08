@@ -1,0 +1,175 @@
+@import "tailwindcss";
+@import "@fontsource-variable/montserrat/wght.css";
+@import "@fontsource-variable/montserrat/wght-italic.css";
+
+@theme {
+  --color-bg: #101820;
+  --color-bg-deep: #101820;
+  --color-band: #171d29;
+  --color-surface: #203141;
+  --color-surface-hover: #2a3f53;
+  --color-border: #34485b;
+  --color-accent: #0fa385;
+  --color-accent-hover: #0c8a70;
+  --color-ink: #ffffff;
+  --color-ink-muted: #e5e5e5;
+  --color-ink-subtle: #bac2ca;
+
+  --font-sans: "Montserrat Variable", "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: var(--font-sans);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: #ffffff;
+  }
+}
+
+@layer components {
+  /* 内页正文为白底：覆盖同名 token，积木组件无需各写一套浅色样式 */
+  .theme-light {
+    --color-bg: #ffffff;
+    --color-bg-deep: #f6f6f6;
+    --color-surface: #ffffff;
+    --color-surface-hover: #f1f1f1;
+    --color-border: #e3e3e3;
+    --color-ink: #111111;
+    --color-ink-muted: #444444;
+    --color-ink-subtle: #666666;
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+  }
+
+  .site-container {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: 1rem;
+  }
+
+  .eyebrow {
+    display: block;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+    line-height: 1.45;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+
+  .title-bar {
+    display: block;
+    width: 50px;
+    height: 6px;
+    margin-top: 0.5rem;
+    border-radius: 3px;
+    background-color: #ffffff;
+  }
+
+  .section-copy {
+    font-size: 0.875rem;
+    line-height: 1.65;
+    color: var(--color-ink-muted);
+  }
+
+  .section-link {
+    display: inline-block;
+    font-size: 1.0625rem;
+    line-height: 1.4;
+    font-weight: 600;
+    color: var(--color-ink);
+    transition: color 0.2s;
+  }
+
+  .section-link:hover {
+    color: var(--color-accent);
+  }
+
+  .sticker-text {
+    font-style: italic;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #ffffff;
+    -webkit-text-stroke: 6px #14181d;
+    paint-order: stroke fill;
+  }
+
+  @media (min-width: 64rem) {
+    .site-container {
+      padding-inline: 59px;
+    }
+
+    .eyebrow {
+      font-size: 1.145rem;
+    }
+
+    .section-title {
+      font-size: 2.8rem;
+      line-height: 1.36;
+    }
+
+    .title-bar {
+      width: 82px;
+    }
+
+    .section-copy {
+      font-size: 0.93rem;
+    }
+
+    .section-link {
+      font-size: 1.415rem;
+    }
+  }
+}
+
+@keyframes marquee-left {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 40s linear infinite;
+}
+
+.marquee-track:hover .animate-marquee-left {
+  animation-play-state: paused;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left {
+    animation: none;
+  }
+}

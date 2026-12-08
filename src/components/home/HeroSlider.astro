@@ -1,0 +1,111 @@
+---
+import { Image } from 'astro:assets';
+import { HERO_SLIDES } from '@/data/homeData';
+---
+
+<section
+  id="hero-slider"
+  aria-label="Featured manufacturing capabilities"
+  class="relative overflow-hidden bg-bg"
+>
+  <div class="site-container relative">
+    {
+      HERO_SLIDES.map((slide, index) => (
+        <div
+          data-hero-slide={index}
+          inert={index !== 0}
+          class:list={[
+            'grid items-center gap-x-[39px] gap-y-6 pt-4 transition-opacity duration-700 lg:grid-cols-2 lg:pt-0',
+            index === 0 ? 'relative opacity-100' : 'absolute inset-x-4 top-0 opacity-0 lg:inset-x-[59px]',
+          ]}
+        >
+          <div class="min-h-[160px] lg:min-h-0">
+            <span class="eyebrow">{slide.eyebrow}</span>
+            {index === 0 ? (
+              <h1 class="section-title">{slide.title}</h1>
+            ) : (
+              <h2 class="section-title">{slide.title}</h2>
+            )}
+            <a
+              href={slide.cta.href}
+              class="mt-4 inline-block rounded-[10px] bg-accent px-5 py-2.5 text-[15px] text-white uppercase transition-colors hover:bg-accent-hover lg:mt-8 lg:px-9 lg:text-lg"
+            >
+              {slide.cta.label}
+            </a>
+          </div>
+
+          <Image
+            src={slide.image}
+            alt={slide.imageAlt}
+            widths={[640, 1024, 1320]}
+            sizes="(min-width: 1024px) 46vw, 92vw"
+            class="aspect-[661/535] w-full object-cover object-top"
+            loading={index === 0 ? 'eager' : 'lazy'}
+          />
+        </div>
+      ))
+    }
+
+    <div class="flex h-[58px] items-center justify-center gap-2">
+      {
+        HERO_SLIDES.map((slide, index) => (
+          <button
+            type="button"
+            data-hero-dot={index}
+            aria-label={`Go to slide ${index + 1}: ${slide.title}`}
+            aria-current={index === 0 ? 'true' : 'false'}
+            class="h-2.5 w-[60px] cursor-pointer rounded-full bg-white transition-all aria-[current=true]:w-[30px] aria-[current=true]:bg-accent"
+          />
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<script>
+  const sliderRoot = document.getElementById('hero-slider');
+  const slides = Array.from(document.querySelectorAll<HTMLElement>('[data-hero-slide]'));
+  const dots = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-hero-dot]'));
+  const activeClasses = ['relative', 'opacity-100'];
+  const inactiveClasses = ['absolute', 'inset-x-4', 'top-0', 'opacity-0', 'lg:inset-x-[59px]'];
+
+  let activeIndex = 0;
+  let timerId: number | undefined;
+
+  function showSlide(targetIndex: number): void {
+    if (slides.length === 0) return;
+    activeIndex = (targetIndex + slides.length) % slides.length;
+
+    slides.forEach((slide, idx) => {
+      const isCurrent = idx === activeIndex;
+      slide.inert = !isCurrent;
+      slide.classList.remove(...(isCurrent ? inactiveClasses : activeClasses));
+      slide.classList.add(...(isCurrent ? activeClasses : inactiveClasses));
+    });
+
+    dots.forEach((dot, idx) => {
+      dot.setAttribute('aria-current', idx === activeIndex ? 'true' : 'false');
+    });
+  }
+
+  function stopAutoPlay(): void {
+    window.clearInterval(timerId);
+  }
+
+  function startAutoPlay(): void {
+    stopAutoPlay();
+    timerId = window.setInterval(() => showSlide(activeIndex + 1), 6500);
+  }
+
+  dots.forEach((dot, idx) => {
+    dot.addEventListener('click', () => {
+      showSlide(idx);
+      startAutoPlay();
+    });
+  });
+
+  sliderRoot?.addEventListener('mouseenter', stopAutoPlay);
+  sliderRoot?.addEventListener('mouseleave', startAutoPlay);
+
+  startAutoPlay();
+</script>

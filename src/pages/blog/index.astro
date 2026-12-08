@@ -1,0 +1,141 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/blocks/PageHero.astro';
+import { NEWS_CATEGORIES, getNewsCategoryById } from '@/data/categories';
+
+const allPosts = (await getCollection('news', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf(),
+);
+
+function formatDate(date: Date): string {
+  return date.toISOString().slice(0, 10);
+}
+---
+
+<BaseLayout
+  title="News & Sourcing Blog"
+  description="Factory updates, seasonal fabric releases, customer sourcing visits, and trade show announcements from Handsome Fashion."
+>
+  <PageHero
+    sectionLabel="News"
+    title="News & Manufacturing Insights"
+    subtitle="Updates from our fabric R&D lab, production workshop milestones, client visits, and international apparel sourcing events."
+    crumbs={[{ label: 'Blog' }]}
+  />
+
+  <section class="site-container py-12 lg:py-16">
+      <div class="mb-8 flex flex-wrap justify-center gap-x-8 gap-y-3 border-b border-border pb-5" role="group" aria-label="Filter news by category">
+        <button
+          type="button"
+          data-blog-filter="all"
+          aria-pressed="true"
+          class="cursor-pointer text-[15px] text-ink-muted transition-colors hover:text-accent aria-pressed:font-semibold aria-pressed:text-accent"
+        >
+          All Dispatches ({allPosts.length})
+        </button>
+        {
+          NEWS_CATEGORIES.map((cat) => {
+            const count = allPosts.filter((post) => post.data.category === cat.id).length;
+            return (
+              <button
+                type="button"
+                data-blog-filter={cat.id}
+                aria-pressed="false"
+                class="cursor-pointer text-[15px] text-ink-muted transition-colors hover:text-accent aria-pressed:font-semibold aria-pressed:text-accent"
+              >
+                {cat.name} ({count})
+              </button>
+            );
+          })
+        }
+      </div>
+    <div class="grid gap-6 md:grid-cols-2">
+      {
+        allPosts.map((post) => {
+          const catMeta = getNewsCategoryById(post.data.category);
+          const href = `/blog/${post.id}/`;
+          return (
+            <article
+              data-blog-item
+              data-category={post.data.category}
+              class="flex flex-col overflow-hidden rounded border border-border bg-surface transition-colors hover:border-accent/50"
+            >
+              <a href={href} class="group block overflow-hidden bg-bg-deep">
+                <Image
+                  src={post.data.coverImage}
+                  alt={post.data.title}
+                  class="aspect-16/9 w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                />
+              </a>
+
+              <div class="flex flex-1 flex-col justify-between p-6">
+                <div>
+                  <div class="flex items-center gap-3 text-xs text-ink-subtle">
+                    {catMeta && (
+                      <span class="rounded border border-accent/40 bg-accent/10 px-2 py-0.5 font-semibold text-accent">
+                        {catMeta.name}
+                      </span>
+                    )}
+                    <time datetime={post.data.publishDate.toISOString()}>
+                      {formatDate(post.data.publishDate)}
+                    </time>
+                  </div>
+
+                  <h2 class="mt-3 font-display text-2xl font-semibold text-ink">
+                    <a href={href} class="transition-colors hover:text-accent">
+                      {post.data.title}
+                    </a>
+                  </h2>
+                  <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+                    {post.data.summary}
+                  </p>
+                </div>
+
+                <div class="mt-5 border-t border-border pt-4">
+                  <a
+                    href={href}
+                    class="inline-flex items-center gap-2 text-xs font-bold tracking-wider text-accent uppercase hover:text-accent-hover"
+                  >
+                    <span>Read Full Article</span>
+                    <span aria-hidden="true">&rarr;</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          );
+        })
+      }
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const filterBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-blog-filter]'));
+  const blogItems = Array.from(document.querySelectorAll<HTMLElement>('[data-blog-item]'));
+
+  function applyFilter(targetCat: string): void {
+    filterBtns.forEach((btn) => {
+      btn.setAttribute('aria-pressed', btn.dataset.blogFilter === targetCat ? 'true' : 'false');
+    });
+    blogItems.forEach((item) => {
+      item.classList.toggle('hidden', targetCat !== 'all' && item.dataset.category !== targetCat);
+    });
+  }
+
+  // 首页分类卡片通过 /blog/#<category> 进入对应筛选
+  function applyHashFilter(): void {
+    const category = window.location.hash.slice(1);
+    if (filterBtns.some((btn) => btn.dataset.blogFilter === category)) applyFilter(category);
+  }
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (btn.dataset.blogFilter) applyFilter(btn.dataset.blogFilter);
+    });
+  });
+
+  window.addEventListener('hashchange', applyHashFilter);
+  applyHashFilter();
+</script>

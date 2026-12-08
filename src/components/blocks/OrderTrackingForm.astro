@@ -1,0 +1,14 @@
+---
+import InquiryForm from '@/components/forms/InquiryForm.astro';
+
+export interface Props {
+  title: string;
+  subtitle?: string;
+}
+
+const { title, subtitle } = Astro.props;
+---
+
+<section>
+  <InquiryForm mode="tracking" title={title} subtitle={subtitle} />
+</section>

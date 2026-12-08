@@ -1,0 +1,85 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+export interface Props {
+  images: ImageMetadata[];
+  title: string;
+}
+
+const { images, title } = Astro.props;
+const primaryImage = images[0];
+---
+
+<div data-gallery-root class="space-y-3">
+  <div class="overflow-hidden rounded border border-border bg-bg-deep">
+    <Image
+      src={primaryImage}
+      alt={title}
+      data-gallery-main
+      class="aspect-4/5 w-full object-cover object-top"
+      loading="eager"
+    />
+  </div>
+
+  {
+    images.length > 1 && (
+      <div class="grid grid-cols-4 gap-3">
+        {images.map((img, index) => (
+          <button
+            type="button"
+            data-gallery-thumb={index}
+            data-gallery-src={img.src}
+            data-gallery-alt={`${title} view ${index + 1}`}
+            aria-label={`View image ${index + 1} of ${title}`}
+            aria-current={index === 0 ? 'true' : 'false'}
+            class:list={[
+              'cursor-pointer overflow-hidden rounded border bg-bg-deep transition-all',
+              index === 0
+                ? 'border-accent ring-1 ring-accent'
+                : 'border-border opacity-75 hover:border-ink-subtle hover:opacity-100',
+            ]}
+          >
+            <Image
+              src={img}
+              alt={`${title} thumbnail ${index + 1}`}
+              class="aspect-4/5 w-full object-cover object-top"
+            />
+          </button>
+        ))}
+      </div>
+    )
+  }
+</div>
+
+<script>
+  const galleries = Array.from(document.querySelectorAll<HTMLElement>('[data-gallery-root]'));
+
+  galleries.forEach((root) => {
+    const mainImg = root.querySelector<HTMLImageElement>('[data-gallery-main]');
+    const thumbs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-gallery-thumb]'));
+
+    thumbs.forEach((thumb) => {
+      thumb.addEventListener('click', () => {
+        const nextSrc = thumb.dataset.gallerySrc;
+        const nextAlt = thumb.dataset.galleryAlt;
+        if (!mainImg || !nextSrc) return;
+
+        mainImg.src = nextSrc;
+        if (nextAlt) mainImg.alt = nextAlt;
+
+        thumbs.forEach((btn) => {
+          const isCurrent = btn === thumb;
+          btn.setAttribute('aria-current', isCurrent ? 'true' : 'false');
+          if (isCurrent) {
+            btn.classList.remove('border-border', 'opacity-75');
+            btn.classList.add('border-accent', 'ring-1', 'ring-accent');
+          } else {
+            btn.classList.remove('border-accent', 'ring-1', 'ring-accent');
+            btn.classList.add('border-border', 'opacity-75');
+          }
+        });
+      });
+    });
+  });
+</script>

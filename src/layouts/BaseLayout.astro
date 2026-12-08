@@ -1,0 +1,71 @@
+---
+import '@/styles/global.css';
+import { SITE_CONFIG } from '@/data/site';
+import Navbar from '@/components/global/Navbar.astro';
+import Footer from '@/components/global/Footer.astro';
+import FloatingBar from '@/components/global/FloatingBar.astro';
+import CookieBanner from '@/components/global/CookieBanner.astro';
+
+export interface Props {
+  title?: string;
+  description?: string;
+  canonicalPath?: string;
+  ogImage?: string;
+  noIndex?: boolean;
+  /** 正文底色：首页为深色，内页为白底 */
+  theme?: 'light' | 'dark';
+}
+
+const {
+  title,
+  description = SITE_CONFIG.seo.defaultDescription,
+  canonicalPath,
+  ogImage,
+  noIndex = false,
+  theme = 'light',
+} = Astro.props;
+
+const resolvedTitle = title
+  ? `${title}${SITE_CONFIG.seo.titleSuffix}`
+  : SITE_CONFIG.seo.defaultTitle;
+
+const siteBase = Astro.site ?? new URL(Astro.url.origin);
+const canonicalUrl = new URL(canonicalPath ?? Astro.url.pathname, siteBase).toString();
+const resolvedOgImage = ogImage ? new URL(ogImage, siteBase).toString() : undefined;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{resolvedTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    {noIndex && <meta name="robots" content="noindex, nofollow" />}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_CONFIG.brandName} />
+    <meta property="og:title" content={resolvedTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    {resolvedOgImage && <meta property="og:image" content={resolvedOgImage} />}
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={resolvedTitle} />
+    <meta name="twitter:description" content={description} />
+    {resolvedOgImage && <meta name="twitter:image" content={resolvedOgImage} />}
+
+    <slot name="head" />
+  </head>
+  <body class="flex min-h-screen flex-col bg-bg text-ink">
+    <Navbar />
+    <main class:list={['flex-1', theme === 'light' && 'theme-light']}>
+      <slot />
+    </main>
+    <Footer />
+    <FloatingBar />
+    <CookieBanner />
+  </body>
+</html>

@@ -1,0 +1,49 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import WishlistButton from './WishlistButton.astro';
+
+export interface Props {
+  slug: string;
+  sku: string;
+  title: string;
+  category: string;
+  moq: string;
+  fabric: string;
+  craft: string;
+  image: ImageMetadata;
+}
+
+const { slug, sku, title, category, moq, fabric, craft, image } = Astro.props;
+const href = `/products/${slug}/`;
+---
+
+<article class="group relative">
+  <a href={href} class="block overflow-hidden bg-bg-deep">
+    <Image
+      src={image}
+      alt={title}
+      widths={[320, 640]}
+      sizes="(min-width: 1280px) 20vw, 45vw"
+      class="aspect-square w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+    />
+  </a>
+  <div class="absolute top-2 right-2">
+    <WishlistButton
+      slug={slug}
+      sku={sku}
+      title={title}
+      category={category}
+      moq={moq}
+      image={image.src}
+      variant="icon"
+    />
+  </div>
+  <h3 class="mt-4 line-clamp-2 text-[15px] leading-snug font-medium text-ink">
+    <a href={href} class="transition-colors hover:text-accent">{title}</a>
+  </h3>
+  <p class="mt-1 line-clamp-2 text-xs leading-relaxed text-ink-subtle">
+    {fabric} &bull; {craft}
+  </p>
+  <p class="mt-1 text-xs text-ink-subtle">MOQ: {moq}</p>
+</article>

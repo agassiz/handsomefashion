@@ -1,0 +1,167 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CategorySidebar from '@/components/product/CategorySidebar.astro';
+import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
+import ProductCard from '@/components/product/ProductCard.astro';
+import { PRODUCT_CATEGORIES } from '@/data/categories';
+
+const allProducts = (await getCollection('products', ({ data }) => !data.draft)).sort(
+  (a, b) => a.data.order - b.data.order,
+);
+---
+
+<BaseLayout
+  title="Custom Streetwear Catalog"
+  description="Browse heavyweight hoodies, boxy graphic tees, women's cropped silhouettes, youth track sets, and sports jerseys ready for custom OEM/ODM manufacturing."
+>
+  <Breadcrumb crumbs={[{ label: 'Products' }]} />
+
+  <section class="site-container grid gap-8 py-8 lg:grid-cols-[300px_1fr] lg:gap-[30px] lg:py-10">
+    <CategorySidebar />
+
+    <div>
+      <h1 class="text-2xl font-bold text-ink lg:text-[27px]">Custom Streetwear Products</h1>
+      <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+        Explore proven cut-and-sew blocks ready for your custom Pantone colors, wash finishes, graphics, and private-label trims.
+      </p>
+      <div class="mt-4 flex flex-col justify-between gap-3 bg-surface-hover px-3 py-2.5 lg:flex-row lg:items-center">
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-2" role="group" aria-label="Filter products by category">
+          <button
+            type="button"
+            data-product-filter="all"
+            aria-pressed="true"
+            class="cursor-pointer text-sm text-ink-muted transition-colors hover:text-accent aria-pressed:font-semibold aria-pressed:text-accent"
+          >
+            All ({allProducts.length})
+          </button>
+          {
+            PRODUCT_CATEGORIES.map((cat) => {
+              const count = allProducts.filter((p) => p.data.category === cat.id).length;
+              return (
+                <button
+                  type="button"
+                  data-product-filter={cat.id}
+                  aria-pressed="false"
+                  class="cursor-pointer text-sm text-ink-muted transition-colors hover:text-accent aria-pressed:font-semibold aria-pressed:text-accent"
+                >
+                  {cat.shortName} ({count})
+                </button>
+              );
+            })
+          }
+        </div>
+
+        <div class="w-full lg:w-72">
+          <label class="sr-only" for="product-search-input">Search products</label>
+          <input
+            id="product-search-input"
+            type="search"
+            placeholder="Search SKU, fabric, or style..."
+            class="w-full border border-border bg-surface px-3 py-2 text-sm text-ink placeholder:text-ink-subtle focus:border-accent focus:outline-none"
+          />
+        </div>
+      </div>
+    <div id="product-grid" class="mt-6 grid grid-cols-2 gap-x-5 gap-y-8 xl:grid-cols-4">
+      {
+        allProducts.map((product) => (
+          <div
+            data-product-item
+            data-category={product.data.category}
+            data-search={`${product.data.title} ${product.data.sku} ${product.data.fabric} ${product.data.craft}`.toLowerCase()}
+          >
+            <ProductCard
+              slug={product.id}
+              sku={product.data.sku}
+              title={product.data.title}
+              category={product.data.category}
+              moq={product.data.moq}
+              fabric={product.data.fabric}
+              craft={product.data.craft}
+              image={product.data.images[0]}
+            />
+          </div>
+        ))
+      }
+    </div>
+
+    <div
+      id="products-empty-state"
+      class="mt-6 hidden rounded border border-dashed border-border bg-surface/50 p-12 text-center"
+    >
+      <h2 class="font-display text-2xl font-semibold text-ink">
+        No Matching Silhouettes Found
+      </h2>
+      <p class="mt-2 text-sm text-ink-muted">
+        Try clearing your keyword search or switching back to all product categories.
+      </p>
+      <button
+        id="products-reset-btn"
+        type="button"
+        class="mt-5 cursor-pointer rounded-lg bg-accent px-5 py-2.5 text-xs font-bold tracking-wider text-white uppercase hover:bg-accent-hover"
+      >
+        Reset Filters
+      </button>
+    </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const filterBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-product-filter]'));
+  const items = Array.from(document.querySelectorAll<HTMLElement>('[data-product-item]'));
+  const searchInput = document.getElementById('product-search-input') as HTMLInputElement | null;
+  const emptyState = document.getElementById('products-empty-state');
+  const resetBtn = document.getElementById('products-reset-btn');
+
+  let activeCategory = 'all';
+
+  function applyFilters(): void {
+    const query = (searchInput?.value ?? '').trim().toLowerCase();
+    let visibleCount = 0;
+
+    items.forEach((item) => {
+      const cat = item.dataset.category ?? '';
+      const text = item.dataset.search ?? '';
+      const matchesCategory = activeCategory === 'all' || cat === activeCategory;
+      const matchesSearch = !query || text.includes(query);
+
+      if (matchesCategory && matchesSearch) {
+        item.classList.remove('hidden');
+        visibleCount += 1;
+      } else {
+        item.classList.add('hidden');
+      }
+    });
+
+    if (emptyState) {
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+      }
+    }
+  }
+
+  function setCategory(nextCategory: string): void {
+    activeCategory = nextCategory;
+    filterBtns.forEach((btn) => {
+      btn.setAttribute('aria-pressed', btn.dataset.productFilter === nextCategory ? 'true' : 'false');
+    });
+    applyFilters();
+  }
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cat = btn.dataset.productFilter;
+      if (cat) setCategory(cat);
+    });
+  });
+
+  searchInput?.addEventListener('input', applyFilters);
+
+  resetBtn?.addEventListener('click', () => {
+    if (searchInput) searchInput.value = '';
+    setCategory('all');
+  });
+</script>

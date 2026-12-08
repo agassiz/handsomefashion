@@ -1,0 +1,78 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/blocks/PageHero.astro';
+import InquiryForm from '@/components/forms/InquiryForm.astro';
+import { SITE_CONFIG } from '@/data/site';
+---
+
+<BaseLayout
+  title="Contact & Custom Inquiry"
+  description="Submit your custom streetwear tech pack, sample request, or private-label manufacturing inquiry to Handsome Fashion."
+>
+  <PageHero
+    sectionLabel="Tell us, we'll make it"
+    title="Contact & Custom Inquiry"
+    subtitle="Share your garment silhouettes, estimated quantities, and wash or print requirements. Our merchandising desk replies within 24 business hours."
+    crumbs={[{ label: 'Contact' }]}
+  />
+
+  <section class="site-container py-12 lg:py-16">
+    <div class="grid gap-10 lg:grid-cols-12">
+      <!-- Left Info -->
+      <div class="space-y-6 lg:col-span-5">
+        <div class="rounded border border-border bg-surface p-6 sm:p-8">
+          <h2 class="font-display text-xl font-semibold text-ink">
+            Direct Factory Channels
+          </h2>
+          <dl class="mt-5 space-y-4 text-sm">
+            <div>
+              <dt class="text-xs tracking-wider text-ink-subtle uppercase">Sales Email</dt>
+              <dd class="mt-1 font-medium text-ink">
+                <a href={`mailto:${SITE_CONFIG.email}`} class="hover:text-accent">
+                  {SITE_CONFIG.email}
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt class="text-xs tracking-wider text-ink-subtle uppercase">WhatsApp Direct</dt>
+              <dd class="mt-1 font-medium text-accent">
+                <a href={SITE_CONFIG.whatsappHref} target="_blank" rel="noopener noreferrer">
+                  {SITE_CONFIG.whatsapp}
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt class="text-xs tracking-wider text-ink-subtle uppercase">Phone</dt>
+              <dd class="mt-1 text-ink">{SITE_CONFIG.phone}</dd>
+            </div>
+            <div>
+              <dt class="text-xs tracking-wider text-ink-subtle uppercase">Workshop Address</dt>
+              <dd class="mt-1 text-ink-muted">{SITE_CONFIG.address}</dd>
+            </div>
+            <div>
+              <dt class="text-xs tracking-wider text-ink-subtle uppercase">Business Hours</dt>
+              <dd class="mt-1 text-ink-muted">{SITE_CONFIG.workingHours}</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="rounded border border-border bg-bg-deep p-6 sm:p-8">
+          <h2 class="font-display text-lg font-semibold text-ink">
+            4-Step Sampling Process
+          </h2>
+          <ol class="mt-4 space-y-3 text-xs leading-relaxed text-ink-muted">
+            <li><strong class="text-accent">01. Brief &amp; Tech Pack:</strong> Send sketches, reference images, or BOM sheets.</li>
+            <li><strong class="text-accent">02. Quote &amp; Swatches:</strong> Receive itemized tiered costing and fabric options within 24h.</li>
+            <li><strong class="text-accent">03. Proto Sample:</strong> Physical sample crafted in 7–10 working days for fit &amp; craft sign-off.</li>
+            <li><strong class="text-accent">04. Bulk &amp; Delivery:</strong> 18–25 day production with AQL 2.5 QC and DDP/FOB dispatch.</li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Right Form -->
+      <div class="lg:col-span-7">
+        <InquiryForm mode="contact" />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

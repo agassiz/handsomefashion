@@ -1,0 +1,59 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+export interface CertificateItem {
+  name: string;
+  issuer: string;
+  code?: string;
+  description: string;
+  image?: ImageMetadata;
+}
+
+export interface Props {
+  title: string;
+  subtitle?: string;
+  items: CertificateItem[];
+}
+
+const { title, subtitle, items } = Astro.props;
+---
+
+<section class="space-y-6">
+  <div>
+    <h2 class="font-display text-2xl font-semibold text-ink sm:text-3xl">
+      {title}
+    </h2>
+    {subtitle && <p class="mt-2 max-w-3xl text-sm text-ink-muted">{subtitle}</p>}
+  </div>
+
+  <div class="grid gap-5 sm:grid-cols-2">
+    {
+      items.map((item) => (
+        <article class="rounded border border-border bg-surface p-6">
+          {item.image && (
+            <div class="mb-4 overflow-hidden rounded border border-border bg-bg-deep">
+              <Image src={item.image} alt={item.name} class="aspect-4/3 w-full object-cover" />
+            </div>
+          )}
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-bold tracking-wider text-accent uppercase">
+              {item.issuer}
+            </span>
+            {item.code && (
+              <span class="rounded border border-border bg-bg-deep px-2 py-0.5 font-mono text-[11px] text-ink-muted">
+                {item.code}
+              </span>
+            )}
+          </div>
+          <h3 class="mt-2 font-display text-xl font-semibold text-ink">
+            {item.name}
+          </h3>
+          <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+            {item.description}
+          </p>
+        </article>
+      ))
+    }
+  </div>
+</section>

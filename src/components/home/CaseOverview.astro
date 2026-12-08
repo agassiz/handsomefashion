@@ -1,0 +1,37 @@
+---
+import { Image } from 'astro:assets';
+import { CASE_OVERVIEW } from '@/data/homeData';
+import SectionHeading from './SectionHeading.astro';
+---
+
+<section class="bg-surface pt-6 pb-12 lg:pb-[76px]">
+  <div class="site-container">
+    <SectionHeading eyebrow={CASE_OVERVIEW.eyebrow} title={CASE_OVERVIEW.title} />
+
+    <div class="mt-8 grid gap-7 px-3 md:grid-cols-3 lg:mt-12 lg:gap-[42px] lg:px-5">
+      {
+        CASE_OVERVIEW.items.map((item) => (
+          <a href={item.href} class="group relative block overflow-hidden">
+            <Image
+              src={item.image}
+              alt={item.imageAlt}
+              widths={[400, 800]}
+              sizes="(min-width: 768px) 30vw, 90vw"
+              class="aspect-square w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <span class="absolute top-1/2 left-[3%] -translate-y-1/2">
+              <span class="sticker-text block text-[34px] leading-[1.15] md:text-[22px] lg:text-[32px] xl:text-[38px]">
+                {item.headline}
+              </span>
+              {item.lines.map((line) => (
+                <span class="sticker-text block text-[17px] leading-[1.4] md:text-xs lg:text-base xl:text-lg">
+                  {line}
+                </span>
+              ))}
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

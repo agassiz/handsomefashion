@@ -1,0 +1,81 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import { NEWS_CATEGORIES } from '@/data/categories';
+import { MISSION } from '@/data/homeData';
+import SectionHeading from './SectionHeading.astro';
+
+const posts = (await getCollection('news', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf(),
+);
+
+// 每个分类取最新一篇的封面；没有文章的分类不展示
+const newsCards = NEWS_CATEGORIES.flatMap((category) => {
+  const latest = posts.find((post) => post.data.category === category.id);
+  return latest ? [{ category, cover: latest.data.coverImage }] : [];
+});
+---
+
+<section class="relative isolate overflow-hidden bg-bg">
+  <Image
+    src={MISSION.image}
+    alt=""
+    widths={[640, 1280, 1536]}
+    sizes="100vw"
+    class="absolute inset-0 -z-20 h-full w-full object-cover"
+  />
+  <div class="absolute inset-0 -z-10 bg-[#222b33]/90"></div>
+
+  <div class="site-container py-14 text-center lg:py-[97px]">
+    <SectionHeading eyebrow={MISSION.eyebrow} title={MISSION.title} centered />
+    <p class="section-copy mx-auto mt-6 max-w-[1060px]">{MISSION.body}</p>
+    <a href={MISSION.cta.href} class="section-link mt-5 lg:mt-9">{MISSION.cta.label}</a>
+  </div>
+</section>
+
+<section aria-label="News categories" class="bg-bg py-7 lg:py-12">
+  <div class="site-container">
+    <div
+      id="news-track"
+      class="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto"
+    >
+      {
+        newsCards.map(({ category, cover }) => (
+          <a
+            href={`/blog/#${category.id}`}
+            class="group w-full shrink-0 snap-start text-white sm:w-[calc((100%-1.25rem)/2)] lg:w-[calc((100%-2.5rem)/3)]"
+          >
+            <span class="block overflow-hidden rounded-[5px]">
+              <Image
+                src={cover}
+                alt=""
+                widths={[480, 860]}
+                sizes="(min-width: 1024px) 30vw, 90vw"
+                class="aspect-4/3 w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+              />
+            </span>
+            <span class="block pt-4 text-center text-[15px] uppercase transition-colors group-hover:text-accent lg:text-lg">
+              {category.name}
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<script>
+  const track = document.getElementById('news-track');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (track && !reduceMotion) {
+    window.setInterval(() => {
+      if (track.matches(':hover, :focus-within')) return;
+      const card = track.firstElementChild;
+      if (!card) return;
+      const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      const step = card.getBoundingClientRect().width + 20;
+      track.scrollTo({ left: atEnd ? 0 : track.scrollLeft + step, behavior: 'smooth' });
+    }, 4500);
+  }
+</script>

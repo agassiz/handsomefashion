@@ -1,0 +1,171 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/blocks/PageHero.astro';
+import InquiryForm from '@/components/forms/InquiryForm.astro';
+---
+
+<BaseLayout
+  title="My Custom Wishlist"
+  description="Review your selected streetwear silhouettes, adjust estimated order quantities, and submit a combined custom manufacturing inquiry."
+>
+  <PageHero
+    sectionLabel="Saved Styles"
+    title="My Custom Wishlist"
+    subtitle="Adjust estimated unit quantities for each saved silhouette below and submit a single consolidated quote request."
+    crumbs={[{ label: 'Wishlist' }]}
+  />
+
+  <section class="site-container py-12 lg:py-16">
+    <div class="grid gap-10 lg:grid-cols-12">
+      <!-- Saved Items -->
+      <div class="space-y-4 lg:col-span-6">
+        <div class="flex items-center justify-between border-b border-border pb-3">
+          <h2 class="font-display text-xl font-semibold text-ink">
+            Selected Silhouettes (<span id="wishlist-total-items">0</span>)
+          </h2>
+          <button
+            id="wishlist-clear-btn"
+            type="button"
+            class="hidden cursor-pointer text-xs font-semibold text-ink-subtle transition-colors hover:text-red-600"
+          >
+            Clear All
+          </button>
+        </div>
+
+        <div id="wishlist-items-list" class="space-y-3"></div>
+
+        <div
+          id="wishlist-empty-state"
+          class="hidden rounded border border-dashed border-border bg-surface/50 p-10 text-center"
+        >
+          <h3 class="font-display text-xl font-semibold text-ink">
+            Your Wishlist Is Empty
+          </h3>
+          <p class="mt-2 text-sm text-ink-muted">
+            Browse our catalog and add hoodies, tees, or jerseys to build a combined quote request.
+          </p>
+          <a
+            href="/products/"
+            class="mt-5 inline-flex rounded-lg bg-accent px-5 py-2.5 text-xs font-bold tracking-wider text-white uppercase hover:bg-accent-hover"
+          >
+            Browse Product Catalog
+          </a>
+        </div>
+      </div>
+
+      <!-- Combined Inquiry Form -->
+      <div class="lg:col-span-6">
+        <InquiryForm
+          mode="wishlist"
+          title="Submit Combined Wishlist Quote"
+          subtitle="All saved styles and quantities on the left will be automatically attached to your inquiry."
+        />
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  import {
+    clearWishlist,
+    getWishlist,
+    removeFromWishlist,
+    subscribeWishlist,
+    updateWishlistQuantity,
+    type WishlistItem,
+  } from '@/lib/wishlist';
+
+  const listEl = document.getElementById('wishlist-items-list');
+  const emptyEl = document.getElementById('wishlist-empty-state');
+  const countEl = document.getElementById('wishlist-total-items');
+  const clearBtn = document.getElementById('wishlist-clear-btn');
+
+  function createItemCard(item: WishlistItem): HTMLElement {
+    const card = document.createElement('article');
+    card.className = 'flex flex-col justify-between gap-4 rounded border border-border bg-surface p-4 sm:flex-row sm:items-center';
+
+    const left = document.createElement('div');
+    left.className = 'flex items-center gap-4 min-w-0';
+
+    if (item.image) {
+      const thumb = document.createElement('img');
+      thumb.src = item.image;
+      thumb.alt = item.title;
+      thumb.className = 'h-20 w-16 shrink-0 rounded-lg border border-border bg-bg-deep object-cover';
+      left.appendChild(thumb);
+    }
+
+    const meta = document.createElement('div');
+    meta.className = 'min-w-0';
+
+    const skuEl = document.createElement('div');
+    skuEl.className = 'font-mono text-[11px] font-bold text-accent';
+    skuEl.textContent = `${item.sku} • MOQ ${item.moq}`;
+
+    const titleLink = document.createElement('a');
+    titleLink.href = `/products/${item.slug}/`;
+    titleLink.className = 'mt-1 block truncate font-display text-base font-semibold text-ink hover:text-accent';
+    titleLink.textContent = item.title;
+
+    const catEl = document.createElement('div');
+    catEl.className = 'mt-0.5 text-xs text-ink-subtle uppercase';
+    catEl.textContent = item.category;
+
+    meta.append(skuEl, titleLink, catEl);
+    left.appendChild(meta);
+
+    const right = document.createElement('div');
+    right.className = 'flex items-center justify-between gap-3 sm:justify-end';
+
+    const qtyWrapper = document.createElement('label');
+    qtyWrapper.className = 'flex items-center gap-2 text-xs text-ink-muted';
+    const qtyText = document.createElement('span');
+    qtyText.textContent = 'Qty:';
+    const qtyInput = document.createElement('input');
+    qtyInput.type = 'number';
+    qtyInput.min = '1';
+    qtyInput.value = String(item.quantity);
+    qtyInput.setAttribute('aria-label', `Estimated quantity for ${item.title}`);
+    qtyInput.className = 'w-20 rounded-lg border border-border bg-bg-deep px-2.5 py-1.5 text-sm font-semibold text-ink focus:border-accent focus:outline-none';
+    qtyInput.addEventListener('change', () => {
+      const parsed = Number.parseInt(qtyInput.value, 10);
+      updateWishlistQuantity(item.slug, Number.isFinite(parsed) && parsed > 0 ? parsed : 1);
+    });
+    qtyWrapper.append(qtyText, qtyInput);
+
+    const removeBtn = document.createElement('button');
+    removeBtn.type = 'button';
+    removeBtn.className = 'cursor-pointer rounded-lg border border-border bg-bg-deep px-3 py-1.5 text-xs font-semibold text-ink-muted transition-colors hover:border-red-400/60 hover:text-red-600';
+    removeBtn.textContent = 'Remove';
+    removeBtn.addEventListener('click', () => {
+      removeFromWishlist(item.slug);
+    });
+
+    right.append(qtyWrapper, removeBtn);
+    card.append(left, right);
+    return card;
+  }
+
+  function renderWishlistPage(items: WishlistItem[]): void {
+    if (!listEl || !emptyEl || !countEl || !clearBtn) return;
+    countEl.textContent = String(items.length);
+
+    if (items.length === 0) {
+      listEl.replaceChildren();
+      emptyEl.classList.remove('hidden');
+      clearBtn.classList.add('hidden');
+      return;
+    }
+
+    emptyEl.classList.add('hidden');
+    clearBtn.classList.remove('hidden');
+    listEl.replaceChildren(...items.map(createItemCard));
+  }
+
+  clearBtn?.addEventListener('click', () => {
+    clearWishlist();
+  });
+
+  renderWishlistPage(getWishlist());
+  subscribeWishlist(renderWishlistPage);
+</script>

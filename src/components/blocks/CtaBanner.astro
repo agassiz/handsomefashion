@@ -1,0 +1,33 @@
+---
+export interface Props {
+  title: string;
+  description: string;
+  buttonText?: string;
+  buttonHref?: string;
+}
+
+const {
+  title,
+  description,
+  buttonText = 'Start Custom Inquiry',
+  buttonHref = '/contact/',
+} = Astro.props;
+---
+
+<section class="flex flex-col justify-between gap-6 rounded border border-accent/40 bg-bg-deep p-6 sm:flex-row sm:items-center sm:p-8">
+  <div class="max-w-xl">
+    <h2 class="font-display text-2xl font-semibold text-ink sm:text-3xl">
+      {title}
+    </h2>
+    <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+      {description}
+    </p>
+  </div>
+
+  <a
+    href={buttonHref}
+    class="inline-flex shrink-0 items-center justify-center rounded-lg bg-accent px-6 py-3.5 text-xs font-bold tracking-wider text-white uppercase transition-colors hover:bg-accent-hover"
+  >
+    {buttonText}
+  </a>
+</section>

@@ -1,0 +1,58 @@
+---
+import { Image } from 'astro:assets';
+import { SOLUTIONS } from '@/data/homeData';
+
+// 桌面端 12 列拼贴的占位，顺序与 SOLUTIONS.items 对应
+const TILE_CLASSES = [
+  'lg:col-start-1 lg:col-end-2 lg:row-start-1',
+  'lg:col-start-2 lg:col-end-4 lg:row-start-1',
+  'lg:col-start-1 lg:col-end-3 lg:row-start-2',
+  'lg:col-start-3 lg:col-end-4 lg:row-start-2',
+  'lg:col-start-4 lg:row-start-1 lg:row-end-3',
+];
+---
+
+<section class="border-t border-border bg-surface py-10 lg:py-[73px]">
+  <div class="site-container">
+    <h2 class="text-center text-[22px] leading-[1.35] font-semibold text-white lg:text-[35px]">
+      {SOLUTIONS.title}
+    </h2>
+
+    <div class="mt-5 grid gap-3 lg:mt-8 lg:grid-cols-[331fr_146fr_331fr_463fr] lg:grid-rows-[314px_314px] lg:gap-[17px]">
+      {
+        SOLUTIONS.items.map((item, index) => (
+          <a
+            href={item.href}
+            class:list={[
+              'group relative block h-[280px] overflow-hidden rounded-[5px] text-center text-white lg:h-auto',
+              TILE_CLASSES[index],
+            ]}
+          >
+            <Image
+              src={item.image}
+              alt=""
+              widths={[480, 960]}
+              sizes="(min-width: 1024px) 38vw, 92vw"
+              class="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+            />
+            <span class="absolute inset-0 bg-linear-to-t from-black/75 via-black/15 to-transparent transition-colors lg:group-hover:bg-black/30" />
+            <span class="absolute inset-x-4 bottom-4">
+              <span class="block text-[15px] font-semibold lg:text-lg">{item.title}</span>
+              <span class="grid grid-rows-[1fr] transition-[grid-template-rows] duration-300 lg:grid-rows-[0fr] lg:group-hover:grid-rows-[1fr] lg:group-focus-visible:grid-rows-[1fr]">
+                <span class="overflow-hidden">
+                  <span class="block pt-2 text-[13px] leading-[1.6] lg:text-[15px]">{item.summary}</span>
+                  <span class="mt-3 inline-flex items-center gap-2 rounded-[3px] bg-white px-4 py-2 text-[13px] text-black lg:text-[15px]">
+                    Click for Solution
+                    <svg class="h-3 w-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                      <path d="M2 10l8-8M4 2h6v6" />
+                    </svg>
+                  </span>
+                </span>
+              </span>
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

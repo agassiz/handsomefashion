@@ -1,0 +1,58 @@
+---
+import { Image } from 'astro:assets';
+import { BOTTOM_CTA, SERVICE_SPLIT } from '@/data/homeData';
+import SectionHeading from './SectionHeading.astro';
+---
+
+{
+  SERVICE_SPLIT.map((service, index) => {
+    const imageRight = index % 2 === 1;
+    return (
+      <section class="grid items-center border-t border-border bg-surface lg:grid-cols-2">
+        <div class:list={['relative', imageRight && 'lg:order-2']}>
+          <Image
+            src={service.image}
+            alt={service.imageAlt}
+            widths={[640, 1024]}
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            class="aspect-6/5 w-full object-cover object-top"
+          />
+          <div class="absolute inset-0 bg-linear-to-t from-black/65 via-black/10 to-transparent" />
+          <p class="absolute inset-x-4 bottom-[8%] text-center text-[19px] font-semibold text-white lg:text-[30px]">
+            {service.imageCaption}
+          </p>
+        </div>
+
+        <div
+          class:list={[
+            'px-4 py-6',
+            imageRight ? 'lg:pr-[121px] lg:pl-[82px]' : 'lg:pr-[82px] lg:pl-[121px]',
+          ]}
+        >
+          <SectionHeading eyebrow={service.eyebrow} title={service.title} />
+          <div class="section-copy mt-6 space-y-4">
+            {service.paragraphs.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+          </div>
+          <a href={service.cta.href} class="section-link mt-6 lg:mt-9">
+            {service.cta.label}
+          </a>
+        </div>
+      </section>
+    );
+  })
+}
+
+<section class="border-t border-border bg-bg py-14 text-center lg:py-[112px]">
+  <div class="site-container">
+    <h2 class="section-title">{BOTTOM_CTA.title}</h2>
+    <p class="section-copy mt-1">{BOTTOM_CTA.description}</p>
+    <a
+      href={BOTTOM_CTA.cta.href}
+      class="mt-7 inline-block rounded-[10px] border-2 border-[#7d868e] px-8 py-2.5 text-[15px] text-white uppercase transition-colors hover:border-accent hover:bg-accent lg:mt-10 lg:text-lg"
+    >
+      {BOTTOM_CTA.cta.label}
+    </a>
+  </div>
+</section>

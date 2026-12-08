@@ -1,0 +1,190 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
+import ProductGallery from '@/components/product/ProductGallery.astro';
+import WishlistButton from '@/components/product/WishlistButton.astro';
+import ProductCard from '@/components/product/ProductCard.astro';
+import InquiryForm from '@/components/forms/InquiryForm.astro';
+import { getProductCategoryById } from '@/data/categories';
+
+export async function getStaticPaths() {
+  const products = await getCollection('products', ({ data }) => !data.draft);
+  return products.map((product) => ({
+    params: { slug: product.id },
+    props: { product },
+  }));
+}
+
+const { product } = Astro.props;
+const { Content } = await render(product);
+const categoryMeta = getProductCategoryById(product.data.category);
+
+const relatedProducts = (
+  await getCollection(
+    'products',
+    ({ data, id }) => !data.draft && id !== product.id && data.category === product.data.category,
+  )
+)
+  .sort((a, b) => a.data.order - b.data.order)
+  .slice(0, 3);
+---
+
+<BaseLayout title={product.data.title} description={product.data.summary}>
+  <Breadcrumb
+    crumbs={[
+      { label: 'Products', href: '/products/' },
+      ...(categoryMeta ? [{ label: categoryMeta.name, href: categoryMeta.href }] : []),
+      { label: product.data.title },
+    ]}
+  />
+
+  <section class="site-container py-10 lg:py-14">
+    <div class="grid gap-10 lg:grid-cols-12">
+      <!-- Gallery -->
+      <div class="lg:col-span-6">
+        <ProductGallery images={product.data.images} title={product.data.title} />
+      </div>
+
+      <!-- Product Summary & Specs -->
+      <div class="space-y-6 lg:col-span-6">
+        <div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="rounded border border-accent/40 bg-accent/10 px-2.5 py-1 font-mono text-xs font-bold text-accent">
+              {product.data.sku}
+            </span>
+            {
+              categoryMeta && (
+                <a
+                  href={categoryMeta.href}
+                  class="rounded border border-border bg-surface px-2.5 py-1 text-[11px] font-bold tracking-wider text-ink-muted uppercase hover:text-ink"
+                >
+                  {categoryMeta.name}
+                </a>
+              )
+            }
+          </div>
+
+          <h1 class="mt-4 font-display text-3xl font-semibold text-ink sm:text-4xl">
+            {product.data.title}
+          </h1>
+          <p class="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
+            {product.data.summary}
+          </p>
+        </div>
+
+        <!-- Core Specs -->
+        <dl class="grid grid-cols-2 gap-3 rounded border border-border bg-surface p-5">
+          <div>
+            <dt class="text-[11px] tracking-wider text-ink-subtle uppercase">Starting MOQ</dt>
+            <dd class="mt-1 font-display text-lg font-semibold text-accent">{product.data.moq}</dd>
+          </div>
+          <div>
+            <dt class="text-[11px] tracking-wider text-ink-subtle uppercase">Lead Time</dt>
+            <dd class="mt-1 font-display text-lg font-semibold text-ink">{product.data.leadTime}</dd>
+          </div>
+          <div class="col-span-2 border-t border-border pt-3">
+            <dt class="text-[11px] tracking-wider text-ink-subtle uppercase">Fabric</dt>
+            <dd class="mt-0.5 text-sm font-medium text-ink">{product.data.fabric}</dd>
+          </div>
+          <div class="col-span-2 border-t border-border pt-3">
+            <dt class="text-[11px] tracking-wider text-ink-subtle uppercase">Signature Craft</dt>
+            <dd class="mt-0.5 text-sm font-medium text-ink">{product.data.craft}</dd>
+          </div>
+        </dl>
+
+        <!-- Actions -->
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <div class="flex-1">
+            <WishlistButton
+              slug={product.id}
+              sku={product.data.sku}
+              title={product.data.title}
+              category={product.data.category}
+              moq={product.data.moq}
+              image={product.data.images[0].src}
+              fullWidth
+            />
+          </div>
+          <a
+            href="#product-inquiry"
+            class="inline-flex flex-1 items-center justify-center rounded-lg bg-accent px-5 py-3 text-xs font-bold tracking-wider text-white uppercase transition-colors hover:bg-accent-hover"
+          >
+            Request Custom Quote
+          </a>
+        </div>
+
+        <!-- Detailed Spec Table -->
+        {
+          product.data.specs.length > 0 && (
+            <div class="overflow-hidden rounded border border-border bg-surface">
+              <div class="border-b border-border bg-bg-deep px-5 py-3 text-xs font-bold tracking-wider text-ink uppercase">
+                Technical Specifications
+              </div>
+              <table class="w-full text-left text-xs">
+                <tbody class="divide-y divide-border">
+                  {product.data.specs.map((spec) => (
+                    <tr>
+                      <th class="w-2/5 px-5 py-3 font-semibold text-ink-subtle">{spec.label}</th>
+                      <td class="px-5 py-3 text-ink">{spec.value}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )
+        }
+
+        <!-- Markdown Body -->
+        <div class="rounded border border-border bg-bg-deep p-5 text-sm leading-relaxed text-ink-muted [&_p+p]:mt-3">
+          <Content />
+        </div>
+      </div>
+    </div>
+
+    <!-- Single Product Quick Inquiry -->
+    <div id="product-inquiry" class="mt-14">
+      <InquiryForm
+        mode="product"
+        productSku={product.data.sku}
+        productTitle={product.data.title}
+        title={`Request Custom Quote: ${product.data.sku}`}
+        subtitle={`Inquiring about ${product.data.title}. Share your target quantity, colorway Pantone codes, or custom trim needs.`}
+      />
+    </div>
+
+    {
+      relatedProducts.length > 0 && (
+        <div class="mt-16 border-t border-border pt-12">
+          <div class="flex items-center justify-between">
+            <h2 class="font-display text-2xl font-semibold text-ink">
+              Related Silhouettes
+            </h2>
+            {categoryMeta && (
+              <a
+                href={categoryMeta.href}
+                class="text-xs font-bold tracking-wider text-accent uppercase hover:text-accent-hover"
+              >
+                View All {categoryMeta.shortName} &rarr;
+              </a>
+            )}
+          </div>
+          <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {relatedProducts.map((rel) => (
+              <ProductCard
+                slug={rel.id}
+                sku={rel.data.sku}
+                title={rel.data.title}
+                category={rel.data.category}
+                moq={rel.data.moq}
+                fabric={rel.data.fabric}
+                craft={rel.data.craft}
+                image={rel.data.images[0]}
+              />
+            ))}
+          </div>
+        </div>
+      )
+    }
+  </section>
+</BaseLayout>

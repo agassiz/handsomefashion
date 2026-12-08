@@ -1,0 +1,16 @@
+---
+export interface Props {
+  eyebrow: string | string[];
+  title: string;
+  centered?: boolean;
+}
+
+const { eyebrow, title, centered = false } = Astro.props;
+const eyebrowLines = Array.isArray(eyebrow) ? eyebrow : [eyebrow];
+---
+
+<div class:list={[centered && 'text-center']}>
+  {eyebrowLines.map((line) => <span class="eyebrow">{line}</span>)}
+  <h2 class="section-title">{title}</h2>
+  <span class:list={['title-bar', centered && 'mx-auto']} aria-hidden="true"></span>
+</div>

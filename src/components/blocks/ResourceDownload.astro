@@ -1,0 +1,63 @@
+---
+export interface DownloadItem {
+  title: string;
+  format: string;
+  size: string;
+  description: string;
+  href?: string;
+  requiresInquiry?: boolean;
+}
+
+export interface Props {
+  title: string;
+  subtitle?: string;
+  items: DownloadItem[];
+}
+
+const { title, subtitle, items } = Astro.props;
+---
+
+<section class="space-y-6">
+  <div>
+    <h2 class="font-display text-2xl font-semibold text-ink sm:text-3xl">
+      {title}
+    </h2>
+    {subtitle && <p class="mt-2 max-w-3xl text-sm text-ink-muted">{subtitle}</p>}
+  </div>
+
+  <div class="space-y-4">
+    {
+      items.map((item) => {
+        const linkHref =
+          item.href && !item.requiresInquiry
+            ? item.href
+            : `/contact/?resource=${encodeURIComponent(item.title)}`;
+        return (
+          <div class="flex flex-col justify-between gap-4 rounded border border-border bg-surface p-5 sm:flex-row sm:items-center">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="rounded border border-accent/40 bg-accent/10 px-2 py-0.5 font-mono text-[11px] font-bold text-accent uppercase">
+                  {item.format}
+                </span>
+                <span class="font-mono text-xs text-ink-subtle">{item.size}</span>
+              </div>
+              <h3 class="font-display text-lg font-semibold text-ink">
+                {item.title}
+              </h3>
+              <p class="max-w-xl text-xs leading-relaxed text-ink-muted">
+                {item.description}
+              </p>
+            </div>
+
+            <a
+              href={linkHref}
+              class="inline-flex shrink-0 items-center justify-center rounded-lg bg-accent px-4 py-2.5 text-xs font-bold tracking-wider text-white uppercase transition-colors hover:bg-accent-hover"
+            >
+              {item.requiresInquiry ? 'Request File' : 'Download'}
+            </a>
+          </div>
+        );
+      })
+    }
+  </div>
+</section>

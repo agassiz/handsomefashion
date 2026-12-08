@@ -1,0 +1,68 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import { FEATURED_COLLECTION } from '@/data/homeData';
+import SectionHeading from './SectionHeading.astro';
+
+const featuredJerseys = (
+  await getCollection(
+    'products',
+    ({ data }) => !data.draft && data.featured && data.category === 'jersey',
+  )
+)
+  .sort((a, b) => a.data.order - b.data.order)
+  .slice(0, 4);
+---
+
+<section class="grid items-center bg-surface lg:grid-cols-2">
+  <div class="relative">
+    <Image
+      src={FEATURED_COLLECTION.image}
+      alt={FEATURED_COLLECTION.imageAlt}
+      widths={[640, 1080, 1536]}
+      sizes="(min-width: 1024px) 50vw, 100vw"
+      class="aspect-4/3 w-full object-cover"
+    />
+    <div class="absolute inset-x-[12%] top-1/2 -translate-y-1/2 bg-[#1b2430]/85 px-4 py-4 text-center text-white lg:py-7">
+      <p class="text-xl font-black tracking-tight uppercase sm:text-3xl lg:text-[34px]">
+        {FEATURED_COLLECTION.bannerTitle}
+      </p>
+      <p class="mt-2 border-t border-white/70 pt-2 text-[10px] font-semibold sm:text-sm">
+        {FEATURED_COLLECTION.bannerCaption}
+      </p>
+    </div>
+  </div>
+
+  <div class="px-4 py-6 lg:py-6 lg:pr-[82px] lg:pl-[121px]">
+    <SectionHeading eyebrow={FEATURED_COLLECTION.eyebrow} title={FEATURED_COLLECTION.title} />
+    <div class="section-copy mt-6 space-y-5 lg:space-y-6">
+      {FEATURED_COLLECTION.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+    <a href={FEATURED_COLLECTION.cta.href} class="section-link mt-6 lg:mt-9">
+      {FEATURED_COLLECTION.cta.label}
+    </a>
+  </div>
+</section>
+
+<section aria-label="Featured jerseys" class="bg-black py-8 lg:py-[61px]">
+  <div class="site-container grid grid-cols-2 gap-x-3 gap-y-5 lg:grid-cols-4 lg:gap-[26px]">
+    {
+      featuredJerseys.map((product) => (
+        <a href={`/products/${product.id}/`} class="group block text-white">
+          <span class="block overflow-hidden">
+            <Image
+              src={product.data.images[0]}
+              alt={product.data.title}
+              widths={[320, 640]}
+              sizes="(min-width: 1024px) 22vw, 46vw"
+              class="aspect-[311/418] w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+            />
+          </span>
+          <span class="mt-3 block px-1.5 text-sm font-medium uppercase transition-colors group-hover:text-accent lg:text-center lg:text-[17px] lg:leading-[1.5]">
+            {product.data.title}
+          </span>
+        </a>
+      ))
+    }
+  </div>
+</section>

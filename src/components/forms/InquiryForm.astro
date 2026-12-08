@@ -1,0 +1,437 @@
+---
+export interface Props {
+  mode: 'contact' | 'product' | 'wishlist' | 'tracking';
+  title?: string;
+  subtitle?: string;
+  productSku?: string;
+  productTitle?: string;
+  submitLabel?: string;
+  compact?: boolean;
+}
+
+const {
+  mode,
+  title,
+  subtitle,
+  productSku,
+  productTitle,
+  submitLabel,
+  compact = false,
+} = Astro.props;
+
+const resolvedTitle =
+  title ??
+  (mode === 'tracking'
+    ? 'Track Your Production Order'
+    : mode === 'wishlist'
+      ? 'Submit Combined Wishlist Inquiry'
+      : mode === 'product'
+        ? 'Request Quote for This Style'
+        : 'Start Your Custom Streetwear Inquiry');
+
+const resolvedSubtitle =
+  subtitle ??
+  (mode === 'tracking'
+    ? 'Enter your PO or order reference and contact email. Our merchandising team will reply with live workshop status.'
+    : 'Our production specialists respond within 24 business hours with fabric options, timelines, and unit costing.');
+
+const resolvedSubmitLabel =
+  submitLabel ??
+  (mode === 'tracking'
+    ? 'Check Order Status'
+    : mode === 'wishlist'
+      ? 'Send Wishlist Inquiry'
+      : 'Send Custom Inquiry');
+
+const turnstileSiteKey = (import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || '').trim();
+---
+
+<form
+  data-inquiry-form
+  data-mode={mode}
+  data-product-sku={productSku ?? ''}
+  data-product-title={productTitle ?? ''}
+  data-turnstile-site-key={turnstileSiteKey}
+  class:list={[
+    'rounded border border-border bg-surface',
+    compact ? 'p-5 sm:p-6' : 'p-6 sm:p-8',
+  ]}
+  novalidate
+>
+  <div class="mb-6">
+    <h2 class="font-display text-2xl font-semibold text-ink">
+      {resolvedTitle}
+    </h2>
+    <p class="mt-1.5 text-sm leading-relaxed text-ink-muted">
+      {resolvedSubtitle}
+    </p>
+  </div>
+
+  <!-- Honeypot anti-bot field -->
+  <div class="sr-only" aria-hidden="true">
+    <label>
+      Website
+      <input type="text" name="website" tabindex="-1" autocomplete="off" />
+    </label>
+  </div>
+
+  <div class="grid gap-4 sm:grid-cols-2">
+    <div>
+      <label class="mb-1.5 block text-xs font-semibold tracking-wider text-ink uppercase">
+        Full Name <span class="text-accent">*</span>
+      </label>
+      <input
+        type="text"
+        name="name"
+        required
+        placeholder="Alex Morgan"
+        class="w-full rounded-lg border border-border bg-bg-deep px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-subtle focus:border-accent focus:outline-none"
+      />
+    </div>
+
+    <div>
+      <label class="mb-1.5 block text-xs font-semibold tracking-wider text-ink uppercase">
+        Work Email <span class="text-accent">*</span>
+      </label>
+      <input
+        type="email"
+        name="email"
+        required
+        placeholder="alex@yourlabel.com"
+        class="w-full rounded-lg border border-border bg-bg-deep px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-subtle focus:border-accent focus:outline-none"
+      />
+    </div>
+
+    <div>
+      <label class="mb-1.5 block text-xs font-semibold tracking-wider text-ink uppercase">
+        Brand / Company
+      </label>
+      <input
+        type="text"
+        name="company"
+        placeholder="Studio or Label Name"
+        class="w-full rounded-lg border border-border bg-bg-deep px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-subtle focus:border-accent focus:outline-none"
+      />
+    </div>
+
+    <div>
+      <label class="mb-1.5 block text-xs font-semibold tracking-wider text-ink uppercase">
+        WhatsApp / Phone
+      </label>
+      <input
+        type="tel"
+        name="whatsapp"
+        placeholder="+1 555 010 2030"
+        class="w-full rounded-lg border border-border bg-bg-deep px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-subtle focus:border-accent focus:outline-none"
+      />
+    </div>
+
+    {
+      mode === 'tracking' && (
+        <div class="sm:col-span-2">
+          <label class="mb-1.5 block text-xs font-semibold tracking-wider text-ink uppercase">
+            PO / Order Number <span class="text-accent">*</span>
+          </label>
+          <input
+            type="text"
+            name="orderNumber"
+            required
+            placeholder="e.g. HF-2026-0842"
+            class="w-full rounded-lg border border-border bg-bg-deep px-3.5 py-2.5 font-mono text-sm text-ink placeholder:text-ink-subtle focus:border-accent focus:outline-none"
+          />
+        </div>
+      )
+    }
+
+    {
+      (mode === 'contact' || mode === 'product') && (
+        <div class="sm:col-span-2">
+          <label class="mb-1.5 block text-xs font-semibold tracking-wider text-ink uppercase">
+            Estimated Quantity (PCS)
+          </label>
+          <input
+            type="text"
+            name="quantity"
+            placeholder="e.g. 100 pcs per colorway across 4 sizes"
+            class="w-full rounded-lg border border-border bg-bg-deep px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-subtle focus:border-accent focus:outline-none"
+          />
+        </div>
+      )
+    }
+
+    <div class="sm:col-span-2">
+      <label class="mb-1.5 block text-xs font-semibold tracking-wider text-ink uppercase">
+        {mode === 'tracking' ? 'Additional Notes' : 'Project Details / Requirements'}
+        {mode !== 'tracking' && <span class="text-accent"> *</span>}
+      </label>
+      <textarea
+        name="message"
+        rows={compact ? 3 : 4}
+        required={mode !== 'tracking'}
+        placeholder={
+          mode === 'tracking'
+            ? 'Optional notes regarding shipping destination or target delivery window...'
+            : 'Share fabric GSM, wash/print crafts, target delivery date, or tech pack notes...'
+        }
+        class="w-full rounded-lg border border-border bg-bg-deep px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-subtle focus:border-accent focus:outline-none"
+      ></textarea>
+    </div>
+  </div>
+
+  <!-- Turnstile Widget Container -->
+  <div data-turnstile-container class="mt-4"></div>
+
+  <div data-inquiry-feedback role="status" aria-live="polite" class="mt-4 hidden rounded-lg border px-4 py-3 text-xs leading-relaxed"></div>
+
+  <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+    <p class="text-[11px] text-ink-subtle">
+      Protected by Cloudflare Turnstile &bull; Direct factory sales response.
+    </p>
+    <button
+      type="submit"
+      data-submit-btn
+      class="inline-flex cursor-pointer items-center justify-center rounded-lg bg-accent px-6 py-3 text-xs font-bold tracking-wider text-white uppercase transition-colors hover:bg-accent-hover disabled:cursor-not-allowed disabled:opacity-60"
+    >
+      {resolvedSubmitLabel}
+    </button>
+  </div>
+</form>
+
+<script>
+  import { clearWishlist, getWishlist } from '@/lib/wishlist';
+
+  interface TurnstileApi {
+    render: (
+      container: HTMLElement,
+      options: {
+        sitekey: string;
+        theme?: 'dark' | 'light' | 'auto';
+        callback?: (token: string) => void;
+        'expired-callback'?: () => void;
+        'error-callback'?: () => void;
+      },
+    ) => string;
+    reset: (widgetId?: string) => void;
+  }
+
+  declare global {
+    interface Window {
+      turnstile?: TurnstileApi;
+      __hfTurnstilePromise?: Promise<TurnstileApi | null>;
+    }
+  }
+
+  const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  const forms = Array.from(document.querySelectorAll<HTMLFormElement>('[data-inquiry-form]'));
+
+  function loadTurnstileScript(): Promise<TurnstileApi | null> {
+    if (window.turnstile) return Promise.resolve(window.turnstile);
+    if (window.__hfTurnstilePromise) return window.__hfTurnstilePromise;
+
+    window.__hfTurnstilePromise = new Promise((resolve) => {
+      const script = document.createElement('script');
+      script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+      script.async = true;
+      script.defer = true;
+      script.onload = () => resolve(window.turnstile ?? null);
+      script.onerror = () => resolve(null);
+      document.head.appendChild(script);
+    });
+
+    return window.__hfTurnstilePromise;
+  }
+
+  function showFeedback(box: HTMLElement | null, kind: 'success' | 'error', text: string): void {
+    if (!box) return;
+    box.textContent = text;
+    box.classList.remove(
+      'hidden',
+      'border-accent/50',
+      'bg-accent/10',
+      'text-accent',
+      'border-red-500/50',
+      'bg-red-500/10',
+      'text-red-600',
+    );
+    if (kind === 'success') {
+      box.classList.add('border-accent/50', 'bg-accent/10', 'text-accent');
+    } else {
+      box.classList.add('border-red-500/50', 'bg-red-500/10', 'text-red-600');
+    }
+  }
+
+  const resourceParam = new URLSearchParams(window.location.search).get('resource')?.trim();
+
+  forms.forEach((form) => {
+    const submitBtn = form.querySelector<HTMLButtonElement>('[data-submit-btn]');
+    const feedbackEl = form.querySelector<HTMLElement>('[data-inquiry-feedback]');
+    const turnstileBox = form.querySelector<HTMLElement>('[data-turnstile-container]');
+    const messageEl = form.querySelector<HTMLTextAreaElement>('textarea[name="message"]');
+    const defaultLabel = submitBtn?.textContent?.trim() || 'Send Inquiry';
+    const siteKey = (form.dataset.turnstileSiteKey ?? '').trim();
+
+    if (resourceParam && messageEl && !messageEl.value.trim() && form.dataset.mode === 'contact') {
+      messageEl.value = `Please send me the latest resource file: ${resourceParam}`;
+    }
+
+    let widgetId: string | undefined;
+    let currentToken = '';
+
+    if (turnstileBox) {
+      if (siteKey) {
+        loadTurnstileScript().then((api) => {
+          if (!api || !turnstileBox) {
+            turnstileBox.innerHTML =
+              '<p class="rounded-lg border border-border bg-bg-deep px-3 py-2 text-[11px] text-ink-subtle">Turnstile verification could not load in this environment.</p>';
+            return;
+          }
+          widgetId = api.render(turnstileBox, {
+            sitekey: siteKey,
+            theme: 'dark',
+            callback: (token: string) => {
+              currentToken = token;
+            },
+            'expired-callback': () => {
+              currentToken = '';
+            },
+            'error-callback': () => {
+              currentToken = '';
+            },
+          });
+        });
+      } else {
+        turnstileBox.innerHTML =
+          '<p class="rounded-lg border border-dashed border-border bg-bg-deep/70 px-3.5 py-2.5 text-[11px] text-ink-subtle">Turnstile verification ready: set <code class="text-accent">PUBLIC_TURNSTILE_SITE_KEY</code> to render the live widget.</p>';
+      }
+    }
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (!submitBtn || submitBtn.disabled) return;
+
+      const formData = new FormData(form);
+      const mode = form.dataset.mode || 'contact';
+      const name = String(formData.get('name') ?? '').trim();
+      const email = String(formData.get('email') ?? '').trim();
+      const company = String(formData.get('company') ?? '').trim();
+      const whatsapp = String(formData.get('whatsapp') ?? '').trim();
+      const quantity = String(formData.get('quantity') ?? '').trim();
+      const orderNumber = String(formData.get('orderNumber') ?? '').trim();
+      const message = String(formData.get('message') ?? '').trim();
+      const website = String(formData.get('website') ?? '').trim();
+      const hiddenTurnstile = String(formData.get('cf-turnstile-response') ?? '').trim();
+      const turnstileToken = currentToken || hiddenTurnstile;
+
+      if (!name || !email) {
+        showFeedback(feedbackEl, 'error', 'Please fill in both your name and work email.');
+        return;
+      }
+
+      if (!EMAIL_REGEX.test(email)) {
+        showFeedback(feedbackEl, 'error', 'Please enter a valid work email address.');
+        return;
+      }
+
+      if (mode === 'tracking' && !orderNumber) {
+        showFeedback(feedbackEl, 'error', 'Please enter your PO or order reference number.');
+        return;
+      }
+
+      if (mode !== 'tracking' && !message) {
+        showFeedback(feedbackEl, 'error', 'Please include a brief description of your project requirements.');
+        return;
+      }
+
+      const wishlistItems = mode === 'wishlist' ? getWishlist() : [];
+      if (mode === 'wishlist' && wishlistItems.length === 0) {
+        showFeedback(
+          feedbackEl,
+          'error',
+          'Your wishlist is currently empty. Add at least one product before submitting.',
+        );
+        return;
+      }
+
+      if (siteKey && !turnstileToken) {
+        showFeedback(
+          feedbackEl,
+          'error',
+          'Please complete the Cloudflare Turnstile verification check before submitting.',
+        );
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Submitting...';
+
+      try {
+        const payload = {
+          type: mode,
+          name,
+          email,
+          company,
+          whatsapp,
+          quantity,
+          orderNumber,
+          message,
+          website,
+          turnstileToken,
+          productSku: form.dataset.productSku || undefined,
+          productTitle: form.dataset.productTitle || undefined,
+          items: wishlistItems.map((item) => ({
+            sku: item.sku,
+            title: item.title,
+            category: item.category,
+            quantity: item.quantity,
+          })),
+          pageUrl: window.location.href,
+        };
+
+        const response = await fetch('/api/inquiry', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+
+        const data = (await response.json().catch(() => null)) as {
+          ok?: boolean;
+          message?: string;
+          error?: string;
+        } | null;
+
+        if (!response.ok || !data?.ok) {
+          const errorText =
+            data?.error ||
+            (response.status === 404
+              ? 'Inquiry API is not active in static dev mode. Run with Wrangler Pages Dev or deploy to Cloudflare Pages.'
+              : 'Unable to submit inquiry right now. Please try again or reach us via WhatsApp.');
+          showFeedback(feedbackEl, 'error', errorText);
+          return;
+        }
+
+        showFeedback(
+          feedbackEl,
+          'success',
+          data.message || 'Thank you! Your inquiry has been received and our team will respond within 24 hours.',
+        );
+        form.reset();
+        if (mode === 'wishlist') {
+          clearWishlist();
+        }
+      } catch {
+        showFeedback(
+          feedbackEl,
+          'error',
+          'Network error while sending inquiry. Please check your connection and try again.',
+        );
+      } finally {
+        if (widgetId && window.turnstile) {
+          window.turnstile.reset(widgetId);
+          currentToken = '';
+        }
+        submitBtn.disabled = false;
+        submitBtn.textContent = defaultLabel;
+      }
+    });
+  });
+</script>

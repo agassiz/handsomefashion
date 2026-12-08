@@ -1,0 +1,118 @@
+---
+import { getCollection, render } from 'astro:content';
+import InnerPageLayout from '@/layouts/InnerPageLayout.astro';
+import ZigZagSection from '@/components/blocks/ZigZagSection.astro';
+import CardGrid from '@/components/blocks/CardGrid.astro';
+import CertificateGallery from '@/components/blocks/CertificateGallery.astro';
+import FaqAccordion from '@/components/blocks/FaqAccordion.astro';
+import ResourceDownload from '@/components/blocks/ResourceDownload.astro';
+import OrderTrackingForm from '@/components/blocks/OrderTrackingForm.astro';
+import CtaBanner from '@/components/blocks/CtaBanner.astro';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('pages');
+  return pages.map((page) => ({
+    params: { slug: page.id },
+    props: { page },
+  }));
+}
+
+const { page } = Astro.props;
+const { Content } = await render(page);
+const hasMarkdownBody = Boolean(page.body && page.body.trim().length > 0);
+---
+
+<InnerPageLayout
+  title={page.data.title}
+  subtitle={page.data.subtitle}
+  section={page.data.section}
+  description={page.data.seoDescription}
+  heroImage={page.data.heroImage}
+>
+  {
+    page.data.blocks.map((block) => {
+      switch (block.type) {
+        case 'zigzag':
+          return (
+            <ZigZagSection
+              eyebrow={block.eyebrow}
+              title={block.title}
+              body={block.body}
+              bullets={block.bullets}
+              image={block.image}
+              imageAlt={block.imageAlt}
+              reverse={block.reverse}
+            />
+          );
+        case 'grid':
+          return (
+            <CardGrid
+              eyebrow={block.eyebrow}
+              title={block.title}
+              subtitle={block.subtitle}
+              columns={block.columns}
+              items={block.items}
+            />
+          );
+        case 'certificates':
+          return (
+            <CertificateGallery
+              title={block.title}
+              subtitle={block.subtitle}
+              items={block.items}
+            />
+          );
+        case 'faq':
+          return (
+            <FaqAccordion
+              title={block.title}
+              subtitle={block.subtitle}
+              items={block.items}
+            />
+          );
+        case 'download':
+          return (
+            <ResourceDownload
+              title={block.title}
+              subtitle={block.subtitle}
+              items={block.items}
+            />
+          );
+        case 'tracking':
+          return <OrderTrackingForm title={block.title} subtitle={block.subtitle} />;
+        case 'cta':
+          return (
+            <CtaBanner
+              title={block.title}
+              description={block.description}
+              buttonText={block.buttonText}
+              buttonHref={block.buttonHref}
+            />
+          );
+        case 'richText':
+          return (
+            <section class="rounded border border-border bg-surface p-6 sm:p-8">
+              {block.title && (
+                <h2 class="font-display text-2xl font-semibold text-ink">
+                  {block.title}
+                </h2>
+              )}
+              <div class="mt-3 space-y-3 text-sm leading-relaxed text-ink-muted">
+                {block.paragraphs.map((paragraph) => (
+                  <p>{paragraph}</p>
+                ))}
+              </div>
+            </section>
+          );
+      }
+    })
+  }
+
+  {
+    hasMarkdownBody && (
+      <article class="rounded border border-border bg-surface p-6 text-sm leading-relaxed text-ink-muted sm:p-8 [&_h2]:mt-6 [&_h2]:font-display [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:text-ink [&_h2]:uppercase [&_h3]:mt-5 [&_h3]:font-display [&_h3]:text-lg [&_h3]:font-semibold [&_h3]:text-ink [&_p+p]:mt-3 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:space-y-1.5 [&_ul]:pl-5">
+        <Content />
+      </article>
+    )
+  }
+</InnerPageLayout>

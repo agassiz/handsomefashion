@@ -1,0 +1,63 @@
+---
+import { Image } from 'astro:assets';
+import { ABOUT_VIDEO_DATA } from '@/data/homeData';
+import SectionHeading from './SectionHeading.astro';
+---
+
+<section class="bg-surface py-10 lg:py-[73px]">
+  <div class="site-container grid items-center gap-6 lg:grid-cols-[571fr_703fr] lg:gap-12">
+    <div>
+      <SectionHeading eyebrow={ABOUT_VIDEO_DATA.eyebrow} title={ABOUT_VIDEO_DATA.title} />
+      <p class="section-copy mt-6">{ABOUT_VIDEO_DATA.description}</p>
+      <a href={ABOUT_VIDEO_DATA.cta.href} class="section-link mt-5 lg:mt-9">
+        {ABOUT_VIDEO_DATA.cta.label}
+      </a>
+    </div>
+
+    <!-- 点击后才加载视频 iframe -->
+    <div
+      id="factory-video-facade"
+      data-embed-url={ABOUT_VIDEO_DATA.youtubeEmbedUrl}
+      class="group relative aspect-[703/500] w-full overflow-hidden bg-black"
+    >
+      <Image
+        src={ABOUT_VIDEO_DATA.posterImage}
+        alt={ABOUT_VIDEO_DATA.posterAlt}
+        widths={[640, 1080, 1400]}
+        sizes="(min-width: 1024px) 49vw, 92vw"
+        class="h-full w-full object-cover"
+      />
+      <button
+        id="factory-video-play"
+        type="button"
+        aria-label="Play factory tour video"
+        class="absolute inset-0 flex cursor-pointer items-center justify-center"
+      >
+        <span class="flex h-12 w-[68px] items-center justify-center rounded-xl bg-[#f03] text-white transition-transform group-hover:scale-110">
+          <svg class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5.14v14l11-7-11-7z" />
+          </svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<script>
+  const facade = document.getElementById('factory-video-facade');
+  const playBtn = document.getElementById('factory-video-play');
+
+  playBtn?.addEventListener('click', () => {
+    const embedUrl = facade?.dataset.embedUrl;
+    if (!facade || !embedUrl) return;
+
+    const iframe = document.createElement('iframe');
+    iframe.src = embedUrl;
+    iframe.title = 'Handsome Fashion Factory Workshop Tour';
+    iframe.className = 'h-full w-full border-0';
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    iframe.allowFullscreen = true;
+
+    facade.replaceChildren(iframe);
+  });
+</script>
