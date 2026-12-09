@@ -3,5 +3,4 @@ Allow: /
 Disallow: /wishlist/
 Disallow: /api/
 
-# Replace with your production domain before launch
-Sitemap: https://handsomefashion.example.com/sitemap-index.xml
+Sitemap: https://handsomefashion.ctakit.com/sitemap-index.xml
