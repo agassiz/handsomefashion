@@ -1,77 +1,192 @@
 ---
+import { Image } from 'astro:assets';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import PageHero from '@/components/blocks/PageHero.astro';
+import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
 import InquiryForm from '@/components/forms/InquiryForm.astro';
 import { SITE_CONFIG } from '@/data/site';
+import contactModel from '@/assets/images/contact/contact-model.jpg';
+
+const { contactPerson } = SITE_CONFIG;
+const linkedin = SITE_CONFIG.socialLinks.find((link) => link.name === 'LinkedIn');
+
+// 图标为 24x24 描边路径，与右栏文字同色
+const ICONS = {
+  user: '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+  mail: '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
+  phone:
+    '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>',
+  chat: '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
+  wechat:
+    '<path d="M9 3.5C5.4 3.5 2.5 6 2.5 9.1c0 1.8.9 3.3 2.4 4.4L4.3 16l2.6-1.3c.7.2 1.4.3 2.1.3"/><path d="M21.5 14.2c0-2.7-2.5-4.8-5.5-4.8s-5.5 2.1-5.5 4.8 2.5 4.8 5.5 4.8c.6 0 1.2-.1 1.8-.3l2.2 1.1-.5-2.2c1.2-.9 2-2.2 2-3.4Z"/>',
+  linkedin:
+    '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/>',
+  pin: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+  clock: '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
+} as const;
+
+interface ContactRow {
+  icon: keyof typeof ICONS;
+  label: string;
+  href?: string;
+  external?: boolean;
+}
+
+const rows: ContactRow[] = [
+  { icon: 'mail', label: SITE_CONFIG.email, href: `mailto:${SITE_CONFIG.email}` },
+  { icon: 'phone', label: SITE_CONFIG.phone, href: `tel:${SITE_CONFIG.phone.replace(/[^+\d]/g, '')}` },
+  { icon: 'chat', label: SITE_CONFIG.whatsapp, href: SITE_CONFIG.whatsappHref, external: true },
+  { icon: 'wechat', label: contactPerson.wechat },
+  ...(linkedin ? [{ icon: 'linkedin' as const, label: linkedin.href, href: linkedin.href, external: true }] : []),
+  { icon: 'pin', label: SITE_CONFIG.address },
+  { icon: 'clock', label: SITE_CONFIG.workingHours },
+];
+
+const steps = [
+  {
+    title: '1. Pick Materials Together',
+    text: 'Tell us the look and feel you want. We send fabric and trim swatches with weight, hand-feel and durability notes, so you can choose with confidence.',
+  },
+  {
+    title: '2. Lock In Colors & Logos',
+    text: 'Brand consistency matters. You approve color swatches and print or embroidery proofs before any bulk fabric is cut.',
+  },
+  {
+    title: '3. Get The Fit Right',
+    text: 'Every measurement is documented and shared with you. A pre-production sample is made for your sign-off before the full run begins.',
+  },
+  {
+    title: '4. Follow Your Order',
+    text: 'You get a weekly update through cutting, sewing and finishing. If a delay is coming, you hear about it early and we plan the recovery together.',
+  },
+  {
+    title: '5. Delivery & After-Sales Support',
+    text: 'Track your shipment in real time. If something is wrong on arrival, we review it and propose a repair, remake or adjustment within seven working days.',
+  },
+];
+
+const strengths = [
+  {
+    title: 'Factory Price',
+    text: 'Production is scheduled around your demand, so you buy direct from the workshop and keep room for long-term cooperation.',
+  },
+  {
+    title: 'Fast Sample',
+    text: 'A proto sample is ready in 7–10 working days, so you can test fit and craft quickly and reach the market sooner.',
+  },
+  {
+    title: 'Quick Lead Time',
+    text: 'Dedicated sewing lines and QC checkpoints keep bulk production to 18–25 days and deliveries on schedule.',
+  },
+  {
+    title: 'Low MOQ',
+    text: 'Start from 100 pieces per style and test new drops with minimum stock pressure.',
+  },
+];
 ---
 
 <BaseLayout
   title="Contact & Custom Inquiry"
-  description="Submit your custom streetwear tech pack, sample request, or private-label manufacturing inquiry to Handsome Fashion."
+  description="Submit your custom streetwear brief, tech pack, or private-label manufacturing inquiry to Handsome Fashion."
 >
-  <PageHero
-    sectionLabel="Tell us, we'll make it"
-    title="Contact & Custom Inquiry"
-    subtitle="Share your garment silhouettes, estimated quantities, and wash or print requirements. Our merchandising desk replies within 24 business hours."
-    crumbs={[{ label: 'Contact' }]}
-  />
+  <Breadcrumb crumbs={[{ label: 'Contact' }]} />
 
-  <section class="site-container py-12 lg:py-16">
-    <div class="grid gap-10 lg:grid-cols-12">
-      <!-- Left Info -->
-      <div class="space-y-6 lg:col-span-5">
-        <div class="rounded border border-border bg-surface p-6 sm:p-8">
-          <h2 class="font-display text-xl font-semibold text-ink">
-            Direct Factory Channels
-          </h2>
-          <dl class="mt-5 space-y-4 text-sm">
-            <div>
-              <dt class="text-xs tracking-wider text-ink-subtle uppercase">Sales Email</dt>
-              <dd class="mt-1 font-medium text-ink">
-                <a href={`mailto:${SITE_CONFIG.email}`} class="hover:text-accent">
-                  {SITE_CONFIG.email}
-                </a>
-              </dd>
-            </div>
-            <div>
-              <dt class="text-xs tracking-wider text-ink-subtle uppercase">WhatsApp Direct</dt>
-              <dd class="mt-1 font-medium text-accent">
-                <a href={SITE_CONFIG.whatsappHref} target="_blank" rel="noopener noreferrer">
-                  {SITE_CONFIG.whatsapp}
-                </a>
-              </dd>
-            </div>
-            <div>
-              <dt class="text-xs tracking-wider text-ink-subtle uppercase">Phone</dt>
-              <dd class="mt-1 text-ink">{SITE_CONFIG.phone}</dd>
-            </div>
-            <div>
-              <dt class="text-xs tracking-wider text-ink-subtle uppercase">Workshop Address</dt>
-              <dd class="mt-1 text-ink-muted">{SITE_CONFIG.address}</dd>
-            </div>
-            <div>
-              <dt class="text-xs tracking-wider text-ink-subtle uppercase">Business Hours</dt>
-              <dd class="mt-1 text-ink-muted">{SITE_CONFIG.workingHours}</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="rounded border border-border bg-bg-deep p-6 sm:p-8">
-          <h2 class="font-display text-lg font-semibold text-ink">
-            4-Step Sampling Process
-          </h2>
-          <ol class="mt-4 space-y-3 text-xs leading-relaxed text-ink-muted">
-            <li><strong class="text-accent">01. Brief &amp; Tech Pack:</strong> Send sketches, reference images, or BOM sheets.</li>
-            <li><strong class="text-accent">02. Quote &amp; Swatches:</strong> Receive itemized tiered costing and fabric options within 24h.</li>
-            <li><strong class="text-accent">03. Proto Sample:</strong> Physical sample crafted in 7–10 working days for fit &amp; craft sign-off.</li>
-            <li><strong class="text-accent">04. Bulk &amp; Delivery:</strong> 18–25 day production with AQL 2.5 QC and DDP/FOB dispatch.</li>
-          </ol>
-        </div>
+  <section class="site-container py-7 lg:px-12">
+    <div class="grid gap-10 lg:grid-cols-2 lg:gap-x-[4.25rem]">
+      <!-- 左栏：介绍 + 问卷 -->
+      <div>
+        <h2 class="text-[1.7rem] leading-8 font-bold text-black">Get In Touch</h2>
+        <p class="mt-1 mb-2 text-[0.93rem] leading-6 text-ink-muted">
+          {SITE_CONFIG.brandName} is a streetwear manufacturer providing one-stop OEM and private-label
+          production for custom knit and woven garments. Complete the inquiry form below and our team
+          will come back with a quote. The more detail you share, the faster and more precise that quote
+          will be.
+        </p>
+        <InquiryForm mode="contact" submitLabel="Confirm" />
       </div>
 
-      <!-- Right Form -->
-      <div class="lg:col-span-7">
-        <InquiryForm mode="contact" />
+      <!-- 右栏：联系人 + 合作流程 -->
+      <div>
+        <h1 class="text-[1.7rem] leading-8 font-bold text-black">Contact Custom Streetwear Manufacturer</h1>
+        <p class="mt-5 border-b border-border pb-2.5 text-sm font-bold text-ink-muted">{contactPerson.role}</p>
+
+        <div class="mt-4">
+          <span class="mb-2 inline-flex size-9 items-center justify-center rounded-full bg-bg-deep text-ink-muted">
+            <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={ICONS.user} />
+          </span>
+          <p class="mb-2 text-[0.93rem] font-bold text-ink-muted">{contactPerson.name}</p>
+          <ul>
+            {
+              rows.map((row) => (
+                <li class="flex items-start gap-3 text-sm leading-[30px] text-ink-muted">
+                  <svg viewBox="0 0 24 24" class="mt-[7px] size-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={ICONS[row.icon]} />
+                  {row.href ? (
+                    <a
+                      href={row.href}
+                      class="break-all hover:text-accent"
+                      target={row.external ? '_blank' : undefined}
+                      rel={row.external ? 'noopener noreferrer' : undefined}
+                    >
+                      {row.label}
+                    </a>
+                  ) : (
+                    <span class="leading-[30px]">{row.label}</span>
+                  )}
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+
+        <div class="mt-8 text-[0.93rem] leading-6 text-ink-muted">
+          <h2 class="font-bold">{SITE_CONFIG.brandName}: Your Vision, Made Perfectly Clear</h2>
+          <p class="mt-1">
+            We guide your project from first idea to delivered goods with clear communication at every
+            stage. Here is how a typical order moves:
+          </p>
+          {
+            steps.map((step) => (
+              <div class="mt-2">
+                <h3 class="font-bold">{step.title}</h3>
+                <p>{step.text}</p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 底部：图文 + 四个卖点 -->
+  <section class="site-container pt-6 pb-12 lg:px-12 lg:pb-16">
+    <div class="grid items-center gap-8 lg:grid-cols-2 lg:gap-x-[2.5rem]">
+      <Image
+        src={contactModel}
+        alt="Model in a black leather and wool varsity jacket with embroidered patches, seated in a studio"
+        widths={[480, 720, 960]}
+        sizes="(min-width: 1024px) 48vw, 100vw"
+        loading="lazy"
+        class="aspect-[5/6] w-full object-cover object-top"
+      />
+      <div class="lg:px-4">
+        <span class="mb-5 block h-[3px] w-8 bg-accent" aria-hidden="true"></span>
+        <h2 class="text-[1.3rem] leading-snug font-semibold text-black">
+          Trusted Quality, Reliable Delivery, On Every Order
+        </h2>
+        <p class="mt-4 text-[0.93rem] leading-6 text-ink-muted">
+          Working with {SITE_CONFIG.brandName} means partnering with an experienced maker of both knit
+          and woven streetwear. We offer one-stop customization, from fabric to finished garment, and we
+          welcome buyers, brand founders, costume designers and wholesalers of every size.
+        </p>
+        <div class="mt-6 grid gap-x-8 gap-y-5 text-center sm:grid-cols-2">
+          {
+            strengths.map((item) => (
+              <div>
+                <h3 class="text-sm font-bold text-ink-muted">{item.title}</h3>
+                <p class="mt-1 text-[0.8rem] leading-5 text-ink-muted">{item.text}</p>
+              </div>
+            ))
+          }
+        </div>
       </div>
     </div>
   </section>

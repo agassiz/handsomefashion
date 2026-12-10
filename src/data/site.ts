@@ -13,6 +13,8 @@ export interface SiteConfig {
   phone: string;
   whatsapp: string;
   whatsappHref: string;
+  /** 联系页右栏的联系人卡片 */
+  contactPerson: { name: string; role: string; wechat: string };
   address: string;
   workingHours: string;
   copyrightOwner: string;
@@ -35,6 +37,7 @@ export const SITE_CONFIG: SiteConfig = {
   phone: '+86 769 8000 0000',
   whatsapp: '+86 138 0000 0000',
   whatsappHref: 'https://wa.me/8613800000000',
+  contactPerson: { name: 'Alex Chen', role: 'General Manager', wechat: 'handsomefashion-sales' },
   address: 'No. 88 Industrial Avenue, Dongguan, Guangdong, China',
   workingHours: 'Mon - Sat: 09:00 - 18:30 (GMT+8)',
   copyrightOwner: 'Handsome Fashion Apparel Co., Ltd.',

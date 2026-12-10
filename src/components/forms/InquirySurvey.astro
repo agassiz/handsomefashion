@@ -1,0 +1,214 @@
+---
+import {
+  BUDGET_TIERS,
+  DELIVERY_WINDOWS,
+  DESIGN_NEEDS,
+  GARMENT_STYLES,
+  INQUIRY_PURPOSES,
+  QUANTITY_TIERS,
+  WHO_ARE_YOU,
+} from '@/data/inquiryOptions';
+
+type Question =
+  | {
+      kind: 'choice';
+      title: string;
+      name: string;
+      options: readonly string[];
+      required?: boolean;
+    }
+  | { kind: 'brand' }
+  | { kind: 'content' }
+  | { kind: 'upload' };
+
+// 与原站联系页一致的题目顺序；name 对应 InquiryForm 脚本读取的字段与后端校验字段
+const questions: Question[] = [
+  { kind: 'choice', title: 'Who Are You', name: 'buyerType', options: WHO_ARE_YOU, required: true },
+  { kind: 'choice', title: 'Design Requirements', name: 'designNeed', options: DESIGN_NEEDS, required: true },
+  { kind: 'brand' },
+  { kind: 'choice', title: 'Styles', name: 'garment', options: GARMENT_STYLES },
+  { kind: 'choice', title: 'Quantity:', name: 'quantity', options: QUANTITY_TIERS, required: true },
+  { kind: 'choice', title: 'First Order Budget:', name: 'budget', options: BUDGET_TIERS },
+  { kind: 'choice', title: 'Expected Delivery', name: 'delivery', options: DELIVERY_WINDOWS },
+  { kind: 'choice', title: 'The Purpose Of The Inquiry:', name: 'purpose', options: INQUIRY_PURPOSES, required: true },
+  { kind: 'content' },
+  { kind: 'upload' },
+];
+
+const titleClass = 'block pb-2 text-[0.93rem] font-semibold leading-6 text-ink-muted';
+const fieldClass =
+  'block w-full rounded-[5px] border border-[#ccc] bg-white px-[0.54rem] text-sm text-black placeholder:text-ink-subtle focus:border-accent focus:outline-none';
+---
+
+<div data-inquiry-survey>
+  {
+    questions.map((q) => {
+      if (q.kind === 'brand') {
+        return (
+          <div class="py-[5px]">
+            <label for="inquiry-brand" class={titleClass}>Your Brand Name:</label>
+            <input
+              id="inquiry-brand"
+              type="text"
+              name="company"
+              placeholder="Your Brand"
+              class:list={[fieldClass, 'h-11']}
+            />
+          </div>
+        );
+      }
+      if (q.kind === 'content') {
+        return (
+          <div class="py-[5px]">
+            <label for="inquiry-content" class={titleClass}>Content</label>
+            <textarea
+              id="inquiry-content"
+              name="message"
+              rows="3"
+              placeholder="Tell us more about what you need"
+              class:list={[fieldClass, 'h-[4.6rem] resize-y py-[0.54rem]']}
+            />
+          </div>
+        );
+      }
+      if (q.kind === 'upload') {
+        return (
+          <div class="py-[5px]" data-upload>
+            <span class={titleClass}>PDF Drawing Upload</span>
+            <input
+              id="inquiry-attachment"
+              type="file"
+              name="attachment"
+              accept="application/pdf,.pdf"
+              class="sr-only"
+              tabindex="-1"
+            />
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <button
+                type="button"
+                data-upload-btn
+                class="inline-flex cursor-pointer items-center gap-1.5 rounded-[3px] bg-accent px-2.5 py-[5px] text-[13px] leading-5 text-white transition-colors hover:bg-accent-hover"
+              >
+                <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 14.9A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 2.5 8.2" />
+                  <path d="M12 12v9" />
+                  <path d="m16 16-4-4-4 4" />
+                </svg>
+                Upload PDF
+              </button>
+              <span data-upload-name class="hidden max-w-full truncate text-xs text-ink-muted"></span>
+              <button
+                type="button"
+                data-upload-clear
+                class="hidden cursor-pointer text-xs text-ink-subtle underline hover:text-accent"
+              >
+                Remove
+              </button>
+            </div>
+            <p class="mt-1 text-[11px] text-ink-subtle">One PDF, up to 5 MB.</p>
+          </div>
+        );
+      }
+      return (
+        <fieldset
+          class="group py-[5px]"
+          data-survey-group={q.name}
+          data-required={q.required ? 'true' : undefined}
+          data-title={q.title.replace(/:$/, '')}
+        >
+          <legend class={`${titleClass} group-data-[invalid=true]:text-red-600`}>
+            {q.required && <span aria-hidden="true">* </span>}
+            {q.title}
+          </legend>
+          <div class="grid grid-cols-2 sm:grid-cols-3">
+            {q.options.map((option) => (
+              <label class="flex cursor-pointer items-start gap-1.5 py-0.5 text-[0.93rem] leading-6 text-ink-muted">
+                <input type="radio" name={q.name} value={option} class="peer sr-only" />
+                <span class="relative mt-[5px] inline-block size-3.5 shrink-0 rounded-[2px] border border-ink-muted bg-white transition-colors after:absolute after:top-px after:left-[3.5px] after:hidden after:h-2 after:w-1 after:rotate-45 after:border-r-2 after:border-b-2 after:border-white after:content-[''] peer-checked:border-accent peer-checked:bg-accent peer-checked:after:block peer-focus-visible:ring-2 peer-focus-visible:ring-accent/60" />
+                <span class="peer-checked:text-accent">{option}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      );
+    })
+  }
+
+  <div class="py-[5px]">
+    <label for="inquiry-email" class={titleClass}><span aria-hidden="true">* </span>Email</label>
+    <input id="inquiry-email" type="email" name="email" required placeholder="Email" autocomplete="email" class:list={[fieldClass, 'h-11']} />
+  </div>
+  <div class="py-[5px]">
+    <label for="inquiry-name" class={titleClass}><span aria-hidden="true">* </span>Full Name</label>
+    <input id="inquiry-name" type="text" name="name" required placeholder="Full Name" autocomplete="name" class:list={[fieldClass, 'h-11']} />
+  </div>
+  <div class="py-[5px]">
+    <label for="inquiry-phone" class={titleClass}><span aria-hidden="true">* </span>Phone</label>
+    <input id="inquiry-phone" type="tel" name="whatsapp" required placeholder="Phone" autocomplete="tel" class:list={[fieldClass, 'h-11']} />
+  </div>
+</div>
+
+<script>
+  // 单选题：与原站一致，再次点击已选项可取消
+  const survey = document.querySelector<HTMLElement>('[data-inquiry-survey]');
+  const form = survey?.closest('form');
+
+  if (survey && form) {
+    const clearMarks = () => {
+      survey.querySelectorAll<HTMLInputElement>('input[type="radio"]').forEach((radio) => {
+        delete radio.dataset.wasChecked;
+      });
+      survey.querySelectorAll<HTMLElement>('[data-survey-group]').forEach((group) => {
+        delete group.dataset.invalid;
+      });
+    };
+
+    survey.addEventListener('click', (event) => {
+      const target = event.target;
+      if (!(target instanceof HTMLInputElement) || target.type !== 'radio') return;
+
+      if (target.dataset.wasChecked === '1') {
+        target.checked = false;
+        delete target.dataset.wasChecked;
+      } else {
+        survey
+          .querySelectorAll<HTMLInputElement>(`input[type="radio"][name="${target.name}"]`)
+          .forEach((radio) => {
+            delete radio.dataset.wasChecked;
+          });
+        target.dataset.wasChecked = '1';
+      }
+
+      const group = target.closest<HTMLElement>('[data-survey-group]');
+      if (group && group.querySelector('input:checked')) delete group.dataset.invalid;
+    });
+
+    // reset 事件触发时表单值还没清空，等清空后再同步上传区显示
+    form.addEventListener('reset', () => {
+      clearMarks();
+      setTimeout(uploadSync, 0);
+    });
+
+    // PDF 上传：隐藏原生文件框，用按钮触发并显示文件名
+    const fileInput = survey.querySelector<HTMLInputElement>('input[type="file"]');
+    const uploadBtn = survey.querySelector<HTMLButtonElement>('[data-upload-btn]');
+    const nameEl = survey.querySelector<HTMLElement>('[data-upload-name]');
+    const clearBtn = survey.querySelector<HTMLButtonElement>('[data-upload-clear]');
+
+    function uploadSync() {
+      const file = fileInput?.files?.[0];
+      if (nameEl) {
+        nameEl.textContent = file ? file.name : '';
+        nameEl.classList.toggle('hidden', !file);
+      }
+      clearBtn?.classList.toggle('hidden', !file);
+    }
+
+    uploadBtn?.addEventListener('click', () => fileInput?.click());
+    fileInput?.addEventListener('change', uploadSync);
+    clearBtn?.addEventListener('click', () => {
+      if (fileInput) fileInput.value = '';
+      uploadSync();
+    });
+  }
+</script>

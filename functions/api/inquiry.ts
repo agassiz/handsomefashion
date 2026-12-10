@@ -1,3 +1,14 @@
+import {
+  ATTACHMENT_MAX_BYTES,
+  BUDGET_TIERS,
+  DELIVERY_WINDOWS,
+  DESIGN_NEEDS,
+  GARMENT_STYLES,
+  INQUIRY_PURPOSES,
+  QUANTITY_TIERS,
+  WHO_ARE_YOU,
+} from '../../src/data/inquiryOptions.ts';
+
 export interface InquiryEnv {
   TURNSTILE_SECRET_KEY?: string;
   RESEND_API_KEY?: string;
@@ -14,6 +25,13 @@ export interface WishlistPayloadItem {
   quantity: number;
 }
 
+export interface InquiryAttachment {
+  filename: string;
+  /** base64（不含 data: 前缀） */
+  content: string;
+  sizeBytes: number;
+}
+
 export interface ValidatedInquiry {
   type: InquiryMode;
   name: string;
@@ -25,6 +43,13 @@ export interface ValidatedInquiry {
   message?: string;
   productSku?: string;
   productTitle?: string;
+  buyerType?: string;
+  designNeed?: string;
+  garment?: string;
+  budget?: string;
+  delivery?: string;
+  purpose?: string;
+  attachment?: InquiryAttachment;
   items: WishlistPayloadItem[];
   pageUrl?: string;
   turnstileToken: string;
@@ -35,6 +60,11 @@ type ValidationResult =
   | { ok: false; error: string };
 
 const MAX_BODY_BYTES = 32 * 1024;
+// 带 PDF 附件时请求体为 base64（约 4/3 倍）加上文本字段
+const MAX_BODY_WITH_ATTACHMENT_BYTES = Math.ceil((ATTACHMENT_MAX_BYTES * 4) / 3) + MAX_BODY_BYTES;
+const BASE64_PATTERN = /^[A-Za-z0-9+/]+={0,2}$/;
+// "%PDF-" 的 base64 前缀
+const PDF_BASE64_PREFIX = 'JVBERi0';
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const VALID_MODES = new Set<InquiryMode>(['contact', 'product', 'wishlist', 'tracking']);
 
@@ -64,6 +94,50 @@ function asTrimmedString(value: unknown, maxLen: number): string | undefined {
   const trimmed = value.trim();
   if (!trimmed) return undefined;
   return trimmed.slice(0, maxLen);
+}
+
+function readSingleOption(
+  value: unknown,
+  allowed: readonly string[],
+  fieldLabel: string,
+): { ok: true; value?: string } | { ok: false; error: string } {
+  if (value === undefined || value === '') return { ok: true };
+  if (typeof value !== 'string' || !allowed.includes(value)) {
+    return { ok: false, error: `Invalid ${fieldLabel} selection.` };
+  }
+  return { ok: true, value };
+}
+
+function readAttachment(
+  value: unknown,
+): { ok: true; attachment?: InquiryAttachment } | { ok: false; error: string } {
+  if (value === undefined) return { ok: true };
+  if (!value || typeof value !== 'object' || Array.isArray(value)) {
+    return { ok: false, error: 'Invalid attachment.' };
+  }
+  const record = value as Record<string, unknown>;
+  const rawName = asTrimmedString(record.filename, 200);
+  const content = typeof record.content === 'string' ? record.content : '';
+  if (!rawName || !content) {
+    return { ok: false, error: 'Invalid attachment.' };
+  }
+  if (!BASE64_PATTERN.test(content) || content.length % 4 !== 0) {
+    return { ok: false, error: 'Invalid attachment.' };
+  }
+  if (!content.startsWith(PDF_BASE64_PREFIX)) {
+    return { ok: false, error: 'Only PDF files can be attached.' };
+  }
+  const padding = content.endsWith('==') ? 2 : content.endsWith('=') ? 1 : 0;
+  const sizeBytes = (content.length / 4) * 3 - padding;
+  if (sizeBytes > ATTACHMENT_MAX_BYTES) {
+    return {
+      ok: false,
+      error: `The PDF is too large (max ${ATTACHMENT_MAX_BYTES / 1024 / 1024} MB).`,
+    };
+  }
+  const base = rawName.replace(/\.pdf$/i, '').replace(/[^A-Za-z0-9._() -]/g, '_').slice(0, 100);
+  const filename = `${base || 'attachment'}.pdf`;
+  return { ok: true, attachment: { filename, content, sizeBytes } };
 }
 
 export function validateInquiryPayload(raw: unknown): ValidationResult {
@@ -109,9 +183,42 @@ export function validateInquiryPayload(raw: unknown): ValidationResult {
   }
 
   const message = asTrimmedString(record.message, 4000);
-  if (type !== 'tracking' && !message) {
+  const quantity = asTrimmedString(record.quantity, 160);
+  const buyerType = readSingleOption(record.buyerType, WHO_ARE_YOU, 'buyer type');
+  if (!buyerType.ok) return buyerType;
+  const designNeed = readSingleOption(record.designNeed, DESIGN_NEEDS, 'design requirement');
+  if (!designNeed.ok) return designNeed;
+  const garment = readSingleOption(record.garment, GARMENT_STYLES, 'garment style');
+  if (!garment.ok) return garment;
+  const budget = readSingleOption(record.budget, BUDGET_TIERS, 'budget');
+  if (!budget.ok) return budget;
+  const delivery = readSingleOption(record.delivery, DELIVERY_WINDOWS, 'delivery window');
+  if (!delivery.ok) return delivery;
+  const purpose = readSingleOption(record.purpose, INQUIRY_PURPOSES, 'inquiry purpose');
+  if (!purpose.ok) return purpose;
+  if (quantity && type === 'contact' && !(QUANTITY_TIERS as readonly string[]).includes(quantity)) {
+    return { ok: false, error: 'Invalid quantity selection.' };
+  }
+
+  // 联系页是问卷：与原站一致，身份、设计需求、数量、询盘目的、电话必填，补充说明可选；
+  // 产品页与心愿单仍要求填写说明
+  const whatsapp = asTrimmedString(record.whatsapp, 80);
+  if (type === 'contact') {
+    const missing: string[] = [];
+    if (!buyerType.value) missing.push('who you are');
+    if (!designNeed.value) missing.push('design requirements');
+    if (!quantity) missing.push('quantity');
+    if (!purpose.value) missing.push('purpose of the inquiry');
+    if (!whatsapp) missing.push('phone');
+    if (missing.length > 0) {
+      return { ok: false, error: `Please complete: ${missing.join(', ')}.` };
+    }
+  }
+  if ((type === 'product' || type === 'wishlist') && !message) {
     return { ok: false, error: 'Project details or inquiry message is required.' };
   }
+  const attachment = readAttachment(record.attachment);
+  if (!attachment.ok) return attachment;
 
   const items: WishlistPayloadItem[] = [];
   if (record.items !== undefined) {
@@ -151,12 +258,19 @@ export function validateInquiryPayload(raw: unknown): ValidationResult {
       name,
       email,
       company: asTrimmedString(record.company, 160),
-      whatsapp: asTrimmedString(record.whatsapp, 80),
-      quantity: asTrimmedString(record.quantity, 160),
+      whatsapp,
+      quantity,
       orderNumber,
       message,
       productSku: asTrimmedString(record.productSku, 80),
       productTitle: asTrimmedString(record.productTitle, 200),
+      buyerType: buyerType.value,
+      designNeed: designNeed.value,
+      garment: garment.value,
+      budget: budget.value,
+      delivery: delivery.value,
+      purpose: purpose.value,
+      attachment: attachment.attachment,
       items,
       pageUrl: asTrimmedString(record.pageUrl, 500),
       turnstileToken,
@@ -201,7 +315,19 @@ export function buildEmailContent(payload: ValidatedInquiry): {
       [payload.productSku, payload.productTitle].filter(Boolean).join(' - '),
     ]);
   }
+  if (payload.buyerType) rows.push(['Who Are You', payload.buyerType]);
+  if (payload.designNeed) rows.push(['Design Requirement', payload.designNeed]);
+  if (payload.garment) rows.push(['Garment Style', payload.garment]);
   if (payload.quantity) rows.push(['Estimated Quantity', payload.quantity]);
+  if (payload.budget) rows.push(['First Order Budget', payload.budget]);
+  if (payload.delivery) rows.push(['Expected Delivery', payload.delivery]);
+  if (payload.purpose) rows.push(['Inquiry Purpose', payload.purpose]);
+  if (payload.attachment) {
+    rows.push([
+      'Attachment',
+      `${payload.attachment.filename} (${Math.max(1, Math.round(payload.attachment.sizeBytes / 1024))} KB, attached to this email)`,
+    ]);
+  }
   if (payload.pageUrl) rows.push(['Source Page', payload.pageUrl]);
 
   const rowsHtml = rows
@@ -292,7 +418,8 @@ export async function handleInquiryRequest(
   }
 
   const rawBody = await request.text();
-  if (new TextEncoder().encode(rawBody).byteLength > MAX_BODY_BYTES) {
+  const bodyBytes = new TextEncoder().encode(rawBody).byteLength;
+  if (bodyBytes > MAX_BODY_WITH_ATTACHMENT_BYTES) {
     return jsonResponse(413, { ok: false, error: 'Request payload is too large.' });
   }
 
@@ -301,6 +428,15 @@ export async function handleInquiryRequest(
     parsedBody = JSON.parse(rawBody);
   } catch {
     return jsonResponse(400, { ok: false, error: 'Malformed JSON body.' });
+  }
+
+  // 不带附件的请求仍沿用原来的小体积上限
+  const hasAttachment =
+    !!parsedBody &&
+    typeof parsedBody === 'object' &&
+    (parsedBody as Record<string, unknown>).attachment !== undefined;
+  if (!hasAttachment && bodyBytes > MAX_BODY_BYTES) {
+    return jsonResponse(413, { ok: false, error: 'Request payload is too large.' });
   }
 
   const validation = validateInquiryPayload(parsedBody);
@@ -385,6 +521,13 @@ export async function handleInquiryRequest(
         subject: emailContent.subject,
         html: emailContent.html,
         text: emailContent.text,
+        ...(inquiry.attachment
+          ? {
+              attachments: [
+                { filename: inquiry.attachment.filename, content: inquiry.attachment.content },
+              ],
+            }
+          : {}),
       }),
     });
 

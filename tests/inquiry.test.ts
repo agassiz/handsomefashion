@@ -14,6 +14,15 @@ const VALID_ENV: InquiryEnv = {
   INQUIRY_TO_EMAIL: 'sales@handsomefashion.example.com',
 };
 
+// 联系页问卷的必填项（身份、设计需求、数量、询盘目的、电话）
+const CONTACT_REQUIRED = {
+  buyerType: 'Brand Owner',
+  designNeed: 'Just Add My Logo',
+  quantity: '100-199 Pieces',
+  purpose: 'Switching Supplier',
+  whatsapp: '+1 555 010 2030',
+};
+
 function makePostRequest(body: unknown): Request {
   return new Request('https://handsomefashion.example.com/api/inquiry', {
     method: 'POST',
@@ -96,6 +105,7 @@ test('returns 500 when required server environment variables are missing', async
       type: 'contact',
       name: 'Alex',
       email: 'alex@label.com',
+      ...CONTACT_REQUIRED,
       message: 'Need 100 hoodies',
       turnstileToken: 'tok-1',
     }),
@@ -119,6 +129,7 @@ test('returns 403 and skips Resend when Turnstile verification fails', async () 
       type: 'contact',
       name: 'Alex',
       email: 'alex@label.com',
+      ...CONTACT_REQUIRED,
       message: 'Quote please',
       turnstileToken: 'bad-token',
     }),
@@ -200,6 +211,7 @@ test('returns 502 without leaking secrets when Resend fails', async () => {
       type: 'contact',
       name: 'Alex',
       email: 'alex@label.com',
+      ...CONTACT_REQUIRED,
       message: 'Please send swatches',
       turnstileToken: 'valid-token',
     }),
@@ -217,4 +229,184 @@ test('escapeHtml & validateInquiryPayload helpers handle edge cases cleanly', ()
   assert.equal(escapeHtml(`<a href="x">'&`), `&lt;a href=&quot;x&quot;&gt;&#39;&amp;`);
   const invalid = validateInquiryPayload(['not', 'an', 'object']);
   assert.equal(invalid.ok, false);
+});
+
+function makeSuccessFetch(onResend: (body: Record<string, unknown>) => void): typeof fetch {
+  return async (input, init) => {
+    const url = String(input);
+    if (url.includes('turnstile')) {
+      return new Response(JSON.stringify({ success: true }), { status: 200 });
+    }
+    if (url.includes('api.resend.com/emails')) {
+      onResend(JSON.parse(String(init?.body)) as Record<string, unknown>);
+      return new Response(JSON.stringify({ id: 'email_456' }), { status: 200 });
+    }
+    throw new Error(`Unexpected URL: ${url}`);
+  };
+}
+
+// "%PDF-1.4\n" 的 base64，足以通过文件头检查
+const TINY_PDF_BASE64 = Buffer.from('%PDF-1.4\n1 0 obj\n<<>>\nendobj\n').toString('base64');
+
+const SURVEY_BASE = {
+  type: 'contact',
+  name: 'Alex',
+  email: 'alex@label.com',
+  turnstileToken: 'valid-token',
+  ...CONTACT_REQUIRED,
+};
+
+test('contact survey needs the required answers but not a free-text message', async () => {
+  for (const missing of ['buyerType', 'designNeed', 'quantity', 'purpose', 'whatsapp']) {
+    const body: Record<string, unknown> = { ...SURVEY_BASE };
+    delete body[missing];
+    const res = await handleInquiryRequest(makePostRequest(body), VALID_ENV);
+    assert.equal(res.status, 400, `missing ${missing} should be rejected`);
+  }
+
+  const badTier = await handleInquiryRequest(
+    makePostRequest({ ...SURVEY_BASE, quantity: 'a lot' }),
+    VALID_ENV,
+  );
+  assert.equal(badTier.status, 400);
+
+  let sent: Record<string, unknown> | undefined;
+  const ok = await handleInquiryRequest(
+    makePostRequest({ ...SURVEY_BASE, quantity: '200-499 Pieces' }),
+    VALID_ENV,
+    makeSuccessFetch((body) => {
+      sent = body;
+    }),
+  );
+  assert.equal(ok.status, 200);
+  assert.equal(sent?.attachments, undefined);
+});
+
+test('product and wishlist inquiries still require a message', async () => {
+  const res = await handleInquiryRequest(
+    makePostRequest({
+      type: 'product',
+      name: 'Alex',
+      email: 'alex@label.com',
+      productSku: 'HF-MN-201',
+      turnstileToken: 'valid-token',
+    }),
+    VALID_ENV,
+  );
+  assert.equal(res.status, 400);
+});
+
+test('survey answers are validated against the shared option lists and reach the email', async () => {
+  const badOption = await handleInquiryRequest(
+    makePostRequest({ ...SURVEY_BASE, buyerType: 'Pirate' }),
+    VALID_ENV,
+  );
+  assert.equal(badOption.status, 400);
+
+  const notString = await handleInquiryRequest(
+    makePostRequest({ ...SURVEY_BASE, garment: ['Jackets'] }),
+    VALID_ENV,
+  );
+  assert.equal(notString.status, 400);
+
+  let sent: Record<string, unknown> | undefined;
+  const res = await handleInquiryRequest(
+    makePostRequest({
+      ...SURVEY_BASE,
+      quantity: '500-999 Pieces',
+      buyerType: 'Vintage Streetwear',
+      garment: 'Hoodies & Sweatshirts',
+      budget: 'US$6,000-10,000',
+      delivery: 'Urgent (within 1 month)',
+      company: 'Studio <b>X</b>',
+    }),
+    VALID_ENV,
+    makeSuccessFetch((body) => {
+      sent = body;
+    }),
+  );
+  assert.equal(res.status, 200);
+  const html = String(sent?.html);
+  assert.match(html, /Vintage Streetwear/);
+  assert.match(html, /Hoodies &amp; Sweatshirts/);
+  assert.match(html, /US\$6,000-10,000/);
+  assert.match(html, /Studio &lt;b&gt;X&lt;\/b&gt;/);
+  assert.match(String(sent?.text), /Expected Delivery: Urgent/);
+});
+
+test('a PDF attachment is forwarded to Resend as base64 with a sanitized filename', async () => {
+  let sent: Record<string, unknown> | undefined;
+  const res = await handleInquiryRequest(
+    makePostRequest({
+      ...SURVEY_BASE,
+      attachment: { filename: '../tech pack<1>.PDF', content: TINY_PDF_BASE64 },
+    }),
+    VALID_ENV,
+    makeSuccessFetch((body) => {
+      sent = body;
+    }),
+  );
+  assert.equal(res.status, 200);
+  const attachments = sent?.attachments as Array<{ filename: string; content: string }>;
+  assert.equal(attachments.length, 1);
+  assert.equal(attachments[0].content, TINY_PDF_BASE64);
+  assert.match(attachments[0].filename, /^[A-Za-z0-9._() -]+\.pdf$/);
+  assert.ok(!attachments[0].filename.includes('/'));
+  assert.match(String(sent?.html), /attached to this email/);
+});
+
+test('rejects attachments that are not real PDFs or are too large', async () => {
+  const notPdf = await handleInquiryRequest(
+    makePostRequest({
+      ...SURVEY_BASE,
+      attachment: { filename: 'evil.pdf', content: Buffer.from('MZ binary').toString('base64') },
+    }),
+    VALID_ENV,
+  );
+  assert.equal(notPdf.status, 400);
+
+  const badBase64 = await handleInquiryRequest(
+    makePostRequest({
+      ...SURVEY_BASE,
+      attachment: { filename: 'x.pdf', content: 'JVBERi0***' },
+    }),
+    VALID_ENV,
+  );
+  assert.equal(badBase64.status, 400);
+
+  // 略超 5MB：请求体仍在上限内，由附件校验返回 400
+  const slightlyOver = Buffer.concat([
+    Buffer.from('%PDF-1.4\n'),
+    Buffer.alloc(5 * 1024 * 1024 + 1024, 65),
+  ]);
+  const overLimit = await handleInquiryRequest(
+    makePostRequest({
+      ...SURVEY_BASE,
+      attachment: { filename: 'big.pdf', content: slightlyOver.toString('base64') },
+    }),
+    VALID_ENV,
+  );
+  assert.equal(overLimit.status, 400);
+
+  // 明显超大：请求体超过上限，直接 413
+  const huge = Buffer.concat([Buffer.from('%PDF-1.4\n'), Buffer.alloc(8 * 1024 * 1024, 65)]);
+  const tooBig = await handleInquiryRequest(
+    makePostRequest({
+      ...SURVEY_BASE,
+      attachment: { filename: 'huge.pdf', content: huge.toString('base64') },
+    }),
+    VALID_ENV,
+  );
+  assert.equal(tooBig.status, 413);
+});
+
+test('requests without an attachment keep the small body limit', async () => {
+  const res = await handleInquiryRequest(
+    makePostRequest({
+      ...SURVEY_BASE,
+      message: 'x'.repeat(40 * 1024),
+    }),
+    VALID_ENV,
+  );
+  assert.equal(res.status, 413);
 });
