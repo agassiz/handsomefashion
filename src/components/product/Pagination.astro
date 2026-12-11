@@ -1,0 +1,27 @@
+---
+// 配合 Astro 的 paginate() 使用：传入 page 对象和第一页的地址。
+interface Props {
+  page: { currentPage: number; lastPage: number; url: { prev?: string; next?: string } };
+  base: string;
+}
+const { page, base } = Astro.props;
+const href = (n: number) => (n === 1 ? base : `${base}${n}/`);
+const nums = Array.from({ length: page.lastPage }, (_, i) => i + 1);
+const item = 'border border-border px-3 py-1.5 text-sm text-ink-muted transition-colors hover:border-accent hover:text-accent';
+---
+
+{
+  page.lastPage > 1 && (
+    <nav class="mt-10 flex flex-wrap items-center justify-center gap-2" aria-label="Pagination">
+      {page.url.prev && <a href={page.url.prev} rel="prev" class={item}>Prev</a>}
+      {nums.map((n) =>
+        n === page.currentPage ? (
+          <span aria-current="page" class="border border-accent bg-accent px-3 py-1.5 text-sm font-semibold text-white">{n}</span>
+        ) : (
+          <a href={href(n)} class={item}>{n}</a>
+        ),
+      )}
+      {page.url.next && <a href={page.url.next} rel="next" class={item}>Next</a>}
+    </nav>
+  )
+}

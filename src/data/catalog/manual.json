@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "retro-mesh-football-jersey",
+    "sku": "HF-JS-101",
+    "title": "Retro Mesh Football Street Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-football",
+    "attrs": {
+      "fabric": "240GSM Mesh",
+      "craft": "Full Sublimation",
+      "fit": "Oversized",
+      "color": "White"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Relaxed boxy football silhouette engineered with custom striped rib V-neck collar, breathable poly-mesh body, and high-density woven chest crest.",
+    "body": [
+      "Built for contemporary blockcore capsules, this football street jersey pairs authentic athletic ventilation with a wider streetwear drape. Custom Pantone collar ribs and jacquard cuffs can be matched to your brand colorway starting from 50 pieces per style."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "240GSM 100% Recycled Polyester Mesh"
+      },
+      {
+        "label": "Fit Profile",
+        "value": "Boxy Drop-Shoulder Street Fit"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Supported)"
+      },
+      {
+        "label": "Branding Options",
+        "value": "Sublimation, Silicone Badge, Tackle Twill, Woven Jock Tag"
+      }
+    ],
+    "images": [
+      "jersey-football-01-front",
+      "jersey-football-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": -99,
+    "generated": false
+  },
+  {
+    "slug": "heavyweight-basketball-jersey",
+    "sku": "HF-JS-102",
+    "title": "City Tackle-Twill Basketball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-basketball",
+    "attrs": {
+      "fabric": "260GSM Double-Knit Mesh",
+      "craft": "Tackle Twill Applique",
+      "fit": "Relaxed",
+      "color": "Burgundy"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Heavyweight sleeveless basketball jersey finished with striped knit armhole ribbing and authentic zig-zag stitched tackle-twill lettering.",
+    "body": [
+      "Designed for street-sports drops and club capsules, this double-knit basketball silhouette delivers substantial weight without losing airflow. Tackle-twill numbers and arched chest lettering are stitched cleanly over reinforced backing."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "260GSM Double-Knit Athletic Mesh"
+      },
+      {
+        "label": "Trim Detail",
+        "value": "Custom Striped Knit Neck & Armholes"
+      },
+      {
+        "label": "Applique",
+        "value": "Multi-Layer Tackle Twill + Satin Stitch"
+      },
+      {
+        "label": "Custom Sizing",
+        "value": "S - 3XL"
+      }
+    ],
+    "images": [
+      "jersey-basketball-01-front",
+      "jersey-basketball-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": -98,
+    "generated": false
+  },
+  {
+    "slug": "long-sleeve-moto-street-jersey",
+    "sku": "HF-JS-103",
+    "title": "Long Sleeve Moto Racing Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-racing",
+    "attrs": {
+      "fabric": "220GSM Interlock Dry-Fit",
+      "craft": "Full Sublimation",
+      "fit": "Regular",
+      "color": "Silver"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Motorsport-inspired long sleeve street jersey featuring full-panel cut-and-sew colorblocking, 3M reflective piping, and high-resolution sublimation graphics.",
+    "body": [
+      "Combining motocross paneling with modern streetwear proportions, this long sleeve jersey accepts edge-to-edge sponsor-style artwork before assembly so seams never interrupt your graphics."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "220GSM Moisture-Wicking Interlock"
+      },
+      {
+        "label": "Sleeve Construction",
+        "value": "Raglan Motorsport Cut with Ribbed Cuffs"
+      },
+      {
+        "label": "Graphic Tech",
+        "value": "Edge-to-Edge Sublimation + Silicone Chest Print"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 2XL"
+      }
+    ],
+    "images": [
+      "jersey-racing-01-front",
+      "jersey-racing-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": -97,
+    "generated": false
+  },
+  {
+    "slug": "piping-button-baseball-jersey",
+    "sku": "HF-JS-104",
+    "title": "Piping Button-Down Baseball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-baseball",
+    "attrs": {
+      "fabric": "280GSM Poly-Cotton Mesh",
+      "craft": "Embroidery",
+      "fit": "Regular",
+      "color": "Royal Blue"
+    },
+    "moq": "80 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Classic button-front streetwear baseball jersey featuring contrast braided piping along the placket and sleeves with heavy felt chain-stitch chest typography.",
+    "body": [
+      "Tailored for effortless layering over heavyweight hoodies or boxy tees, this baseball silhouette offers crisp piping contrast and custom engraved buttons matched to your private-label trim package."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "280GSM Breathable Poly-Cotton Blend"
+      },
+      {
+        "label": "Closure",
+        "value": "Custom Engraved Matte Buttons"
+      },
+      {
+        "label": "Embroidery",
+        "value": "Chenille / Felt Chain-Stitch Patch"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      }
+    ],
+    "images": [
+      "jersey-baseball-01-front",
+      "jersey-baseball-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": -96,
+    "generated": false
+  },
+  {
+    "slug": "heavyweight-acid-wash-hoodie",
+    "sku": "HF-MN-201",
+    "title": "Heavyweight Acid Wash Hoodie 520GSM",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "520GSM French Terry",
+      "craft": "Acid Wash",
+      "fit": "Oversized",
+      "color": "Charcoal"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Signature boxy drop-shoulder hoodie with double-lined drawstring-free hood, reinforced 2x2 heavyweight ribbing, and custom mineral acid wash patina.",
+    "body": [
+      "Our flagship menswear hoodie block pairs dense 520GSM loopback French terry with controlled mineral acid washing so every garment carries an authentic vintage character while staying within tight shrinkage tolerances (<3%)."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "520GSM 100% Combed Cotton French Terry"
+      },
+      {
+        "label": "Ribbing",
+        "value": "580GSM 2x2 Cotton Spandex Rib"
+      },
+      {
+        "label": "Wash Process",
+        "value": "Enzyme + Mineral Acid Wash (Pre-Shrunk)"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 2XL (Oversized Boxy Block)"
+      }
+    ],
+    "images": [
+      "mens-hoodies-01-front",
+      "mens-hoodies-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": -95,
+    "generated": false
+  },
+  {
+    "slug": "boxy-300gsm-graphic-tee",
+    "sku": "HF-MN-202",
+    "title": "Boxy 300GSM Puff Print Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "3D Puff Print",
+      "fit": "Oversized",
+      "color": "Black"
+    },
+    "moq": "100 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Thick-collar boxy streetwear tee crafted from 300GSM dry-hand cotton jersey with raised 3D puff screen printing and subtle garment enzyme fade.",
+    "body": [
+      "Engineered to hold a structured silhouette without stiffness, our 300GSM boxy tee features a thick, non-sagging collar rib and crisp raised puff prints tested against 30+ wash cycles."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "300GSM 16s Open-End / Combed Cotton"
+      },
+      {
+        "label": "Collar",
+        "value": "2.8cm High-Density 1x1 Rib Neckband"
+      },
+      {
+        "label": "Print Craft",
+        "value": "Multi-Screen Plastisol + Raised Puff Ink"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      }
+    ],
+    "images": [
+      "mens-tees-01-front",
+      "mens-tees-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": -94,
+    "generated": false
+  },
+  {
+    "slug": "cropped-washed-zip-hoodie",
+    "sku": "HF-WM-301",
+    "title": "Cropped Washed Two-Way Zip Hoodie",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "fabric": "440GSM French Terry",
+      "craft": "Pigment Dye",
+      "fit": "Cropped",
+      "color": "Dusty Pink"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Cropped women's streetwear zip hoodie featuring tailored shoulder slope, heavy brushed nickel two-way zipper, and tonal garment-dyed wash finish.",
+    "body": [
+      "Developed specifically for women's contemporary streetwear proportions, this cropped zip hoodie balances structured volume through the sleeves with a clean, snug waistband and custom-dyed zipper tape."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "440GSM 100% Organic Cotton Terry"
+      },
+      {
+        "label": "Hardware",
+        "value": "Custom Logo Puller Two-Way Metal Zipper"
+      },
+      {
+        "label": "Silhouette",
+        "value": "Cropped Waistband with Extended Sleeves"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XL"
+      }
+    ],
+    "images": [
+      "womens-outerwear-01-front",
+      "womens-outerwear-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": -93,
+    "generated": false
+  },
+  {
+    "slug": "youth-heavy-cotton-track-set",
+    "sku": "HF-KD-401",
+    "title": "Youth Heavy Cotton Track Set",
+    "category": "kids",
+    "subcategory": "kids-sets",
+    "attrs": {
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Sage Green"
+    },
+    "moq": "80 sets",
+    "leadTime": "18-24 days",
+    "summary": "Cozy two-piece youth hoodie and relaxed sweatpant set made with OEKO-TEX certified low-shrinkage cotton fleece and zero-drawstring safety hood.",
+    "body": [
+      "Built for family capsules and youth streetwear lines, our kids' track set follows strict child-garment safety guidelines—removing neck cords while retaining authentic oversized streetwear proportions."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "380GSM Combed Cotton Fleece"
+      },
+      {
+        "label": "Safety Standard",
+        "value": "Cord-Free Hood & Non-Toxic Water-Based Inks"
+      },
+      {
+        "label": "Waistband",
+        "value": "Encased Soft Elastic with Reinforced Stitching"
+      },
+      {
+        "label": "Size Range",
+        "value": "4Y - 14Y"
+      }
+    ],
+    "images": [
+      "kids-sets-01-front",
+      "kids-sets-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": -92,
+    "generated": false
+  }
+]

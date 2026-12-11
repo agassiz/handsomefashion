@@ -1,16 +1,13 @@
 ---
 import { Image } from 'astro:assets';
-import { getCollection } from 'astro:content';
+import { allProducts, productImage } from '@/lib/catalog';
 import { FEATURED_COLLECTION } from '@/data/homeData';
 import SectionHeading from './SectionHeading.astro';
 
-const featuredJerseys = (
-  await getCollection(
-    'products',
-    ({ data }) => !data.draft && data.featured && data.category === 'jersey',
-  )
-)
-  .sort((a, b) => a.data.order - b.data.order)
+// 首页精选：手写的 4 款球衣（带 featured 标记且在 jersey 大类），按 order 排序
+const featuredJerseys = allProducts
+  .filter((p) => p.featured && p.category === 'jersey' && !p.generated)
+  .sort((a, b) => a.order - b.order)
   .slice(0, 4);
 ---
 
@@ -48,18 +45,18 @@ const featuredJerseys = (
   <div class="site-container grid grid-cols-2 gap-x-3 gap-y-5 lg:grid-cols-4 lg:gap-[26px]">
     {
       featuredJerseys.map((product) => (
-        <a href={`/products/${product.id}/`} class="group block text-white">
+        <a href={`/products/${product.slug}/`} class="group block text-white">
           <span class="block overflow-hidden">
             <Image
-              src={product.data.images[0]}
-              alt={product.data.title}
+              src={productImage(product.images[0])}
+              alt={product.title}
               widths={[320, 640]}
               sizes="(min-width: 1024px) 22vw, 46vw"
               class="aspect-[311/418] w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
             />
           </span>
           <span class="mt-3 block px-1.5 text-sm font-medium uppercase transition-colors group-hover:text-accent lg:text-center lg:text-[17px] lg:leading-[1.5]">
-            {product.data.title}
+            {product.title}
           </span>
         </a>
       ))

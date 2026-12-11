@@ -1,5 +1,7 @@
-export const PRODUCT_CATEGORY_IDS = ['mens', 'womens', 'kids', 'jersey'] as const;
-export type ProductCategoryId = (typeof PRODUCT_CATEGORY_IDS)[number];
+import taxonomy from './catalog/taxonomy.json';
+
+export const PRODUCT_CATEGORY_IDS = taxonomy.categories.map((c) => c.id);
+export type ProductCategoryId = string;
 
 export interface ProductCategoryMeta {
   id: ProductCategoryId;
@@ -9,40 +11,14 @@ export interface ProductCategoryMeta {
   href: string;
 }
 
-export const PRODUCT_CATEGORIES: ProductCategoryMeta[] = [
-  {
-    id: 'mens',
-    name: "Men's Streetwear",
-    shortName: "Men's",
-    description:
-      'Heavyweight hoodies, boxy drop-shoulder tees, utility cargos, and distressed denim tailored for contemporary menswear labels.',
-    href: '/products/category/mens/',
-  },
-  {
-    id: 'womens',
-    name: "Women's Streetwear",
-    shortName: "Women's",
-    description:
-      'Cropped zip hoodies, washed baby tees, tailored track sets, and structured knitwear engineered with precision grading.',
-    href: '/products/category/womens/',
-  },
-  {
-    id: 'kids',
-    name: "Kids' Streetwear",
-    shortName: "Kids'",
-    description:
-      'Soft combed-cotton youth hoodies, sets, and graphic tees produced under strict child-safe dye and trim standards.',
-    href: '/products/category/kids/',
-  },
-  {
-    id: 'jersey',
-    name: 'Jersey & Sports',
-    shortName: 'Jersey',
-    description:
-      'Sublimated mesh football jerseys, heavyweight basketball silhouettes, and retro athletic tops with custom tackle twill.',
-    href: '/products/category/jersey/',
-  },
-];
+/** 商品大类：唯一来源是 src/data/catalog/taxonomy.json（由 catalog.config.json 生成）。 */
+export const PRODUCT_CATEGORIES: ProductCategoryMeta[] = taxonomy.categories.map((c) => ({
+  id: c.id,
+  name: c.name,
+  shortName: c.shortName,
+  description: c.description,
+  href: `/products/category/${c.id}/`,
+}));
 
 export const NEWS_CATEGORY_IDS = [
   'product-news',

@@ -36,7 +36,7 @@ blocks:
       - AATCC wash-fastness & rub-fastness checks
       - Pantone-matched ink mixing for consistent reorders
       - Custom strike-off panels delivered during sampling
-    image: ../../../assets/images/products/mens-tee-01.jpg
+    image: ../../../assets/images/catalog/mens-tees-01-front.jpg
     imageAlt: Boxy black tee with raised pink puff print
     reverse: false
   - type: cta

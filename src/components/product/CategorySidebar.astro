@@ -1,11 +1,14 @@
 ---
 import { PRODUCT_CATEGORIES, type ProductCategoryId } from '@/data/categories';
+import { categoryHref, taxonomy } from '@/lib/catalog';
 
 export interface Props {
   current?: ProductCategoryId;
+  currentSub?: string;
 }
 
-const { current } = Astro.props;
+const { current, currentSub } = Astro.props;
+const subs = taxonomy.categories.find((c) => c.id === current)?.children ?? [];
 const links = [
   { label: 'All Products', href: '/products/', active: !current },
   ...PRODUCT_CATEGORIES.map((category) => ({
@@ -29,6 +32,38 @@ const links = [
           >
             <span aria-hidden="true">&rsaquo;</span>
             {link.label}
+          </a>
+          {link.active && subs.length > 0 && (
+            <ul class="pb-2 pl-6">
+              {subs.map((sub) => (
+                <li>
+                  <a
+                    href={categoryHref(sub.id)}
+                    aria-current={sub.id === currentSub ? 'page' : undefined}
+                    class="block py-1 text-xs text-ink-subtle transition-colors hover:text-accent aria-[current=page]:font-semibold aria-[current=page]:text-accent"
+                  >
+                    {sub.name} ({sub.count})
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+
+  <h2 class="mt-8 text-2xl font-bold text-ink lg:text-[27px]">Collections</h2>
+  <ul class="mt-4 grid grid-cols-2 gap-x-3 bg-surface-hover/40 lg:block">
+    {
+      taxonomy.collections.map((collection) => (
+        <li class="border-b border-border">
+          <a
+            href={`/collections/${collection.id}/`}
+            class="flex items-center gap-1.5 px-2 py-2.5 text-sm text-ink-muted transition-colors hover:text-accent"
+          >
+            <span aria-hidden="true">&rsaquo;</span>
+            {collection.name}
           </a>
         </li>
       ))

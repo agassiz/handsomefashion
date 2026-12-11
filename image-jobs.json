@@ -1,0 +1,318 @@
+{
+  "defaults": {
+    "prefix": "Use case: photorealistic-natural\nAsset type: ecommerce product photo for a manufacturer website\nStyle/medium: photorealistic studio photography, natural fabric texture, one subject, plain backdrop",
+    "suffix": "Avoid: brand names, real logos, readable words, watermark, extra fingers, distorted hands, plastic skin, CGI look."
+  },
+  "jobs": [
+    {
+      "name": "catalog/mens-tees-02-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing a plain heavyweight t-shirt and dark trousers, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a boxy tee in washed navy."
+    },
+    {
+      "name": "catalog/mens-tees-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same boxy tee in washed navy seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/mens-tees-03-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing a plain heavyweight t-shirt and dark trousers, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a graphic tee in sand."
+    },
+    {
+      "name": "catalog/mens-tees-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same graphic tee in sand seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/mens-hoodies-02-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing a heavyweight hoodie and dark cargo pants, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a zip hoodie in forest green."
+    },
+    {
+      "name": "catalog/mens-hoodies-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same zip hoodie in forest green seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/mens-hoodies-03-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing a heavyweight hoodie and dark cargo pants, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a pullover hoodie in charcoal."
+    },
+    {
+      "name": "catalog/mens-hoodies-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same pullover hoodie in charcoal seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/mens-pants-01-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing wide-leg pants and a plain tee, full length, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a cargo pant in sand."
+    },
+    {
+      "name": "catalog/mens-pants-01-back",
+      "size": "P",
+      "prompt": "Primary request: the same cargo pant in sand seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/mens-pants-02-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing wide-leg pants and a plain tee, full length, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a sweatpant in washed navy."
+    },
+    {
+      "name": "catalog/mens-pants-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same sweatpant in washed navy seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/mens-pants-03-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing wide-leg pants and a plain tee, full length, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a track pant in charcoal."
+    },
+    {
+      "name": "catalog/mens-pants-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same track pant in charcoal seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/womens-tops-01-front",
+      "size": "P",
+      "prompt": "Primary request: a woman wearing a fitted cropped top and wide trousers, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a baby tee in off white."
+    },
+    {
+      "name": "catalog/womens-tops-01-back",
+      "size": "P",
+      "prompt": "Primary request: the same baby tee in off white seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/womens-tops-02-front",
+      "size": "P",
+      "prompt": "Primary request: a woman wearing a fitted cropped top and wide trousers, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a cropped tee in sage green."
+    },
+    {
+      "name": "catalog/womens-tops-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same cropped tee in sage green seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/womens-tops-03-front",
+      "size": "P",
+      "prompt": "Primary request: a woman wearing a fitted cropped top and wide trousers, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a tank in black."
+    },
+    {
+      "name": "catalog/womens-tops-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same tank in black seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/womens-outerwear-02-front",
+      "size": "P",
+      "prompt": "Primary request: a woman wearing a cropped zip jacket and straight pants, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a track jacket in washed navy."
+    },
+    {
+      "name": "catalog/womens-outerwear-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same track jacket in washed navy seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/womens-outerwear-03-front",
+      "size": "P",
+      "prompt": "Primary request: a woman wearing a cropped zip jacket and straight pants, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a bomber in sand."
+    },
+    {
+      "name": "catalog/womens-outerwear-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same bomber in sand seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/womens-bottoms-01-front",
+      "size": "P",
+      "prompt": "Primary request: a woman wearing wide-leg pants and a fitted top, full length, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a wide-leg pant in charcoal."
+    },
+    {
+      "name": "catalog/womens-bottoms-01-back",
+      "size": "P",
+      "prompt": "Primary request: the same wide-leg pant in charcoal seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/womens-bottoms-02-front",
+      "size": "P",
+      "prompt": "Primary request: a woman wearing wide-leg pants and a fitted top, full length, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a jogger in sand."
+    },
+    {
+      "name": "catalog/womens-bottoms-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same jogger in sand seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/womens-bottoms-03-front",
+      "size": "P",
+      "prompt": "Primary request: a woman wearing wide-leg pants and a fitted top, full length, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a sweat short in forest green."
+    },
+    {
+      "name": "catalog/womens-bottoms-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same sweat short in forest green seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/kids-sets-02-front",
+      "size": "P",
+      "prompt": "Primary request: a children's hoodie and jogger set displayed on a plain ghost mannequin without a head, seamless light grey studio backdrop, soft even light. The item is a hoodie set in sand."
+    },
+    {
+      "name": "catalog/kids-sets-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same hoodie set in sand seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/kids-sets-03-front",
+      "size": "P",
+      "prompt": "Primary request: a children's hoodie and jogger set displayed on a plain ghost mannequin without a head, seamless light grey studio backdrop, soft even light. The item is a jogger set in dusty pink."
+    },
+    {
+      "name": "catalog/kids-sets-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same jogger set in dusty pink seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/kids-tops-01-front",
+      "size": "P",
+      "prompt": "Primary request: a children's graphic t-shirt displayed on a plain ghost mannequin without a head, seamless light grey studio backdrop, soft even light. The item is a graphic tee in white."
+    },
+    {
+      "name": "catalog/kids-tops-01-back",
+      "size": "P",
+      "prompt": "Primary request: the same graphic tee in white seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/kids-tops-02-front",
+      "size": "P",
+      "prompt": "Primary request: a children's graphic t-shirt displayed on a plain ghost mannequin without a head, seamless light grey studio backdrop, soft even light. The item is a long sleeve tee in royal blue."
+    },
+    {
+      "name": "catalog/kids-tops-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same long sleeve tee in royal blue seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/kids-tops-03-front",
+      "size": "P",
+      "prompt": "Primary request: a children's graphic t-shirt displayed on a plain ghost mannequin without a head, seamless light grey studio backdrop, soft even light. The item is a graphic tee in off white."
+    },
+    {
+      "name": "catalog/kids-tops-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same graphic tee in off white seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/kids-outerwear-01-front",
+      "size": "P",
+      "prompt": "Primary request: a children's zip hoodie displayed on a plain ghost mannequin without a head, seamless light grey studio backdrop, soft even light. The item is a zip hoodie in forest green."
+    },
+    {
+      "name": "catalog/kids-outerwear-01-back",
+      "size": "P",
+      "prompt": "Primary request: the same zip hoodie in forest green seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/kids-outerwear-02-front",
+      "size": "P",
+      "prompt": "Primary request: a children's zip hoodie displayed on a plain ghost mannequin without a head, seamless light grey studio backdrop, soft even light. The item is a track jacket in charcoal."
+    },
+    {
+      "name": "catalog/kids-outerwear-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same track jacket in charcoal seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/kids-outerwear-03-front",
+      "size": "P",
+      "prompt": "Primary request: a children's zip hoodie displayed on a plain ghost mannequin without a head, seamless light grey studio backdrop, soft even light. The item is a zip hoodie in burgundy."
+    },
+    {
+      "name": "catalog/kids-outerwear-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same zip hoodie in burgundy seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/jersey-football-02-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing an oversized mesh football jersey with a large number and jeans, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a mesh football top in royal blue."
+    },
+    {
+      "name": "catalog/jersey-football-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same mesh football top in royal blue seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/jersey-football-03-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing an oversized mesh football jersey with a large number and jeans, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a football jersey in forest green."
+    },
+    {
+      "name": "catalog/jersey-football-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same football jersey in forest green seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/jersey-basketball-02-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing a heavyweight basketball jersey with tackle twill lettering and shorts, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a mesh tank jersey in white."
+    },
+    {
+      "name": "catalog/jersey-basketball-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same mesh tank jersey in white seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/jersey-basketball-03-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing a heavyweight basketball jersey with tackle twill lettering and shorts, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a basketball jersey in burgundy."
+    },
+    {
+      "name": "catalog/jersey-basketball-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same basketball jersey in burgundy seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/jersey-baseball-02-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing a button-down baseball jersey with piping and denim, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a button-down jersey in off white."
+    },
+    {
+      "name": "catalog/jersey-baseball-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same button-down jersey in off white seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/jersey-baseball-03-front",
+      "size": "P",
+      "prompt": "Primary request: a man wearing a button-down baseball jersey with piping and denim, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a baseball jersey in burgundy."
+    },
+    {
+      "name": "catalog/jersey-baseball-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same baseball jersey in burgundy seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/jersey-racing-02-front",
+      "size": "P",
+      "prompt": "Primary request: a woman wearing a long sleeve racing jersey with star patches and cargo pants, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a moto long sleeve in black."
+    },
+    {
+      "name": "catalog/jersey-racing-02-back",
+      "size": "P",
+      "prompt": "Primary request: the same moto long sleeve in black seen from the back, same backdrop, framing and lighting."
+    },
+    {
+      "name": "catalog/jersey-racing-03-front",
+      "size": "P",
+      "prompt": "Primary request: a woman wearing a long sleeve racing jersey with star patches and cargo pants, seamless light grey studio backdrop, framed head to mid-thigh, soft even light. The item is a racing jersey in sand."
+    },
+    {
+      "name": "catalog/jersey-racing-03-back",
+      "size": "P",
+      "prompt": "Primary request: the same racing jersey in sand seen from the back, same backdrop, framing and lighting."
+    }
+  ]
+}

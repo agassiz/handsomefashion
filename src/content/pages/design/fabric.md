@@ -31,7 +31,7 @@ blocks:
       - Reactive, pigment, and mineral-dye vat processes
       - Matching rib cuffs and waistbands dyed in the same bath
       - OEKO-TEX compliant non-toxic dyestuffs
-    image: ../../../assets/images/products/mens-hoodie-01.jpg
+    image: ../../../assets/images/catalog/mens-hoodies-01-front.jpg
     imageAlt: Custom dyed heavyweight French terry hoodie
     reverse: true
   - type: cta

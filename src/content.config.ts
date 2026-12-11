@@ -1,33 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
-import { NEWS_CATEGORY_IDS, PRODUCT_CATEGORY_IDS } from './data/categories';
-
-const products = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/products' }),
-  schema: ({ image }) =>
-    z.object({
-      title: z.string().min(1),
-      sku: z.string().min(1),
-      category: z.enum(PRODUCT_CATEGORY_IDS),
-      images: z.array(image()).min(1),
-      moq: z.string().min(1),
-      fabric: z.string().min(1),
-      craft: z.string().min(1),
-      leadTime: z.string().min(1),
-      summary: z.string().min(1),
-      specs: z
-        .array(
-          z.object({
-            label: z.string().min(1),
-            value: z.string().min(1),
-          }),
-        )
-        .default([]),
-      featured: z.boolean().default(false),
-      order: z.number().int().default(100),
-      draft: z.boolean().default(false),
-    }),
-});
+import { NEWS_CATEGORY_IDS } from './data/categories';
 
 const pages = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
@@ -169,7 +142,6 @@ const news = defineCollection({
 });
 
 export const collections = {
-  products,
   pages,
   news,
 };

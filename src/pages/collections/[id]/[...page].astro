@@ -1,0 +1,37 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CategorySidebar from '@/components/product/CategorySidebar.astro';
+import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
+import ProductCard from '@/components/product/ProductCard.astro';
+import Pagination from '@/components/product/Pagination.astro';
+import { PAGE_SIZE, cardProps, productsInCollection, taxonomy } from '@/lib/catalog';
+
+export const getStaticPaths = (({ paginate }) =>
+  taxonomy.collections.flatMap((collection) =>
+    paginate(productsInCollection(collection.id), { pageSize: PAGE_SIZE, params: { id: collection.id }, props: { collection } }),
+  )) satisfies GetStaticPaths;
+
+const { page, collection } = Astro.props;
+---
+
+<BaseLayout
+  title={`${collection.name} Collection${page.currentPage > 1 ? ` – Page ${page.currentPage}` : ''}`}
+  description={collection.description}
+>
+  <Breadcrumb crumbs={[{ label: 'Products', href: '/products/' }, { label: `${collection.name} Collection` }]} />
+
+  <section class="site-container grid gap-8 py-8 lg:grid-cols-[300px_1fr] lg:gap-[30px] lg:py-10">
+    <CategorySidebar />
+
+    <div>
+      <h1 class="text-2xl font-bold text-ink lg:text-[27px]">{collection.name} Collection</h1>
+      <p class="mt-2 text-sm leading-relaxed text-ink-muted">{collection.description}</p>
+      <p class="my-4 bg-surface-hover px-3 py-2.5 text-sm text-ink-muted">{page.total} results</p>
+      <div class="grid grid-cols-2 gap-x-5 gap-y-8 xl:grid-cols-4">
+        {page.data.map((product) => <ProductCard {...cardProps(product)} />)}
+      </div>
+      <Pagination page={page} base={`/collections/${collection.id}/`} />
+    </div>
+  </section>
+</BaseLayout>

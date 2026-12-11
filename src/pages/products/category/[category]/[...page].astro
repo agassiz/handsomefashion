@@ -1,0 +1,58 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CategorySidebar from '@/components/product/CategorySidebar.astro';
+import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
+import ProductCard from '@/components/product/ProductCard.astro';
+import Pagination from '@/components/product/Pagination.astro';
+import { PAGE_SIZE, cardProps, categoryEntries, categoryHref, productsInCategory, taxonomy } from '@/lib/catalog';
+
+export const getStaticPaths = (({ paginate }) =>
+  categoryEntries().flatMap((entry) =>
+    paginate(productsInCategory(entry.id), { pageSize: PAGE_SIZE, params: { category: entry.id }, props: { entry } }),
+  )) satisfies GetStaticPaths;
+
+const { page, entry } = Astro.props;
+const topId = entry.parent?.id ?? entry.id;
+const children = taxonomy.categories.find((c) => c.id === topId)?.children ?? [];
+const crumbs = [
+  { label: 'Products', href: '/products/' },
+  ...(entry.parent ? [{ label: entry.parent.name, href: categoryHref(entry.parent.id) }] : []),
+  { label: entry.name },
+];
+const title = entry.parent ? `${entry.parent.shortName} ${entry.name}` : entry.name;
+---
+
+<BaseLayout
+  title={`${title}${page.currentPage > 1 ? ` – Page ${page.currentPage}` : ''}`}
+  description={entry.description}
+>
+  <Breadcrumb crumbs={crumbs} />
+
+  <section class="site-container grid gap-8 py-8 lg:grid-cols-[300px_1fr] lg:gap-[30px] lg:py-10">
+    <CategorySidebar current={topId} currentSub={entry.parent ? entry.id : undefined} />
+
+    <div>
+      <h1 class="text-2xl font-bold text-ink lg:text-[27px]">{title}</h1>
+      <p class="mt-2 text-sm leading-relaxed text-ink-muted">{entry.description}</p>
+      {
+        !entry.parent && (
+          <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+            {children.map((c) => (
+              <li>
+                <a href={categoryHref(c.id)} class="border border-border bg-surface px-3 py-1.5 text-ink-muted transition-colors hover:border-accent hover:text-accent">
+                  {c.name} ({c.count})
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+      <p class="my-4 bg-surface-hover px-3 py-2.5 text-sm text-ink-muted">{page.total} results</p>
+      <div class="grid grid-cols-2 gap-x-5 gap-y-8 xl:grid-cols-4">
+        {page.data.map((product) => <ProductCard {...cardProps(product)} />)}
+      </div>
+      <Pagination page={page} base={categoryHref(entry.id)} />
+    </div>
+  </section>
+</BaseLayout>
