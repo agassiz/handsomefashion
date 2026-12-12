@@ -11,7 +11,7 @@ export interface ProductCategoryMeta {
   href: string;
 }
 
-/** 商品大类：唯一来源是 src/data/catalog/taxonomy.json（由 catalog.config.json 生成）。 */
+/** 商品大类：唯一来源是 src/data/catalog/taxonomy.json（由产品管理后台发布生成）。 */
 export const PRODUCT_CATEGORIES: ProductCategoryMeta[] = taxonomy.categories.map((c) => ({
   id: c.id,
   name: c.name,

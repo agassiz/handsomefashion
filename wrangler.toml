@@ -1,3 +1,17 @@
 name = "handsomefashion"
 compatibility_date = "2026-01-01"
 pages_build_output_dir = "dist"
+
+# 后台数据库（产品、分类、属性、合集、图片元数据、发布记录）
+[[d1_databases]]
+binding = "DB"
+database_name = "handsomefashion-catalog"
+database_id = "c3b46dba-97e4-4410-bd68-e729b620eb3e"
+migrations_dir = "migrations"
+
+# 后台配置（公开值；用户名、密码哈希、会话密钥、GitHub 令牌均为 Secret）
+[vars]
+ADMIN_HOST = "handsomefashion.ctakit.com"
+GITHUB_REPO = "agassiz/handsomefashion"
+# 首次上线先发布到测试分支验证，确认无误后改为 main
+GITHUB_BRANCH = "admin-publish-test"

@@ -3,3 +3,18 @@ TURNSTILE_SECRET_KEY=1x0000000000000000000000000000000AA
 RESEND_API_KEY=re_xxxxxxxxxxxxxxxxx
 INQUIRY_FROM_EMAIL=noreply@yourdomain.com
 INQUIRY_TO_EMAIL=sales@yourdomain.com
+
+# 产品管理后台（/admin）。线上 ADMIN_HOST / GITHUB_REPO / GITHUB_BRANCH 写在 wrangler.toml 的 [vars]
+ADMIN_HOST=admin.yourdomain.com
+GITHUB_REPO=owner/repo
+GITHUB_BRANCH=main
+# 以下线上作为 Secret 配置
+ADMIN_USERNAME=admin
+# 密码哈希：node --experimental-strip-types scripts/hash-admin-password.ts 生成
+ADMIN_PASSWORD_HASH=pbkdf2-sha256$100000$<salt>$<hash>
+# 会话 Cookie 签名密钥：随机长字符串，例如 openssl rand -base64 48
+SESSION_SECRET=change-me
+# 细粒度令牌：仅本仓库 Contents 读写 + Commit statuses 只读
+GITHUB_TOKEN=github_pat_xxxxxxxx
+# 仅本地：为 1 且从 localhost 访问时跳过登录校验（线上域名无效）
+ADMIN_DEV_BYPASS=1

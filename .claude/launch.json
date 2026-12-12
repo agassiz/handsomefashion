@@ -21,6 +21,30 @@
         "4329"
       ],
       "port": 4329
+    },
+    {
+      "name": "admin",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "wrangler",
+        "pages",
+        "dev",
+        "--port",
+        "8788",
+        "--d1",
+        "DB=hf-local",
+        "--persist-to",
+        ".wrangler/state",
+        "--binding",
+        "ADMIN_DEV_BYPASS=1",
+        "--binding",
+        "ADMIN_USERNAME=local-admin",
+        "--binding",
+        "GITHUB_REPO=agassiz/handsomefashion",
+        "--binding",
+        "GITHUB_BRANCH=main"
+      ],
+      "port": 8788
     }
   ]
 }

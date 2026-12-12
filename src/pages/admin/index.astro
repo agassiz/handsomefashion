@@ -1,0 +1,19 @@
+---
+// 产品管理后台入口：整页由 Preact 在浏览器端渲染，只在 /admin 加载。
+// 访问控制由 Cloudflare Access 负责，API 端逐请求校验身份。
+import '@/styles/global.css';
+import App from '@/admin/App';
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>产品管理后台</title>
+  </head>
+  <body class="theme-light">
+    <App client:only="preact" />
+  </body>
+</html>

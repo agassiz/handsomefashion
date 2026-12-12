@@ -1,4 +1,5 @@
-// 商品目录的唯一数据入口：数据来自 src/data/catalog/*.json（由 gen-catalog.mjs 生成，或由真实产品表导入）。
+// 商品目录的唯一数据入口：数据来自 src/data/catalog/*.json。
+// 这两个 JSON 由产品管理后台（/admin）“发布”时从 D1 导出并提交，勿手改；改产品请在后台操作。
 // 页面、筛选、推荐都只通过这里取数；换品类或换成真实数据时，这个文件不用改。
 import type { ImageMetadata } from 'astro';
 import rawProducts from '../data/catalog/products.json';
@@ -21,7 +22,7 @@ export interface Product {
   tags: string[];
   featured: boolean;
   order: number;
-  /** true = 由 gen-catalog 生成的底稿；false = 来自用户的真实产品表。仅用于交付时提示哪些信息需要确认。 */
+  /** true = 底稿（信息待确认）；false = 已确认的真实产品。后台列表中标为“底稿待确认”。 */
   generated: boolean;
 }
 
