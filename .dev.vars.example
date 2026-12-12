@@ -10,7 +10,7 @@ GITHUB_REPO=owner/repo
 GITHUB_BRANCH=main
 # 以下线上作为 Secret 配置
 ADMIN_USERNAME=admin
-# 密码哈希：node --experimental-strip-types scripts/hash-admin-password.ts 生成
+# 密码哈希：线上用 node --experimental-strip-types scripts/hash-admin-password.ts <项目名> 设置
 ADMIN_PASSWORD_HASH=pbkdf2-sha256$100000$<salt>$<hash>
 # 会话 Cookie 签名密钥：随机长字符串，例如 openssl rand -base64 48
 SESSION_SECRET=change-me

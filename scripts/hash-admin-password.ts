@@ -1,7 +1,14 @@
-// 生成后台管理员密码哈希：在终端输入两次密码（不回显），哈希输出到 stdout，可直接管道给 wrangler：
-//   node --experimental-strip-types scripts/hash-admin-password.ts | npx wrangler pages secret put ADMIN_PASSWORD_HASH --project-name handsomefashion
-// 提示文字走 stderr，密码本身不落盘、不显示。
+// 设置后台管理员密码：在终端输入两次密码（不回显），生成 PBKDF2 哈希后直接交给 wrangler 存为 Pages Secret。
+//   node --experimental-strip-types scripts/hash-admin-password.ts <Pages 项目名>
+// 只有两次输入一致且长度达标才会上传，避免把空值写进 Secret；密码本身不落盘、不显示。
+import { spawnSync } from 'node:child_process';
 import { hashPassword } from '../functions/lib/admin-auth.ts';
+
+const project = process.argv[2];
+if (!project) {
+  console.error('用法：node --experimental-strip-types scripts/hash-admin-password.ts <Pages 项目名>');
+  process.exit(1);
+}
 
 const MIN_LENGTH = 12;
 
@@ -45,5 +52,9 @@ if ((await readHidden('再输入一次：')) !== password) {
   console.error('两次输入不一致，未生成。');
   process.exit(1);
 }
-process.stdout.write(await hashPassword(password));
-console.error('已生成密码哈希。');
+const hash = await hashPassword(password);
+const result = spawnSync('npx', ['wrangler', 'pages', 'secret', 'put', 'ADMIN_PASSWORD_HASH', '--project-name', project], {
+  input: hash,
+  stdio: ['pipe', 'inherit', 'inherit'],
+});
+process.exit(result.status ?? 1);
