@@ -14,3 +14,9 @@ migrations_dir = "migrations"
 ADMIN_HOST = "www.handsomefashion.cn"
 GITHUB_REPO = "agassiz/handsomefashion"
 GITHUB_BRANCH = "main"
+
+# 询盘表单：发件人需在 Resend 已验证的域名下；收件人为询盘接收邮箱
+INQUIRY_FROM_EMAIL = "Handsome Fashion <noreply@handsomefashion.cn>"
+INQUIRY_TO_EMAIL = "viya@handsomefashion.cn"
+# Turnstile 前端站点密钥（公开值，构建时注入页面）；后端 TURNSTILE_SECRET_KEY 为 Secret
+PUBLIC_TURNSTILE_SITE_KEY = "0x4AAAAAAG0VVjmjIzP_k2Zd"
