@@ -1,0 +1,33 @@
+---
+// 详情页侧栏的深色卖点卡片，按钮跳到页面内的询盘表单
+import { SUPPLIER_PROMOS } from '@/data/productDetail';
+
+export interface Props {
+  /** 按钮跳转的锚点 */
+  href?: string;
+}
+
+const { href = '#product-inquiry' } = Astro.props;
+---
+
+<div class="space-y-6">
+  {
+    SUPPLIER_PROMOS.map((card) => (
+      <div class="bg-band p-[18px] text-white">
+        <h3 class="text-[22px] leading-[30px] font-bold">{card.title}</h3>
+        <p class="mt-4 text-[15px] leading-6">{card.intro}</p>
+        <ul class="text-[15px] leading-6">
+          {card.points.map((point) => (
+            <li>{point}</li>
+          ))}
+        </ul>
+        <a
+          href={href}
+          class="mt-6 inline-block rounded-[3px] bg-accent px-[35px] py-[10px] text-[15px] text-white transition-colors hover:bg-accent-hover"
+        >
+          {card.cta}
+        </a>
+      </div>
+    ))
+  }
+</div>

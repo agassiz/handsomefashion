@@ -3,50 +3,9 @@ import { Image } from 'astro:assets';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
 import InquiryForm from '@/components/forms/InquiryForm.astro';
-import BrandLogo from '@/components/global/BrandLogo.astro';
+import ContactCard from '@/components/blocks/ContactCard.astro';
 import { SITE_CONFIG } from '@/data/site';
 import contactModel from '@/assets/images/contact/contact-model.jpg';
-
-const { contactPerson } = SITE_CONFIG;
-// 实心图标（24x24，fill=currentColor），样式对齐参考页的联系人卡片
-const ICONS = {
-  user: '<circle cx="12" cy="7" r="4.5"/><path d="M3.5 21.5c0-4.4 3.8-7.5 8.5-7.5s8.5 3.1 8.5 7.5z"/>',
-  mail: '<path d="M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v.4l-10 6.2L2 6.4z"/><path d="M2 8.8l9.5 5.9a1 1 0 0 0 1 0L22 8.8V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/>',
-  phone:
-    '<path d="M21.6 16.6v3.3a1.9 1.9 0 0 1-2.1 1.9A18.9 18.9 0 0 1 2.2 4.5 1.9 1.9 0 0 1 4.1 2.4h3.3a1.9 1.9 0 0 1 1.9 1.6c.1.9.4 1.8.7 2.7a1.9 1.9 0 0 1-.4 2L8.2 10.1a15.2 15.2 0 0 0 5.7 5.7l1.4-1.4a1.9 1.9 0 0 1 2-.4c.9.3 1.8.6 2.7.7a1.9 1.9 0 0 1 1.6 1.9z"/>',
-  qrcode:
-    '<path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm1-9h2v2H6zm10 0h2v2h-2zM6 16h2v2H6zm7-3h2v2h-2zm2 2h2v2h-2zm2-2h4v2h-4zm-4 4h2v4h-2zm4 2h2v2h-2zm2-2h2v2h-2zm0 2h2v2h-2z"/>',
-  whatsapp:
-    '<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.9a8.1 8.1 0 1 1-4.2 15l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 0 1 12 3.9z"/><path d="M8.9 7.4c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.6 1.1 2.8.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3l-.4-.3-1.8-.9c-.3-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.6.1a6.6 6.6 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4z"/>',
-  wechat:
-    '<path d="M9.4 3C5.3 3 2 5.8 2 9.2c0 2 1.1 3.7 2.8 4.9l-.7 2.2 2.6-1.3c.8.2 1.7.4 2.7.4h.5a5.5 5.5 0 0 1-.2-1.5c0-3.4 3.2-6.1 7.2-6.1h.6C16.8 4.9 13.5 3 9.4 3zM7 6.6a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm4.8 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/><path d="M22 14c0-2.9-2.8-5.2-6.3-5.2s-6.2 2.3-6.2 5.2 2.8 5.2 6.2 5.2c.7 0 1.4-.1 2-.3l2.2 1.2-.6-2c1.7-1 2.7-2.4 2.7-4.1zm-8.4-1.6a.8.8 0 1 1 0 1.7.8.8 0 0 1 0-1.7zm4.2 0a.8.8 0 1 1 0 1.7.8.8 0 0 1 0-1.7z"/>',
-  signs:
-    '<path d="M11 1.5h2V3h6.3L22 5.7l-2.7 2.8H13V10h-2V8.5H4V3h7zM4 11.5h7v-1h2v1h7V17h-7v5.5h-2V17H4.7L2 14.2z"/>',
-} as const;
-
-interface ContactRow {
-  icon: keyof typeof ICONS;
-  label: string;
-  href?: string;
-  external?: boolean;
-  /** 点击复制该文本（微信号无法通过网页链接直接加好友） */
-  copy?: boolean;
-}
-
-// 顺序与参考页一致：邮箱 → 电话 → 邮编 → WhatsApp → 微信 → 地址
-const rows: ContactRow[] = [
-  { icon: 'mail', label: SITE_CONFIG.email, href: `mailto:${SITE_CONFIG.email}` },
-  { icon: 'phone', label: SITE_CONFIG.phone, href: `tel:${SITE_CONFIG.phone.replace(/[^+\d]/g, '')}` },
-  { icon: 'qrcode', label: SITE_CONFIG.postcode },
-  { icon: 'whatsapp', label: SITE_CONFIG.whatsapp, href: SITE_CONFIG.whatsappHref, external: true },
-  { icon: 'wechat', label: contactPerson.wechat, copy: true },
-  {
-    icon: 'signs',
-    label: SITE_CONFIG.address,
-    href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(SITE_CONFIG.address)}`,
-    external: true,
-  },
-];
 
 const steps = [
   {
@@ -114,46 +73,7 @@ const strengths = [
       <!-- 右栏：联系人 + 合作流程 -->
       <div>
         <h1 class="text-[1.7rem] leading-8 font-bold text-black">Contact Custom Streetwear Manufacturer</h1>
-        <p class="mt-5 border-b border-border pb-2.5 text-sm font-bold text-ink-muted">{contactPerson.role}</p>
-
-        <div class="mt-4">
-          <svg viewBox="0 0 24 24" class="size-3.5 text-ink-muted" fill="currentColor" aria-hidden="true" set:html={ICONS.user} />
-          <div class="mt-4 pl-[30px]">
-            <BrandLogo tone="light" />
-          </div>
-          <p class="mt-5 mb-2 pl-[30px] text-[15px] font-bold text-ink-muted">{contactPerson.name}</p>
-          <ul>
-            {
-              rows.map((row) => (
-                <li class="flex items-start text-[15px] leading-5 text-ink-muted">
-                  <svg viewBox="0 0 24 24" class="mt-[8px] size-3.5 w-[30px] shrink-0" fill="currentColor" aria-hidden="true" set:html={ICONS[row.icon]} />
-                  {row.href ? (
-                    <a
-                      href={row.href}
-                      class="py-[5px] break-all text-ink hover:text-accent"
-                      target={row.external ? '_blank' : undefined}
-                      rel={row.external ? 'noopener noreferrer' : undefined}
-                    >
-                      {row.label}
-                    </a>
-                  ) : row.copy ? (
-                    <button
-                      type="button"
-                      data-copy={row.label}
-                      title="Click to copy WeChat ID"
-                      class="cursor-pointer py-[5px] text-left text-ink hover:text-accent"
-                    >
-                      {row.label}
-                      <span data-copied class="ml-2 hidden text-xs text-accent">Copied</span>
-                    </button>
-                  ) : (
-                    <span class="py-[5px]">{row.label}</span>
-                  )}
-                </li>
-              ))
-            }
-          </ul>
-        </div>
+        <ContactCard class="mt-5" />
 
         <div class="mt-8 text-[0.93rem] leading-6 text-ink-muted">
           <h2 class="font-bold">{SITE_CONFIG.brandName}: Your Vision, Made Perfectly Clear</h2>
@@ -210,17 +130,3 @@ const strengths = [
   </section>
 </BaseLayout>
 
-<script>
-  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((btn) => {
-    btn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(btn.dataset.copy ?? '');
-      } catch {
-        return;
-      }
-      const tip = btn.querySelector<HTMLElement>('[data-copied]');
-      tip?.classList.remove('hidden');
-      setTimeout(() => tip?.classList.add('hidden'), 1500);
-    });
-  });
-</script>

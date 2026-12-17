@@ -6,8 +6,9 @@ import { useI18n } from './i18n';
 import { resizeToJpeg } from './resize';
 import { ErrorBox, Field, btnDanger, btnGhost, btnPrimary, inputCls, useAction } from './ui';
 
-interface FormState extends Omit<ProductJson, 'collection'> {
+interface FormState extends Omit<ProductJson, 'collection' | 'video'> {
   collection: string;
+  video: string;
   status: ProductStatus;
 }
 
@@ -25,6 +26,7 @@ function emptyForm(data: Snapshot): FormState {
     body: [''],
     specs: [],
     images: [],
+    video: '',
     collection: '',
     tags: [],
     featured: false,
@@ -49,8 +51,8 @@ export function ProductEditor(props: { data: Snapshot; slug: string | null; onSa
 
   const [form, setForm] = useState<FormState>(() => {
     if (!existing) return emptyForm(data);
-    const { status, locked: _l, updatedAt: _u, changed: _c, collection, ...rest } = existing;
-    return { ...rest, collection: collection ?? '', status };
+    const { status, locked: _l, updatedAt: _u, changed: _c, collection, video, ...rest } = existing;
+    return { ...rest, collection: collection ?? '', video: video ?? '', status };
   });
   const [tagsText, setTagsText] = useState(form.tags.join(', '));
   const [savedAt, setSavedAt] = useState<number | null>(null);
@@ -93,6 +95,7 @@ export function ProductEditor(props: { data: Snapshot; slug: string | null; onSa
       tags,
       body: form.body.map((b) => b.trim()).filter(Boolean),
       collection: form.collection || null,
+      video: form.video.trim() || null,
     };
     const ok = await save.run(async () => {
       if (existing) await api.updateProduct(existing.slug, payload);
@@ -253,6 +256,17 @@ export function ProductEditor(props: { data: Snapshot; slug: string | null; onSa
 
       <section class="space-y-3 rounded border border-neutral-200 bg-white p-4">
         <h2 class="font-semibold">{t('fieldImages')}</h2>
+        <p class="text-xs text-neutral-500">{t('mediaHint')}</p>
+        <Field label={t('fieldVideo')} hint={t('videoHint')}>
+          <input
+            class={inputCls}
+            type="url"
+            maxLength={200}
+            placeholder="https://www.youtube.com/watch?v=..."
+            value={form.video}
+            onInput={(e) => set('video', e.currentTarget.value)}
+          />
+        </Field>
         <p class="text-xs text-neutral-500">{t('imagesHint')}</p>
         <ul class="grid grid-cols-2 gap-3 sm:grid-cols-4">
           {form.images.map((key, i) => (

@@ -18,6 +18,8 @@ export interface Product {
   body: string[];
   specs: { label: string; value: string }[];
   images: string[];
+  /** 图库第一位的 YouTube 视频链接，可选 */
+  video?: string;
   collection?: string;
   tags: string[];
   featured: boolean;

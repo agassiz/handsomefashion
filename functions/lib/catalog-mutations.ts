@@ -2,6 +2,7 @@
 // 每次写入都更新 meta.catalog_changed_at，用来提示“有未发布的改动”。
 import { ApiError } from './admin-http.ts';
 import { loadCatalogState, loadImages } from './catalog-store.ts';
+import { youtubeId } from '../../src/lib/youtube.ts';
 import {
   ID_PATTERN,
   productJsonToRow,
@@ -92,6 +93,12 @@ export function parseProductInput(body: Record<string, unknown>): ProductInput {
   const status = body.status;
   if (typeof status !== 'string' || !STATUSES.includes(status as ProductStatus)) throw new ApiError(400, 'field_invalid', 'status');
 
+  let video: string | undefined;
+  if (body.video !== null && body.video !== '' && body.video !== undefined) {
+    video = str(body, 'video', 200);
+    if (!youtubeId(video)) throw new ApiError(400, 'video_invalid', video);
+  }
+
   const collection = body.collection === null || body.collection === '' || body.collection === undefined ? undefined : id(body, 'collection');
 
   return {
@@ -109,6 +116,7 @@ export function parseProductInput(body: Record<string, unknown>): ProductInput {
       body: strList(body, 'body', 12, 3000),
       specs,
       images,
+      ...(video ? { video } : {}),
       ...(collection ? { collection } : {}),
       tags,
       featured: bool(body, 'featured'),

@@ -1,83 +1,155 @@
 ---
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
+import { youtubeEmbedUrl, youtubeId } from '@/lib/youtube';
 
 export interface Props {
   images: ImageMetadata[];
   title: string;
+  /** 可选的 YouTube 链接：有则作为图库第一位，封面用产品第一张图 */
+  video?: string;
 }
 
-const { images, title } = Astro.props;
+const { images, title, video } = Astro.props;
+const videoId = video ? youtubeId(video) : null;
+if (video && !videoId) throw new Error(`产品视频不是有效的 YouTube 链接：${video}`);
 const primaryImage = images[0];
+const thumbCount = images.length + (videoId ? 1 : 0);
+const thumbClass = 'relative cursor-pointer overflow-hidden rounded border bg-bg-deep transition-all';
+const activeClass = 'border-accent ring-1 ring-accent';
+const idleClass = 'border-border opacity-75 hover:border-ink-subtle hover:opacity-100';
 ---
 
 <div data-gallery-root class="space-y-3">
-  <div class="overflow-hidden rounded border border-border bg-bg-deep">
+  <div class="relative overflow-hidden rounded border border-border bg-bg-deep">
+    {
+      videoId && (
+        <div data-gallery-video data-embed={youtubeEmbedUrl(videoId)} class="aspect-4/5 w-full bg-black">
+          <button
+            type="button"
+            data-video-play
+            aria-label={`Play video of ${title}`}
+            class="group relative block h-full w-full cursor-pointer"
+          >
+            <Image src={primaryImage} alt={`${title} video`} class="h-full w-full object-cover object-top" loading="eager" />
+            <span class="absolute inset-0 flex items-center justify-center">
+              <span class="flex h-16 w-16 items-center justify-center rounded-full bg-black/70 text-white transition-colors group-hover:bg-accent">
+                <svg viewBox="0 0 24 24" class="ml-1 h-7 w-7" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </span>
+            </span>
+          </button>
+        </div>
+      )
+    }
     <Image
       src={primaryImage}
       alt={title}
       data-gallery-main
-      class="aspect-4/5 w-full object-cover object-top"
+      class:list={['aspect-4/5 w-full object-cover object-top', videoId && 'hidden']}
       loading="eager"
     />
   </div>
 
   {
-    images.length > 1 && (
+    thumbCount > 1 && (
       <div class="grid grid-cols-4 gap-3">
-        {images.map((img, index) => (
+        {videoId && (
           <button
             type="button"
-            data-gallery-thumb={index}
-            data-gallery-src={img.src}
-            data-gallery-alt={`${title} view ${index + 1}`}
-            aria-label={`View image ${index + 1} of ${title}`}
-            aria-current={index === 0 ? 'true' : 'false'}
-            class:list={[
-              'cursor-pointer overflow-hidden rounded border bg-bg-deep transition-all',
-              index === 0
-                ? 'border-accent ring-1 ring-accent'
-                : 'border-border opacity-75 hover:border-ink-subtle hover:opacity-100',
-            ]}
+            data-gallery-thumb="video"
+            aria-label={`Play video of ${title}`}
+            aria-current="true"
+            class:list={[thumbClass, activeClass]}
           >
-            <Image
-              src={img}
-              alt={`${title} thumbnail ${index + 1}`}
-              class="aspect-4/5 w-full object-cover object-top"
-            />
+            <Image src={primaryImage} alt="" class="aspect-4/5 w-full object-cover object-top" />
+            <span class="absolute inset-0 flex items-center justify-center">
+              <span class="flex h-8 w-8 items-center justify-center rounded-full bg-black/70 text-white">
+                <svg viewBox="0 0 24 24" class="ml-0.5 h-4 w-4" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </span>
+            </span>
           </button>
-        ))}
+        )}
+        {images.map((img, index) => {
+          const active = !videoId && index === 0;
+          return (
+            <button
+              type="button"
+              data-gallery-thumb={index}
+              data-gallery-src={img.src}
+              data-gallery-alt={`${title} view ${index + 1}`}
+              aria-label={`View image ${index + 1} of ${title}`}
+              aria-current={active ? 'true' : 'false'}
+              class:list={[thumbClass, active ? activeClass : idleClass]}
+            >
+              <Image src={img} alt={`${title} thumbnail ${index + 1}`} class="aspect-4/5 w-full object-cover object-top" />
+            </button>
+          );
+        })}
       </div>
     )
   }
 </div>
 
 <script>
-  const galleries = Array.from(document.querySelectorAll<HTMLElement>('[data-gallery-root]'));
+  const ACTIVE = ['border-accent', 'ring-1', 'ring-accent'];
+  const IDLE = ['border-border', 'opacity-75'];
 
-  galleries.forEach((root) => {
+  document.querySelectorAll<HTMLElement>('[data-gallery-root]').forEach((root) => {
     const mainImg = root.querySelector<HTMLImageElement>('[data-gallery-main]');
+    const videoBox = root.querySelector<HTMLElement>('[data-gallery-video]');
     const thumbs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-gallery-thumb]'));
+    const posterHtml = videoBox?.innerHTML ?? '';
+
+    // 点击封面才加载 YouTube 播放器（隐私增强模式）
+    function bindPlay(): void {
+      videoBox?.querySelector('[data-video-play]')?.addEventListener('click', () => {
+        if (!videoBox) return;
+        const iframe = document.createElement('iframe');
+        iframe.src = videoBox.dataset.embed ?? '';
+        iframe.title = 'Product video';
+        iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        iframe.allowFullscreen = true;
+        iframe.className = 'h-full w-full';
+        videoBox.replaceChildren(iframe);
+      });
+    }
+    bindPlay();
+
+    function showVideo(): void {
+      if (!videoBox || !mainImg) return;
+      mainImg.classList.add('hidden');
+      videoBox.classList.remove('hidden');
+    }
+
+    function showImage(src: string, alt: string | undefined): void {
+      if (!mainImg) return;
+      if (videoBox) {
+        // 切到图片时停止播放：恢复封面
+        videoBox.innerHTML = posterHtml;
+        bindPlay();
+        videoBox.classList.add('hidden');
+      }
+      mainImg.removeAttribute('srcset');
+      mainImg.src = src;
+      if (alt) mainImg.alt = alt;
+      mainImg.classList.remove('hidden');
+    }
 
     thumbs.forEach((thumb) => {
       thumb.addEventListener('click', () => {
-        const nextSrc = thumb.dataset.gallerySrc;
-        const nextAlt = thumb.dataset.galleryAlt;
-        if (!mainImg || !nextSrc) return;
-
-        mainImg.src = nextSrc;
-        if (nextAlt) mainImg.alt = nextAlt;
+        if (thumb.dataset.galleryThumb === 'video') showVideo();
+        else if (thumb.dataset.gallerySrc) showImage(thumb.dataset.gallerySrc, thumb.dataset.galleryAlt);
+        else return;
 
         thumbs.forEach((btn) => {
           const isCurrent = btn === thumb;
           btn.setAttribute('aria-current', isCurrent ? 'true' : 'false');
-          if (isCurrent) {
-            btn.classList.remove('border-border', 'opacity-75');
-            btn.classList.add('border-accent', 'ring-1', 'ring-accent');
-          } else {
-            btn.classList.remove('border-accent', 'ring-1', 'ring-accent');
-            btn.classList.add('border-border', 'opacity-75');
-          }
+          btn.classList.remove(...(isCurrent ? IDLE : ACTIVE));
+          btn.classList.add(...(isCurrent ? ACTIVE : IDLE));
         });
       });
     });

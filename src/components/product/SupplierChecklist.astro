@@ -1,0 +1,27 @@
+---
+// 详情页"如何选择可靠供应商"：标签头 + 折叠列表，第一项默认展开
+import { SUPPLIER_CHECKLIST } from '@/data/productDetail';
+---
+
+<section>
+  <div class="border-b border-border">
+    <span class="inline-block bg-surface-hover px-5 py-2.5 text-[15px] font-bold text-ink">
+      {SUPPLIER_CHECKLIST.title}
+    </span>
+  </div>
+  <div class="mt-2.5 space-y-2.5">
+    {
+      SUPPLIER_CHECKLIST.items.map((item, idx) => (
+        <details open={idx === 0} class="group border border-border bg-bg-deep">
+          <summary class="flex cursor-pointer list-none items-center gap-2 bg-surface-hover px-4 py-2.5 text-[17px] font-bold text-accent-hover">
+            <span aria-hidden="true" class="text-sm text-ink-muted transition-transform group-open:rotate-90">
+              &rsaquo;
+            </span>
+            {item.title}:
+          </summary>
+          <p class="px-[30px] py-2.5 text-[15px] leading-6 text-ink-muted">{item.text}</p>
+        </details>
+      ))
+    }
+  </div>
+</section>

@@ -13,6 +13,7 @@ export interface ProductJson {
   body: string[];
   specs: { label: string; value: string }[];
   images: string[];
+  video?: string;
   collection?: string;
   tags: string[];
   featured: boolean;

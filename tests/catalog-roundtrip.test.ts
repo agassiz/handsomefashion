@@ -74,3 +74,17 @@ test('种子 SQL 正确转义单引号', async () => {
   assert.equal(loaded.products[0].title, `Kid's "Quoted" Tee; DROP TABLE products; --`);
   assert.equal(loaded.products.length, 116);
 });
+
+test('产品视频链接经数据库往返后原样导出，未设置视频的产品不输出 video 字段', async () => {
+  const products = JSON.parse(productsRaw) as ProductJson[];
+  const VIDEO = 'https://www.youtube.com/watch?v=dQw4w9WgXcQ';
+  products[0].video = VIDEO;
+  const state = catalogFromJson(products, JSON.parse(taxonomyRaw) as TaxonomyJson, NOW);
+
+  const db = createDb();
+  await db.exec(catalogToSql(state, imageRowsFromFiles(imageFiles, NOW), NOW));
+  const files = exportCatalog(await loadCatalogState(asD1(db)));
+
+  assert.equal(files.products[0].video, VIDEO);
+  assert.ok(!('video' in files.products[1]));
+});

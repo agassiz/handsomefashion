@@ -16,6 +16,8 @@ export interface ProductJson {
   body: string[];
   specs: { label: string; value: string }[];
   images: string[];
+  /** 图库第一位的 YouTube 视频链接，可选 */
+  video?: string;
   collection?: string;
   tags: string[];
   featured: boolean;
@@ -88,6 +90,7 @@ export interface ProductRow {
   body: string;
   specs: string;
   images: string;
+  video: string | null;
   collection: string | null;
   tags: string;
   featured: number;
@@ -111,7 +114,7 @@ export interface CatalogState {
 // slug / 分类 id / 合集 id / 图片 key 都会出现在网址或文件名里
 export const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
-/** 字段顺序与 products.json 完全一致；collection 仅在有值时输出 */
+/** 字段顺序与 products.json 完全一致；video / collection 仅在有值时输出 */
 export function productRowToJson(row: ProductRow): ProductJson {
   return {
     slug: row.slug,
@@ -126,6 +129,7 @@ export function productRowToJson(row: ProductRow): ProductJson {
     body: JSON.parse(row.body) as string[],
     specs: JSON.parse(row.specs) as { label: string; value: string }[],
     images: JSON.parse(row.images) as string[],
+    ...(row.video ? { video: row.video } : {}),
     ...(row.collection ? { collection: row.collection } : {}),
     tags: JSON.parse(row.tags) as string[],
     featured: row.featured === 1,
@@ -151,6 +155,7 @@ export function productJsonToRow(
     body: JSON.stringify(product.body),
     specs: JSON.stringify(product.specs),
     images: JSON.stringify(product.images),
+    video: product.video ?? null,
     collection: product.collection ?? null,
     tags: JSON.stringify(product.tags),
     featured: product.featured ? 1 : 0,

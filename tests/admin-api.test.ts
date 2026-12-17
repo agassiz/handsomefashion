@@ -272,3 +272,14 @@ test('图片上传：校验文件头与声明类型，内容分段写入 D1，�
   assert.deepEqual(new Uint8Array(await res.arrayBuffer()), jpeg);
   await expectApiError(readImage(db, 'no-such-image'), 'image_missing');
 });
+
+test('产品视频：只接受 YouTube 链接，留空则不保存 video 字段', () => {
+  const base = products[0];
+  const ok = parseProductInput(inputFrom(base, { video: 'https://youtu.be/dQw4w9WgXcQ' }));
+  assert.equal(ok.product.video, 'https://youtu.be/dQw4w9WgXcQ');
+  assert.ok(!('video' in parseProductInput(inputFrom(base, { video: '' })).product));
+  assert.throws(
+    () => parseProductInput(inputFrom(base, { video: 'https://vimeo.com/123456' })),
+    (e: unknown) => e instanceof ApiError && e.code === 'video_invalid',
+  );
+});
