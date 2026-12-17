@@ -13,5 +13,4 @@ migrations_dir = "migrations"
 [vars]
 ADMIN_HOST = "www.handsomefashion.cn"
 GITHUB_REPO = "agassiz/handsomefashion"
-# 首次上线先发布到测试分支验证，确认无误后改为 main
-GITHUB_BRANCH = "admin-publish-test"
+GITHUB_BRANCH = "main"
