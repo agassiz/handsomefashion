@@ -2,7 +2,7 @@
 
 export interface AdminEnv {
   DB: D1Database;
-  /** 后台唯一允许的域名，例：handsomefashion.ctakit.com */
+  /** 后台唯一允许的域名，例：www.handsomefashion.cn */
   ADMIN_HOST: string;
   /** Secret：唯一管理员的用户名 */
   ADMIN_USERNAME: string;

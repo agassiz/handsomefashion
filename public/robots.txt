@@ -4,4 +4,4 @@ Disallow: /wishlist/
 Disallow: /api/
 Disallow: /admin/
 
-Sitemap: https://handsomefashion.ctakit.com/sitemap-index.xml
+Sitemap: https://www.handsomefashion.cn/sitemap-index.xml

@@ -4,7 +4,7 @@ import preact from '@astrojs/preact';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: process.env.SITE_URL || 'https://handsomefashion.ctakit.com',
+  site: process.env.SITE_URL || 'https://www.handsomefashion.cn',
   output: 'static',
   // Preact 只用于 /admin 后台；后台不进 sitemap
   integrations: [sitemap({ filter: (page) => !page.includes('/admin/') }), preact()],

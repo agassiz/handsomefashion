@@ -34,7 +34,7 @@ async function seeded() {
 }
 
 const ENV = {
-  ADMIN_HOST: 'handsomefashion.ctakit.com',
+  ADMIN_HOST: 'www.handsomefashion.cn',
   ADMIN_USERNAME: 'owner',
   ADMIN_PASSWORD_HASH: 'set-in-tests',
   SESSION_SECRET: 'session-secret-for-tests',
@@ -42,7 +42,7 @@ const ENV = {
   GITHUB_BRANCH: 'main',
 } as AdminEnv;
 
-const req = (method: string, headers: Record<string, string> = {}, url = 'https://handsomefashion.ctakit.com/api/admin/catalog') =>
+const req = (method: string, headers: Record<string, string> = {}, url = 'https://www.handsomefashion.cn/api/admin/catalog') =>
   new Request(url, { method, headers });
 
 async function expectApiError(promise: Promise<unknown>, code: string) {
@@ -86,7 +86,7 @@ test('鉴权：写操作必须带 X-Admin-Request 头（防 CSRF）', async () =
 test('鉴权：本地放行只对 localhost 生效，线上域名开了开关也不放行', async () => {
   const env = { ...ENV, ADMIN_DEV_BYPASS: '1' };
   assert.equal(await authenticateAdmin(req('GET', {}, 'http://localhost:8788/api/admin/catalog'), env), 'owner');
-  await expectApiError(authenticateAdmin(req('GET', {}, 'https://handsomefashion.ctakit.com/api/admin/catalog'), env), 'not_authenticated');
+  await expectApiError(authenticateAdmin(req('GET', {}, 'https://www.handsomefashion.cn/api/admin/catalog'), env), 'not_authenticated');
 });
 
 // ---------- 用户名密码登录 ----------
@@ -98,7 +98,7 @@ async function loginEnv() {
   return { env: { ...ENV, DB: asD1(db), ADMIN_PASSWORD_HASH: await hashPassword(PASSWORD) } as AdminEnv, db };
 }
 
-const loginReq = (username: string, password: string, extra: Record<string, string> = {}, url = 'https://handsomefashion.ctakit.com/api/auth/login') =>
+const loginReq = (username: string, password: string, extra: Record<string, string> = {}, url = 'https://www.handsomefashion.cn/api/auth/login') =>
   new Request(url, {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-admin-request': '1', 'cf-connecting-ip': '203.0.113.7', ...extra },
