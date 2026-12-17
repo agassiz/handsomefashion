@@ -16,7 +16,7 @@ export interface SiteConfig {
   /** 联系页右栏的联系人卡片 */
   contactPerson: { name: string; role: string; wechat: string };
   address: string;
-  workingHours: string;
+  postcode: string;
   copyrightOwner: string;
   socialLinks: SocialLink[];
   seo: {
@@ -33,13 +33,13 @@ export const SITE_CONFIG: SiteConfig = {
   headerSlogan: 'Custom Streetwear Manufacturer For Independent Brands',
   description:
     'Independent streetwear OEM/ODM manufacturing partner delivering heavyweight fabrics, specialized wash and print crafts, and low-MOQ private label production.',
-  email: 'sales@handsomefashion.example.com',
-  phone: '+86 769 8000 0000',
-  whatsapp: '+86 138 0000 0000',
-  whatsappHref: 'https://wa.me/8613800000000',
-  contactPerson: { name: 'Alex Chen', role: 'General Manager', wechat: 'handsomefashion-sales' },
-  address: 'No. 88 Industrial Avenue, Dongguan, Guangdong, China',
-  workingHours: 'Mon - Sat: 09:00 - 18:30 (GMT+8)',
+  email: 'viya@handsomefashion.cn',
+  phone: '+86 15307695276',
+  whatsapp: '8615307695276',
+  whatsappHref: 'https://wa.me/8615307695276',
+  contactPerson: { name: 'Viya Chen', role: 'General Manager', wechat: '15307695276' },
+  address: "4F, No. 277 Tai'an Road (Humen Section), Humen Town, Dongguan City, Guangdong Province, China",
+  postcode: '523900',
   copyrightOwner: 'Handsome Fashion Apparel Co., Ltd.',
   socialLinks: [
     { name: 'Instagram', href: 'https://instagram.com/' },

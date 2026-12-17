@@ -33,7 +33,11 @@ const currentYear = new Date().getFullYear();
       <dl class="mt-5 space-y-2.5 text-sm leading-relaxed">
         <div>
           <dt class="text-ink-subtle">Tel:</dt>
-          <dd>{SITE_CONFIG.phone}</dd>
+          <dd>
+            <a href={`tel:${SITE_CONFIG.phone.replace(/[^+\d]/g, '')}`} class="hover:text-accent">
+              {SITE_CONFIG.phone}
+            </a>
+          </dd>
         </div>
         <div>
           <dt class="text-ink-subtle">Email:</dt>
