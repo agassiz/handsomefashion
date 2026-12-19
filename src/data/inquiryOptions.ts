@@ -42,6 +42,7 @@ export const GARMENT_STYLES = [
 ] as const;
 
 export const QUANTITY_TIERS = [
+  '20-99 Pieces',
   '100-199 Pieces',
   '200-499 Pieces',
   '500-999 Pieces',

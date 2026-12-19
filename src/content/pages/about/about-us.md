@@ -20,7 +20,7 @@ blocks:
     title: Our Operating Principles
     paragraphs:
       - Every garment drop carries a brand's reputation. Rather than outsourcing critical wash and print steps to unverified third parties, we keep pattern engineering, screen printing, embroidery, and final AQL inspection under direct operational control.
-      - Whether you are ordering a 50-piece capsule pilot or scaling a 20,000-unit seasonal retail buy, every order follows the same documented sampling sign-off and five-point quality checklist.
+      - Whether you are ordering a 20-piece capsule pilot or scaling a 20,000-unit seasonal retail buy, every order follows the same documented sampling sign-off and five-point quality checklist.
   - type: cta
     title: Partner With Our Production Team
     description: Schedule a consultation or request sample blocks to evaluate our construction quality firsthand.

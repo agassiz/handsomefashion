@@ -10,7 +10,7 @@ blocks:
     title: Choose Your Production Path
     columns: 2
     items:
-      - badge: MOQ 50 PCS
+      - badge: MOQ 20 PCS
         title: Emerging Label Launchpad
         description: Utilize pre-graded boxy hoodies, tees, and jerseys with custom colors, woven neck labels, and fast 7-10 day sampling.
       - badge: FULL CUT & SEW

@@ -1,8 +1,8 @@
 import type { ImageMetadata } from 'astro';
 
-import heroSlide1 from '@/assets/images/hero/slide-1.jpg';
-import heroSlide2 from '@/assets/images/hero/slide-2.jpg';
-import heroSlide3 from '@/assets/images/hero/slide-3.jpg';
+import heroVarsityJackets from '@/assets/images/hero/home-varsity-jackets.jpg';
+import heroHoodieSets from '@/assets/images/hero/home-hoodie-sets.jpg';
+import heroTracksuit from '@/assets/images/hero/home-tracksuit.jpg';
 import case1 from '@/assets/images/cases/case-1.jpg';
 import case2 from '@/assets/images/cases/case-2.jpg';
 import case3 from '@/assets/images/cases/case-3.jpg';
@@ -20,6 +20,7 @@ import servicePrivateLabel from '@/assets/images/home/service-private-label.jpg'
 export interface HeroSlide {
   eyebrow: string;
   title: string;
+  description: string;
   cta: { label: string; href: string };
   image: ImageMetadata;
   imageAlt: string;
@@ -67,24 +68,27 @@ export interface ServiceSplitItem {
 export const HERO_SLIDES: HeroSlide[] = [
   {
     eyebrow: 'Handsome Fashion',
-    title: 'Fast Custom Design For Bold Streetwear Labels!',
+    title: 'Custom Streetwear, Made In Our Own Factory',
+    description: 'Private label production in Dongguan, from 20 pieces per style and color.',
     cta: { label: 'Custom Now', href: '/contact/' },
-    image: heroSlide1,
-    imageAlt: 'Model in an acid-washed heavyweight hoodie carrying a painted skateboard',
+    image: heroTracksuit,
+    imageAlt: 'Front and back views of a model in an orange and black tracksuit with gold piping and an embroidered logo',
   },
   {
-    eyebrow: 'Brand Concept',
-    title: 'Street Culture, Made To Be Worn',
-    cta: { label: 'Custom Now', href: '/service/private-customization/' },
-    image: heroSlide2,
-    imageAlt: 'Two models in a washed graphic hoodie and a patchwork varsity jacket',
-  },
-  {
-    eyebrow: 'Design Studio',
-    title: 'Your Ideas, Stitched Into Every Drop.',
+    eyebrow: 'Our Craft',
+    title: 'Printing, Embroidery And Washing In-House',
+    description: "Send a tech pack or a reference photo. We'll make the sample.",
     cta: { label: 'Design It', href: '/design/design-ability/' },
-    image: heroSlide3,
-    imageAlt: 'Model in an oversized motorsport racing jacket and cargo pants',
+    image: heroVarsityJackets,
+    imageAlt: 'Two models in royal blue varsity jackets with chenille patches and cream sleeves on a city street',
+  },
+  {
+    eyebrow: 'Private Label',
+    title: 'Your Logo, Your Fit, Your Label',
+    description: 'Matching sets with custom prints, zipper pulls and neck labels.',
+    cta: { label: 'Custom Now', href: '/service/private-customization/' },
+    image: heroHoodieSets,
+    imageAlt: 'Front and back views of two models in matching grey zip hoodie and sweatpant sets with logo prints',
   },
 ];
 
@@ -124,6 +128,8 @@ export const CASE_OVERVIEW = {
 };
 
 export const BRAND_WALL = {
+  /** 首页是否显示该栏目：暂时隐藏，换成真实合作品牌后改为 true */
+  visible: false,
   eyebrow: 'Cooperation',
   title: 'Cooperation Brand',
   items: [

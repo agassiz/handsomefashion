@@ -17,7 +17,7 @@ blocks:
         description: Multi-color plastisol screens, raised puff ink, mineral acid washes, and large chenille embroidery add dedicated labor and setup steps.
       - badge: 03 ORDER VOLUME
         title: Tiered MOQ Economies
-        description: Unit cost drops sharply from 50 pcs to 200 pcs and 500+ pcs as fabric cutting efficiency and setup amortization improve.
+        description: Unit cost drops sharply from 20 pcs to 200 pcs and 500+ pcs as fabric cutting efficiency and setup amortization improve.
       - badge: 04 TRIMS & FREIGHT
         title: Hardware & Shipping Terms
         description: Custom metal zipper molds, heavy hangtags, and choice of DDP Air Express vs. FOB Sea Freight shape landed retail cost.

@@ -22,10 +22,11 @@ import { HERO_SLIDES } from '@/data/homeData';
           <div class="min-h-[160px] lg:min-h-0">
             <span class="eyebrow">{slide.eyebrow}</span>
             {index === 0 ? (
-              <h1 class="section-title">{slide.title}</h1>
+              <h1 class="section-title text-balance">{slide.title}</h1>
             ) : (
-              <h2 class="section-title">{slide.title}</h2>
+              <h2 class="section-title text-balance">{slide.title}</h2>
             )}
+            <p class="mt-3 max-w-[520px] text-[15px] leading-relaxed text-balance text-ink-muted lg:mt-5 lg:text-lg">{slide.description}</p>
             <a
               href={slide.cta.href}
               class="mt-4 inline-block rounded-[10px] bg-accent px-5 py-2.5 text-[15px] text-white uppercase transition-colors hover:bg-accent-hover lg:mt-8 lg:px-9 lg:text-lg"
@@ -39,7 +40,7 @@ import { HERO_SLIDES } from '@/data/homeData';
             alt={slide.imageAlt}
             widths={[640, 1024, 1320]}
             sizes="(min-width: 1024px) 46vw, 92vw"
-            class="aspect-[661/535] w-full object-cover object-top"
+            class="aspect-square w-full object-contain lg:max-h-[calc(100svh-170px)]"
             loading={index === 0 ? 'eager' : 'lazy'}
           />
         </div>
