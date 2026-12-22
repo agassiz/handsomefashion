@@ -1,5 +1,4 @@
 ---
-import { Image } from 'astro:assets';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
 import ContactCard from '@/components/blocks/ContactCard.astro';
@@ -12,6 +11,7 @@ import SupplierChecklist from '@/components/product/SupplierChecklist.astro';
 import InquiryForm from '@/components/forms/InquiryForm.astro';
 import { getProductCategoryById, type ProductCategoryId } from '@/data/categories';
 import { SITE_CONFIG } from '@/data/site';
+import { cardImage, detailImage } from '@/lib/product-images';
 import { allProducts, cardProps, categoryHref, productImage, relatedProducts, taxonomy } from '@/lib/catalog';
 
 export function getStaticPaths() {
@@ -26,6 +26,8 @@ const categoryMeta = getProductCategoryById(product.category);
 const sub = taxonomy.categories.find((c) => c.id === product.category)?.children.find((c) => c.id === product.subcategory);
 const collection = taxonomy.collections.find((c) => c.id === product.collection);
 const galleryImages = product.images.map(productImage);
+const detailImages = await Promise.all(galleryImages.map((img) => detailImage(img)));
+const wishlistImage = await cardImage(galleryImages[0]);
 const related = relatedProducts(product, 3);
 
 const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -122,7 +124,7 @@ const specRows: { label: string; value: string; href?: string }[] = [
               title={product.title}
               category={product.category}
               moq={product.moq}
-              image={galleryImages[0].src}
+              image={wishlistImage.src}
               fullWidth
             />
           </div>
@@ -144,11 +146,12 @@ const specRows: { label: string; value: string; href?: string }[] = [
       <!-- 大图展示 -->
       <div class="mt-6 grid gap-2.5 sm:grid-cols-2">
         {
-          galleryImages.map((image, idx) => (
-            <Image
-              src={image}
+          detailImages.map((image, idx) => (
+            <img
+              {...image.attributes}
+              src={image.src}
+              srcset={image.srcSet.attribute}
               alt={`${product.title} - view ${idx + 1}`}
-              widths={[480, 800]}
               sizes="(min-width: 1024px) 40vw, 90vw"
               class="w-full bg-bg-deep object-cover"
             />

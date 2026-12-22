@@ -1,6 +1,6 @@
 ---
-import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
+import { cardImage } from '@/lib/product-images';
 import WishlistButton from './WishlistButton.astro';
 
 export interface Props {
@@ -14,31 +14,22 @@ export interface Props {
   image: ImageMetadata;
   /** 首屏第一排的卡片设为 true，图片不等懒加载直接请求 */
   eager?: boolean;
-  /** 初始隐藏的卡片设为 true：地址写在 data-src / data-srcset，由页面脚本在显示时填入（隐藏的懒加载图片仍会被浏览器请求） */
-  deferred?: boolean;
 }
 
-const { slug, sku, title, category, moq, fabric, craft, image, eager = false, deferred = false } = Astro.props;
+const { slug, sku, title, category, moq, fabric, craft, image, eager = false } = Astro.props;
 const href = `/products/${slug}/`;
-const thumb = await getImage({
-  src: image,
-  width: 480,
-  widths: [240, 360, 480, 640],
-  sizes: '(min-width: 1280px) 235px, (min-width: 1024px) 30vw, 45vw',
-  quality: 65,
-  loading: eager ? 'eager' : 'lazy',
-});
-const source = deferred
-  ? { 'data-src': thumb.src, 'data-srcset': thumb.srcSet.attribute }
-  : { src: thumb.src, srcset: thumb.srcSet.attribute };
+const thumb = await cardImage(image, eager ? 'eager' : 'lazy');
 ---
 
+<!-- data-card-* 供产品列表页脚本克隆卡片后填入内容 -->
 <article class="group relative">
-  <a href={href} class="block overflow-hidden bg-bg-deep">
+  <a href={href} data-card-link class="block overflow-hidden bg-bg-deep">
     <img
       {...thumb.attributes}
-      {...source}
+      src={thumb.src}
+      srcset={thumb.srcSet.attribute}
       alt={title}
+      data-card-image
       class="aspect-square w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
     />
   </a>
@@ -49,15 +40,15 @@ const source = deferred
       title={title}
       category={category}
       moq={moq}
-      image={image.src}
+      image={thumb.src}
       variant="icon"
     />
   </div>
   <h3 class="mt-4 line-clamp-2 text-[15px] leading-snug font-medium text-ink">
-    <a href={href} class="transition-colors hover:text-accent">{title}</a>
+    <a href={href} data-card-link data-card-title class="transition-colors hover:text-accent">{title}</a>
   </h3>
-  <p class="mt-1 line-clamp-2 text-xs leading-relaxed text-ink-subtle">
+  <p data-card-meta class="mt-1 line-clamp-2 text-xs leading-relaxed text-ink-subtle">
     {fabric} &bull; {craft}
   </p>
-  <p class="mt-1 text-xs text-ink-subtle">MOQ: {moq}</p>
+  <p data-card-moq class="mt-1 text-xs text-ink-subtle">MOQ: {moq}</p>
 </article>

@@ -1,4 +1,6 @@
 ---
+import { pageWindow } from '@/lib/pagination';
+
 // 配合 Astro 的 paginate() 使用：传入 page 对象和第一页的地址。
 interface Props {
   page: { currentPage: number; lastPage: number; url: { prev?: string; next?: string } };
@@ -6,7 +8,7 @@ interface Props {
 }
 const { page, base } = Astro.props;
 const href = (n: number) => (n === 1 ? base : `${base}${n}/`);
-const nums = Array.from({ length: page.lastPage }, (_, i) => i + 1);
+const nums = pageWindow(page.currentPage, page.lastPage);
 const item = 'border border-border px-3 py-1.5 text-sm text-ink-muted transition-colors hover:border-accent hover:text-accent';
 ---
 
@@ -15,7 +17,9 @@ const item = 'border border-border px-3 py-1.5 text-sm text-ink-muted transition
     <nav class="mt-10 flex flex-wrap items-center justify-center gap-2" aria-label="Pagination">
       {page.url.prev && <a href={page.url.prev} rel="prev" class={item}>Prev</a>}
       {nums.map((n) =>
-        n === page.currentPage ? (
+        n === null ? (
+          <span class="px-1 text-sm text-ink-subtle" aria-hidden="true">…</span>
+        ) : n === page.currentPage ? (
           <span aria-current="page" class="border border-accent bg-accent px-3 py-1.5 text-sm font-semibold text-white">{n}</span>
         ) : (
           <a href={href(n)} class={item}>{n}</a>

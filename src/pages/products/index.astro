@@ -4,7 +4,7 @@ import CategorySidebar from '@/components/product/CategorySidebar.astro';
 import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
 import ProductCard from '@/components/product/ProductCard.astro';
 import { PRODUCT_CATEGORIES } from '@/data/categories';
-import { PAGE_SIZE, allProducts, cardProps, taxonomy } from '@/lib/catalog';
+import { PAGE_SIZE, allProducts, cardProps, productsInOrder, taxonomy } from '@/lib/catalog';
 
 const filterDefs = taxonomy.filters.map((key) => ({ key, ...taxonomy.attributes[key] }));
 const subOptions = taxonomy.categories.flatMap((c) => c.children.map((s) => ({ id: s.id, name: `${c.shortName} · ${s.name}` })));
@@ -83,24 +83,35 @@ const selectClass =
           ))
         }
       </div>
-    <div id="product-grid" class="mt-6 grid grid-cols-2 gap-x-5 gap-y-8 xl:grid-cols-4">
-      {
-        allProducts.map((product, i) => (
-          <div
-            class:list={[i >= PAGE_SIZE && 'hidden']}
-            data-product-item
-            data-category={product.category}
-            data-sub={product.subcategory}
-            data-attrs={JSON.stringify(product.attrs)}
-            data-search={`${product.title} ${product.sku} ${Object.values(product.attrs).join(' ')}`.toLowerCase()}
-          >
-            <ProductCard {...cardProps(product)} eager={i < 4} deferred={i >= PAGE_SIZE} />
-          </div>
-        ))
-      }
+    <div id="product-grid" class="mt-6 grid grid-cols-2 gap-x-5 gap-y-8 transition-opacity aria-busy:opacity-50 xl:grid-cols-4">
+      {productsInOrder.slice(0, PAGE_SIZE).map((product, i) => <ProductCard {...cardProps(product)} eager={i < 4} />)}
     </div>
+    <template id="product-card-template">
+      <ProductCard {...cardProps(productsInOrder[0])} />
+    </template>
 
-    <nav id="products-pager" class="mt-10 flex flex-wrap items-center justify-center gap-2" aria-label="Pagination" data-page-size={PAGE_SIZE}></nav>
+    <nav
+      id="products-pager"
+      class="mt-10 flex flex-wrap items-center justify-center gap-2"
+      aria-label="Pagination"
+      data-page-size={PAGE_SIZE}
+      data-total={productsInOrder.length}
+    ></nav>
+
+    <div
+      id="products-load-error"
+      role="alert"
+      class="mt-6 hidden rounded border border-dashed border-border bg-surface/50 p-8 text-center text-sm text-ink-muted"
+    >
+      <p>We couldn't load the product list. Please check your connection and try again.</p>
+      <button
+        id="products-retry-btn"
+        type="button"
+        class="mt-4 cursor-pointer rounded-lg bg-accent px-5 py-2.5 text-xs font-bold tracking-wider text-white uppercase hover:bg-accent-hover"
+      >
+        Try Again
+      </button>
+    </div>
 
     <div
       id="products-empty-state"
@@ -125,33 +136,79 @@ const selectClass =
 </BaseLayout>
 
 <script>
+  import type { CatalogIndexItem } from '@/lib/catalog-index';
+  import { pageWindow } from '@/lib/pagination';
+  import { hasInWishlist } from '@/lib/wishlist';
+
+  function byId<T extends HTMLElement>(id: string): T {
+    const el = document.getElementById(id);
+    if (!el) throw new Error(`产品列表页缺少元素 #${id}`);
+    return el as T;
+  }
+
   const filterBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-product-filter]'));
-  const items = Array.from(document.querySelectorAll<HTMLElement>('[data-product-item]'));
   const selects = Array.from(document.querySelectorAll<HTMLSelectElement>('[data-filter-select]'));
-  const searchInput = document.getElementById('product-search-input') as HTMLInputElement | null;
-  const emptyState = document.getElementById('products-empty-state');
-  const resetBtn = document.getElementById('products-reset-btn');
-  const pager = document.getElementById('products-pager');
-  const pageSize = Number(pager?.dataset.pageSize) || 24;
+  const searchInput = byId<HTMLInputElement>('product-search-input');
+  const grid = byId('product-grid');
+  const template = byId<HTMLTemplateElement>('product-card-template');
+  const emptyState = byId('products-empty-state');
+  const errorState = byId('products-load-error');
+  const pager = byId('products-pager');
+  const pageSize = Number(pager.dataset.pageSize);
 
   let activeCategory = 'all';
   let currentPage = 1;
 
-  const attrsOf = new Map(items.map((el) => [el, JSON.parse(el.dataset.attrs ?? '{}') as Record<string, string>]));
+  // 首页 12 款直接在 HTML 里；其余产品等访客翻页、筛选或搜索时才读取
+  let indexRequest: Promise<CatalogIndexItem[]> | undefined;
+  function loadIndex(): Promise<CatalogIndexItem[]> {
+    indexRequest ??= fetch('/products/catalog-index.json')
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json() as Promise<CatalogIndexItem[]>;
+      })
+      .catch((error: unknown) => {
+        indexRequest = undefined; // 失败后允许重试
+        throw error;
+      });
+    return indexRequest;
+  }
 
-  function matches(item: HTMLElement, query: string): boolean {
-    if (activeCategory !== 'all' && item.dataset.category !== activeCategory) return false;
-    if (query && !(item.dataset.search ?? '').includes(query)) return false;
-    const attrs = attrsOf.get(item) ?? {};
+  function matches(item: CatalogIndexItem, query: string): boolean {
+    if (activeCategory !== 'all' && item.category !== activeCategory) return false;
+    if (query && !`${item.title} ${item.sku} ${Object.values(item.attrs).join(' ')}`.toLowerCase().includes(query)) return false;
     return selects.every((sel) => {
       if (!sel.value) return true;
       const key = sel.dataset.filterSelect!;
-      return key === 'sub' ? item.dataset.sub === sel.value : attrs[key] === sel.value;
+      return key === 'sub' ? item.sub === sel.value : item.attrs[key] === sel.value;
     });
   }
 
+  function createCard(item: CatalogIndexItem): DocumentFragment {
+    const card = template.content.cloneNode(true) as DocumentFragment;
+    card.querySelectorAll<HTMLAnchorElement>('[data-card-link]').forEach((a) => (a.href = `/products/${item.slug}/`));
+    card.querySelector('[data-card-title]')!.textContent = item.title;
+    card.querySelector('[data-card-meta]')!.textContent = `${item.attrs.fabric} • ${item.attrs.craft}`;
+    card.querySelector('[data-card-moq]')!.textContent = `MOQ: ${item.moq}`;
+    const img = card.querySelector<HTMLImageElement>('[data-card-image]')!;
+    img.srcset = item.srcset;
+    img.src = item.src;
+    img.alt = item.title;
+    const btn = card.querySelector<HTMLButtonElement>('[data-wishlist-toggle-btn]')!;
+    Object.assign(btn.dataset, {
+      slug: item.slug,
+      sku: item.sku,
+      title: item.title,
+      category: item.category,
+      moq: item.moq,
+      image: item.src,
+    });
+    btn.setAttribute('aria-label', `Save ${item.title} to wishlist`);
+    btn.setAttribute('aria-pressed', String(hasInWishlist(item.slug)));
+    return card;
+  }
+
   function renderPager(totalPages: number): void {
-    if (!pager) return;
     pager.replaceChildren();
     if (totalPages <= 1) return;
     const make = (label: string, page: number, active = false) => {
@@ -164,35 +221,46 @@ const selectClass =
       if (active) b.setAttribute('aria-current', 'page');
       b.addEventListener('click', () => {
         currentPage = page;
-        applyFilters();
-        document.getElementById('product-grid')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        void update();
+        grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
       return b;
     };
     if (currentPage > 1) pager.append(make('Prev', currentPage - 1));
-    for (let n = 1; n <= totalPages; n++) pager.append(make(String(n), n, n === currentPage));
+    for (const n of pageWindow(currentPage, totalPages)) {
+      if (n === null) {
+        const gap = document.createElement('span');
+        gap.className = 'px-1 text-sm text-ink-subtle';
+        gap.setAttribute('aria-hidden', 'true');
+        gap.textContent = '…';
+        pager.append(gap);
+      } else {
+        pager.append(make(String(n), n, n === currentPage));
+      }
+    }
     if (currentPage < totalPages) pager.append(make('Next', currentPage + 1));
   }
 
-  // 初始隐藏的卡片没有图片地址，第一次显示时才填入
-  function loadImage(item: HTMLElement): void {
-    const img = item.querySelector<HTMLImageElement>('img[data-src]');
-    if (!img) return;
-    img.srcset = img.dataset.srcset!;
-    img.src = img.dataset.src!;
-    img.removeAttribute('data-src');
-    img.removeAttribute('data-srcset');
-  }
-
-  function applyFilters(): void {
-    const query = (searchInput?.value ?? '').trim().toLowerCase();
+  // 读取完成后按当时的筛选条件渲染，连续操作不会被旧结果覆盖
+  async function update(): Promise<void> {
+    errorState.classList.add('hidden');
+    grid.setAttribute('aria-busy', 'true');
+    let items: CatalogIndexItem[];
+    try {
+      items = await loadIndex();
+    } catch (error) {
+      console.error('Product list failed to load:', error);
+      errorState.classList.remove('hidden');
+      return;
+    } finally {
+      grid.removeAttribute('aria-busy');
+    }
+    const query = searchInput.value.trim().toLowerCase();
     const matched = items.filter((item) => matches(item, query));
     const totalPages = Math.max(1, Math.ceil(matched.length / pageSize));
     currentPage = Math.min(currentPage, totalPages);
-    const visible = new Set(matched.slice((currentPage - 1) * pageSize, currentPage * pageSize));
-    visible.forEach(loadImage);
-    items.forEach((item) => item.classList.toggle('hidden', !visible.has(item)));
-    emptyState?.classList.toggle('hidden', matched.length > 0);
+    grid.replaceChildren(...matched.slice((currentPage - 1) * pageSize, currentPage * pageSize).map(createCard));
+    emptyState.classList.toggle('hidden', matched.length > 0);
     renderPager(totalPages);
   }
 
@@ -202,32 +270,24 @@ const selectClass =
     filterBtns.forEach((btn) => {
       btn.setAttribute('aria-pressed', btn.dataset.productFilter === nextCategory ? 'true' : 'false');
     });
-    applyFilters();
+    void update();
   }
 
-  filterBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const cat = btn.dataset.productFilter;
-      if (cat) setCategory(cat);
-    });
-  });
+  filterBtns.forEach((btn) => btn.addEventListener('click', () => setCategory(btn.dataset.productFilter!)));
 
-  searchInput?.addEventListener('input', () => {
+  const restart = () => {
     currentPage = 1;
-    applyFilters();
-  });
-  selects.forEach((sel) =>
-    sel.addEventListener('change', () => {
-      currentPage = 1;
-      applyFilters();
-    }),
-  );
+    void update();
+  };
+  searchInput.addEventListener('input', restart);
+  selects.forEach((sel) => sel.addEventListener('change', restart));
 
-  resetBtn?.addEventListener('click', () => {
-    if (searchInput) searchInput.value = '';
+  byId('products-retry-btn').addEventListener('click', () => void update());
+  byId('products-reset-btn').addEventListener('click', () => {
+    searchInput.value = '';
     selects.forEach((sel) => (sel.value = ''));
     setCategory('all');
   });
 
-  applyFilters();
+  renderPager(Math.ceil(Number(pager.dataset.total) / pageSize));
 </script>

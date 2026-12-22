@@ -61,12 +61,8 @@ const {
 <script>
   import { hasInWishlist, subscribeWishlist, toggleWishlistItem } from '@/lib/wishlist';
 
-  const buttons = Array.from(
-    document.querySelectorAll<HTMLButtonElement>('[data-wishlist-toggle-btn]'),
-  );
-
   function syncWishlistButtons(): void {
-    buttons.forEach((btn) => {
+    document.querySelectorAll<HTMLButtonElement>('[data-wishlist-toggle-btn]').forEach((btn) => {
       const slug = btn.dataset.slug ?? '';
       const active = slug ? hasInWishlist(slug) : false;
       const labelEl = btn.querySelector<HTMLElement>('[data-wishlist-label]');
@@ -76,21 +72,16 @@ const {
     });
   }
 
-  buttons.forEach((btn) => {
-    if (btn.dataset.wishlistBound === 'true') return;
-    btn.dataset.wishlistBound = 'true';
+  // 事件委托：产品列表页翻页后新增的按钮也能响应
+  document.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
+    const btn = event.target.closest<HTMLButtonElement>('[data-wishlist-toggle-btn]');
+    if (!btn) return;
+    const { slug, sku, title, category, moq } = btn.dataset;
+    const image = btn.dataset.image || undefined;
 
-    btn.addEventListener('click', () => {
-      const slug = btn.dataset.slug;
-      const sku = btn.dataset.sku;
-      const title = btn.dataset.title;
-      const category = btn.dataset.category;
-      const moq = btn.dataset.moq;
-      const image = btn.dataset.image || undefined;
-
-      if (!slug || !sku || !title || !category || !moq) return;
-      toggleWishlistItem({ slug, sku, title, category, moq, image });
-    });
+    if (!slug || !sku || !title || !category || !moq) return;
+    toggleWishlistItem({ slug, sku, title, category, moq, image });
   });
 
   syncWishlistButtons();

@@ -80,6 +80,9 @@ for (const p of allProducts) {
 
 const sorted = [...allProducts].sort((a, b) => a.order - b.order || a.subcategory.localeCompare(b.subcategory));
 
+/** 产品列表页的展示顺序：与后台导出顺序一致 */
+export const productsInOrder = allProducts;
+
 export const getProduct = (slug: string) => sorted.find((p) => p.slug === slug);
 export const productsInCategory = (id: string) => sorted.filter((p) => p.category === id || p.subcategory === id);
 export const productsInCollection = (id: string) => sorted.filter((p) => p.collection === id);
