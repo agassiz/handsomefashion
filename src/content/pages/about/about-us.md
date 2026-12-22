@@ -10,7 +10,7 @@ blocks:
     title: Built Specifically for Modern Streetwear Labels
     body: Handsome Fashion was founded to solve the biggest gap in apparel sourcing—giving independent streetwear founders and growing retail brands direct access to heavyweight fabrics, authentic washes, and reliable factory communication without massive legacy minimums.
     bullets:
-      - 1,800 m² integrated cutting, sewing, print, and finishing facility
+      - 10,000 m² integrated cutting, sewing, print, and finishing facility
       - Dedicated English-speaking merchandising engineers assigned per brand
       - Transparent pricing and milestone photo updates throughout bulk production
     image: ../../../assets/images/factory/workshop-poster.jpg

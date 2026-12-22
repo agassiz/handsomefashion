@@ -12,7 +12,7 @@ Our manufacturing business began in 2014. In June 2024 we reorganized to bring p
 
 ### Our Workshop Today
 
-- **1,800 m² of workshop space** in Dongguan, Guangdong
+- **10,000 m² of workshop space** in Dongguan, Guangdong
 - **Four production lines** and around 200 skilled workers
 - **Printing, embroidery and washing** handled in-house
 

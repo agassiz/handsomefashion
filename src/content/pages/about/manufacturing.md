@@ -27,7 +27,7 @@ blocks:
         description: 100% thread trimming, measurement verification, needle detection, and carton barcode packing.
       - badge: CAPACITY
         title: Four Production Lines
-        description: 1,800 m² workshop with four lines supporting rapid capsule reorders and peak seasonal drops.
+        description: 10,000 m² workshop with four lines supporting rapid capsule reorders and peak seasonal drops.
   - type: cta
     title: Book a Live Video Factory Walk-Through
     description: Inspect our active sewing lines, print carousels, and QC tables directly with your merchandiser.

@@ -8,7 +8,7 @@ author: Handsome Fashion
 draft: false
 ---
 
-Our 1,800 m² workshop in Dongguan runs four production lines. This is the path an order takes through it.
+Our 10,000 m² workshop in Dongguan runs four production lines. This is the path an order takes through it.
 
 ### Fabric Preparation
 

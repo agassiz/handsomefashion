@@ -205,7 +205,7 @@ export const ABOUT_VIDEO_DATA = {
   eyebrow: ['About', 'Handsome'],
   title: 'Step Inside The Workshop Behind Your Next Drop!',
   description:
-    'Our 1,800 m² Dongguan workshop runs four production lines and brings pattern engineering, fabric inspection, cutting, sewing, printing, wash testing and final packing under one roof. Visit us in person or by video call, see how your garments are made, and talk through your project with the people who will build it.',
+    'Our 10,000 m² Dongguan workshop runs four production lines and brings pattern engineering, fabric inspection, cutting, sewing, printing, wash testing and final packing under one roof. Visit us in person or by video call, see how your garments are made, and talk through your project with the people who will build it.',
   posterImage: workshopPoster,
   posterAlt: 'Handsome Fashion sewing team at work on the Dongguan production line',
   videoSrc: '/videos/factory-tour.mp4',
