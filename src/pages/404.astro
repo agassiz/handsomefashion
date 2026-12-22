@@ -1,0 +1,30 @@
+---
+// Cloudflare Pages 找到 404.html 才会对不存在的地址返回 404；没有它时会以 200 返回首页，
+// 部署切换瞬间的图片请求会因此被 CDN 按 /_astro/* 的长缓存存成首页 HTML。
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/blocks/PageHero.astro';
+---
+
+<BaseLayout title="Page Not Found" description="The page you are looking for could not be found." noIndex>
+  <PageHero
+    sectionLabel="404"
+    title="Page Not Found"
+    subtitle="This page may have moved or no longer exists."
+    crumbs={[{ label: 'Page Not Found' }]}
+  />
+
+  <section class="site-container flex flex-wrap justify-center gap-4 py-12 lg:py-16">
+    <a
+      href="/products/"
+      class="inline-flex rounded-lg bg-accent px-5 py-2.5 text-xs font-bold tracking-wider text-white uppercase hover:bg-accent-hover"
+    >
+      Browse Products
+    </a>
+    <a
+      href="/contact/"
+      class="inline-flex rounded-lg border border-border bg-surface px-5 py-2.5 text-xs font-bold tracking-wider text-ink uppercase transition-colors hover:border-accent hover:text-accent"
+    >
+      Contact Us
+    </a>
+  </section>
+</BaseLayout>
