@@ -9,17 +9,47 @@
         {
           "id": "mens-tees",
           "name": "T-shirts",
-          "count": 12
+          "count": 9
         },
         {
           "id": "mens-hoodies",
           "name": "Hoodies",
-          "count": 12
+          "count": 18
         },
         {
           "id": "mens-pants",
           "name": "Pants",
-          "count": 12
+          "count": 6
+        },
+        {
+          "id": "mens-varsity",
+          "name": "Varsity & Bomber Jackets",
+          "count": 20
+        },
+        {
+          "id": "mens-leather",
+          "name": "Leather Jackets",
+          "count": 8
+        },
+        {
+          "id": "mens-outerwear",
+          "name": "Outerwear & Denim",
+          "count": 10
+        },
+        {
+          "id": "mens-sweatshirts",
+          "name": "Sweatshirts",
+          "count": 7
+        },
+        {
+          "id": "mens-sets",
+          "name": "Tracksuits & Sets",
+          "count": 16
+        },
+        {
+          "id": "mens-shorts",
+          "name": "Shorts & Short Sets",
+          "count": 6
         }
       ]
     },
@@ -32,17 +62,17 @@
         {
           "id": "womens-tops",
           "name": "Tops",
-          "count": 12
+          "count": 0
         },
         {
           "id": "womens-outerwear",
           "name": "Outerwear",
-          "count": 10
+          "count": 0
         },
         {
           "id": "womens-bottoms",
           "name": "Bottoms",
-          "count": 8
+          "count": 0
         }
       ]
     },
@@ -55,17 +85,17 @@
         {
           "id": "kids-sets",
           "name": "Sets",
-          "count": 8
+          "count": 0
         },
         {
           "id": "kids-tops",
           "name": "Tops",
-          "count": 8
+          "count": 0
         },
         {
           "id": "kids-outerwear",
           "name": "Outerwear",
-          "count": 6
+          "count": 0
         }
       ]
     },
@@ -78,22 +108,22 @@
         {
           "id": "jersey-football",
           "name": "Football Jerseys",
-          "count": 8
+          "count": 0
         },
         {
           "id": "jersey-basketball",
           "name": "Basketball Jerseys",
-          "count": 8
+          "count": 0
         },
         {
           "id": "jersey-baseball",
           "name": "Baseball Jerseys",
-          "count": 6
+          "count": 0
         },
         {
           "id": "jersey-racing",
           "name": "Racing Jerseys",
-          "count": 6
+          "count": 0
         }
       ]
     }
@@ -111,7 +141,34 @@
         "520GSM French Terry",
         "380GSM Cotton Fleece",
         "Ripstop Nylon",
-        "Washed Cotton Twill"
+        "Washed Cotton Twill",
+        "Corduroy",
+        "Cotton Canvas",
+        "Cotton Fleece",
+        "Cotton Jersey",
+        "Cotton Knit",
+        "Cotton Twill",
+        "Cotton-Blend Fleece",
+        "Cotton-Blend Jersey",
+        "Cotton-Blend Terry",
+        "French Terry",
+        "Leather-Look Fabric",
+        "Nylon",
+        "Open-Hole Mesh",
+        "PU Leather",
+        "Poly-Cotton Knit",
+        "Polyester Mesh",
+        "Polyester-Spandex Knit",
+        "Quilted Cotton",
+        "Sherpa Fleece",
+        "Suede & Fleece Mix",
+        "Suede-Finish Fabric",
+        "Velour",
+        "Waffle Knit",
+        "Washed Denim",
+        "Wool Blend",
+        "Wool-Feel Fabric",
+        "Woven Poly-Cotton"
       ]
     },
     "craft": {
@@ -125,7 +182,16 @@
         "Pigment Dye",
         "Tackle Twill Applique",
         "Full Sublimation",
-        "Distressed Finish"
+        "Distressed Finish",
+        "All-Over Print",
+        "Applique",
+        "Chenille Patch",
+        "Embossed Logo",
+        "Garment Wash",
+        "Patchwork",
+        "Plain Dyed",
+        "Rhinestone & Studs",
+        "Yarn-Dyed Stripe"
       ]
     },
     "fit": {
@@ -152,7 +218,18 @@
         "Sage Green",
         "Burgundy",
         "Dusty Pink",
-        "Silver"
+        "Silver",
+        "Blue",
+        "Brown",
+        "Camo",
+        "Grey",
+        "Light Blue",
+        "Multicolor",
+        "Navy",
+        "Orange",
+        "Purple",
+        "Red",
+        "Yellow"
       ]
     }
   },
