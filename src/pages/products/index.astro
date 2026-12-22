@@ -87,6 +87,7 @@ const selectClass =
       {
         allProducts.map((product, i) => (
           <div
+            class:list={[i >= PAGE_SIZE && 'hidden']}
             data-product-item
             data-category={product.category}
             data-sub={product.subcategory}
