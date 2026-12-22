@@ -12,7 +12,7 @@ blocks:
     items:
       - badge: MOQ 20 PCS
         title: Emerging Label Launchpad
-        description: Utilize pre-graded boxy hoodies, tees, and jerseys with custom colors, woven neck labels, and fast 7-10 day sampling.
+        description: Utilize pre-graded boxy hoodies, tees, and jerseys with custom colors, woven neck labels, and fast 3-7 day sampling.
       - badge: FULL CUT & SEW
         title: Established Brand OEM Scaling
         description: Exclusive fabric milling, custom Pantone vat dyeing, complex multi-craft garments, and priority factory line reservations.
@@ -28,11 +28,11 @@ blocks:
     body: Every engagement follows a transparent 4-step milestone workflow so your team always knows where samples, fabric dyeing, bulk sewing, and shipping stand.
     bullets:
       - Step 1 — Tech pack review, fabric recommendation & tiered quotation (24h)
-      - Step 2 — Pre-production sample & strike-off approval (7-10 working days)
+      - Step 2 — Pre-production sample & strike-off approval (3-7 days)
       - Step 3 — Bulk cutting, print/wash execution & inline QC (18-25 days)
       - Step 4 — Final AQL 2.5 check & FOB/DDP global dispatch
     image: ../../../assets/images/home/solution-trade.jpg
-    imageAlt: Team reviewing hoodie samples and production paperwork
+    imageAlt: Handsome Fashion sewing team working beside an overhead hanger line
     reverse: false
   - type: cta
     title: Not Sure Which Program Fits Your Drop?

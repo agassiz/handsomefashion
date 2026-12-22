@@ -43,17 +43,17 @@ export const NEWS_CATEGORIES: NewsCategoryMeta[] = [
   {
     id: 'company-news',
     name: 'Company News',
-    description: 'Workshop upgrades, capacity milestones, and sustainability initiatives.',
+    description: 'Who we are, how our workshop runs, and company updates.',
   },
   {
     id: 'customer-visit',
     name: 'Customer Visit',
-    description: 'Highlights from brand founders and sourcing teams visiting our sampling lines.',
+    description: 'Meeting clients in person, at shows and in Dongguan.',
   },
   {
     id: 'trade-show',
     name: 'Trade Show',
-    description: 'Upcoming apparel sourcing exhibitions and international showroom schedules.',
+    description: 'Meeting buyers at apparel sourcing shows.',
   },
 ];
 

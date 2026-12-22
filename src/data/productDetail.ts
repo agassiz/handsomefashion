@@ -30,7 +30,7 @@ export const SUPPLIER_PROMOS: PromoCard[] = [
     intro: 'Launch new styles without overstocking:',
     points: [
       'A. Low MOQ per style, so you can test a new drop with limited stock.',
-      'B. Proto samples ready in 7–10 working days.',
+      'B. Proto samples ready in 3–7 days.',
       'C. Mix colors and sizes within one order.',
       'D. Approved patterns are kept on file, so repeat orders move faster.',
     ],
@@ -43,7 +43,7 @@ export const SUPPLIER_CHECKLIST: { title: string; items: ChecklistItem[] } = {
   items: [
     {
       title: 'A. Fast Sampling',
-      text: 'Proto samples are ready in 7–10 working days, so you can check fit, fabric and craft before committing to bulk.',
+      text: 'Proto samples are ready in 3–7 days, so you can check fit, fabric and craft before committing to bulk.',
     },
     {
       title: 'B. In-house Development',

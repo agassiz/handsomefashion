@@ -14,7 +14,7 @@ blocks:
       - Numbered edition woven jock tags and embossed hardware
       - Complete unboxing kits including tissue paper, stickers & frosted bags
     image: ../../../assets/images/home/service-private-label.jpg
-    imageAlt: Custom embroidered bomber jacket
+    imageAlt: Custom embroidered corduroy jacket
     reverse: true
   - type: cta
     title: Launch Your Private Capsule

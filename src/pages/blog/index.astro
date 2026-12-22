@@ -66,6 +66,8 @@ function formatDate(date: Date): string {
                 <Image
                   src={post.data.coverImage}
                   alt={post.data.title}
+                  widths={[640, 1280]}
+                  sizes="(min-width: 768px) 46vw, 92vw"
                   class="aspect-16/9 w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />
               </a>

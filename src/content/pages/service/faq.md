@@ -11,7 +11,7 @@ blocks:
       - question: What is your minimum order quantity (MOQ)?
         answer: Core private-label blocks and jerseys start at 20 pieces per style/colorway (split across your size range). Custom-milled or specialty dyed fabrics may require 100–200 pieces depending on the mill.
       - question: How long does sampling and bulk production take?
-        answer: Standard sample turnaround is 7–10 working days after artwork and measurement confirmation. Bulk production takes 18–25 working days depending on order size and wash/print complexity.
+        answer: Standard sample turnaround is 3–7 days after artwork and measurement confirmation. Bulk production takes 18–25 working days depending on order size and wash/print complexity.
       - question: What file formats do you accept for tech packs and graphics?
         answer: We accept Adobe Illustrator (.AI), Vector PDF, EPS, and high-resolution 300 DPI layered PSD files for graphics, along with PDF/Excel measurement specs or physical reference garments.
       - question: Do you ship worldwide and handle customs clearance?

@@ -18,7 +18,7 @@ blocks:
         description: Vacuum-bed precision cutting ensures symmetrical panels across heavyweight 500GSM+ fleece.
       - badge: STAGE 03
         title: Specialized Sewing Lines
-        description: Flatlock, chain-stitch, coverstitch, and reinforced bartack stations staffed by 240+ technicians.
+        description: Flatlock, chain-stitch, coverstitch, and reinforced bartack stations staffed by 200+ skilled workers.
       - badge: STAGE 04
         title: In-Line & Wash Audits
         description: Seam tolerance checks before and after garment dyeing or mineral washing processes.
@@ -26,8 +26,8 @@ blocks:
         title: Final AQL 2.5 & Metal Check
         description: 100% thread trimming, measurement verification, needle detection, and carton barcode packing.
       - badge: CAPACITY
-        title: 180,000+ Monthly Units
-        description: Scalable multi-line capacity supporting rapid capsule reorders and peak seasonal drops.
+        title: Four Production Lines
+        description: 1,800 m² workshop with four lines supporting rapid capsule reorders and peak seasonal drops.
   - type: cta
     title: Book a Live Video Factory Walk-Through
     description: Inspect our active sewing lines, print carousels, and QC tables directly with your merchandiser.

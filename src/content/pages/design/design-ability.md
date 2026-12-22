@@ -8,13 +8,13 @@ blocks:
   - type: zigzag
     eyebrow: PATTERN ENGINEERING
     title: Precision Streetwear Silhouettes
-    body: Our senior pattern makers specialize exclusively in boxy drop-shoulder fits, oversized hoodies, articulated cargos, and technical jerseys. Send a CAD tech pack, a hand sketch, or a physical reference garment and we deliver a production-ready sample in 7 to 10 working days.
+    body: Our senior pattern makers specialize exclusively in boxy drop-shoulder fits, oversized hoodies, articulated cargos, and technical jerseys. Send a CAD tech pack, a hand sketch, or a physical reference garment and we deliver a production-ready sample in 3 to 7 days.
     bullets:
       - Gerber & Lectra CAD pattern drafting and automatic size grading
       - Fit review photos and detailed measurement reports before shipping
       - Shrinkage compensation calibrated per fabric mill and wash recipe
     image: ../../../assets/images/home/solution-designer.jpg
-    imageAlt: Designers reviewing a hoodie sketch and fabric swatches
+    imageAlt: Handsome Fashion operator running a digital printing machine
     reverse: false
   - type: grid
     eyebrow: CORE CAPABILITIES

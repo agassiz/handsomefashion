@@ -1,4 +1,5 @@
 import type { ImageMetadata } from 'astro';
+import { SITE_CONFIG } from './site';
 
 import heroVarsityJackets from '@/assets/images/hero/home-varsity-jackets.jpg';
 import heroHoodieSets from '@/assets/images/hero/home-hoodie-sets.jpg';
@@ -6,7 +7,11 @@ import heroTracksuit from '@/assets/images/hero/home-tracksuit.jpg';
 import case1 from '@/assets/images/cases/case-1.jpg';
 import case2 from '@/assets/images/cases/case-2.jpg';
 import case3 from '@/assets/images/cases/case-3.jpg';
-import jerseyBanner from '@/assets/images/featured/jersey-banner.jpg';
+import jacketsBanner from '@/assets/images/featured/jackets-banner.jpg';
+import jacketVarsity from '@/assets/images/featured/jacket-varsity.jpg';
+import jacketOlive from '@/assets/images/featured/jacket-olive.jpg';
+import jacketBlue from '@/assets/images/featured/jacket-blue.jpg';
+import jacketBrown from '@/assets/images/featured/jacket-brown.jpg';
 import missionBackground from '@/assets/images/home/mission-bg.jpg';
 import workshopPoster from '@/assets/images/factory/workshop-poster.jpg';
 import solutionEnterprise from '@/assets/images/home/solution-enterprise.jpg';
@@ -40,6 +45,12 @@ export interface CaseOverviewItem {
   href: string;
   image: ImageMetadata;
   imageAlt: string;
+}
+
+export interface FeaturedStoreItem {
+  title: string;
+  href: string;
+  image: ImageMetadata;
 }
 
 export interface BrandWallItem {
@@ -104,25 +115,25 @@ export const CASE_OVERVIEW = {
   title: 'Custom Case Overview',
   items: [
     {
-      headline: 'Acid Wash',
-      lines: ['Heavyweight', 'T-Shirt Program'],
-      href: '/products/category/mens/',
-      image: case1,
-      imageAlt: 'Models in acid-washed oversized T-shirts over a pile of dyed garments',
-    },
-    {
-      headline: 'Camo Puff',
-      lines: ['Quilted', 'Puffer Jacket'],
+      headline: 'Varsity',
+      lines: ['Wool Body', 'Leather Sleeves'],
       href: '/service/private-customization/',
-      image: case2,
-      imageAlt: 'Model in a camouflage puffer jacket',
+      image: case1,
+      imageAlt: 'Model in a mustard yellow varsity jacket with black leather sleeves and chenille lettering',
     },
     {
-      headline: 'Knit Jersey',
-      lines: ['Open-Mesh', 'Street Knitwear'],
-      href: '/products/category/jersey/',
+      headline: 'Washed Hoodie',
+      lines: ['Heavyweight', 'Fleece & Rhinestones'],
+      href: '/products/category/mens/',
+      image: case2,
+      imageAlt: 'Model in a washed blue hoodie with applique lettering and rhinestone sleeves',
+    },
+    {
+      headline: 'Tie-Dye Tee',
+      lines: ['Cropped Fit', 'Distressed Hem'],
+      href: '/products/category/mens/',
       image: case3,
-      imageAlt: 'Model in a mint green knitted basketball vest',
+      imageAlt: 'Model in a light blue tie-dye cropped T-shirt with a distressed hem',
     },
   ] satisfies CaseOverviewItem[],
 };
@@ -145,18 +156,41 @@ export const BRAND_WALL = {
 };
 
 export const FEATURED_COLLECTION = {
-  eyebrow: ['Handsome Fashion', 'Trends'],
-  title: 'Jersey & Street Sports',
+  eyebrow: ['Handsome Fashion', 'Featured'],
+  title: 'Varsity & Bomber Jackets',
   paragraphs: [
-    'Our jersey line takes cues from football, basketball, motorsport and baseball uniforms and reworks them as everyday streetwear, from boxy mesh tops to long-sleeve racing shirts.',
-    'Breathable micro-mesh, rib collars, full-bleed sublimation and tackle-twill numbering can be mixed on one garment, so each drop carries its own identity.',
-    'Every style can be adapted with your colors, numbers, woven patches and trims, for streetwear labels and club merchandise alike.',
+    'Jackets are a core part of our range: wool-body varsity styles with leather sleeves, washed bombers with corduroy collars, and faux leather pieces with a worn-in finish.',
+    'Chenille patches, applique lettering, striped ribbing and custom snaps can be mixed on one jacket, so each drop carries its own identity.',
+    'Every style can be adapted with your colors, logo, lining and labels, starting from 20 pieces per style and color.',
   ],
-  cta: { label: 'View More Jersey Design', href: '/products/category/jersey/' },
-  image: jerseyBanner,
-  imageAlt: 'Collage of sports-inspired jerseys in front of a floodlit stadium',
-  bannerTitle: 'Jersey & Street Sports',
-  bannerCaption: 'Custom football, basketball and racing-inspired streetwear.',
+  cta: { label: 'View More Jackets', href: `${SITE_CONFIG.alibabaStoreHref}productgrouplist-968909009/Bomber_Varsity_Jacket.html` },
+  image: jacketsBanner,
+  imageAlt: 'Three models in black, navy and cream varsity jackets against a concrete wall',
+  bannerTitle: 'Varsity & Bomber Jackets',
+  bannerCaption: 'Custom logo, color, fabric and private label.',
+  /** 阿里巴巴国际站在售款，点击跳转到店铺商品页 */
+  items: [
+    {
+      title: 'Black & Ivory Varsity Jacket',
+      href: 'https://www.alibaba.com/product-detail/Private-Label-Varsity-Jacket-Men-Black_1601869507175.html',
+      image: jacketVarsity,
+    },
+    {
+      title: 'Olive Corduroy Collar Bomber',
+      href: 'https://www.alibaba.com/product-detail/Private-Label-Bomber-Jacket-Mens-Olive_1601866756837.html',
+      image: jacketOlive,
+    },
+    {
+      title: 'Washed Light Blue Bomber',
+      href: 'https://www.alibaba.com/product-detail/Bomber-Jacket-Manufacturer-Mens-Retro-Light_1601866881078.html',
+      image: jacketBlue,
+    },
+    {
+      title: 'Dark Brown Faux Leather Bomber',
+      href: 'https://www.alibaba.com/product-detail/Custom-Bomber-Jacket-Men-Dark-Brown_1601871101717.html',
+      image: jacketBrown,
+    },
+  ] satisfies FeaturedStoreItem[],
 };
 
 export const MISSION = {
@@ -171,10 +205,10 @@ export const ABOUT_VIDEO_DATA = {
   eyebrow: ['About', 'Handsome'],
   title: 'Step Inside The Workshop Behind Your Next Drop!',
   description:
-    'Our Dongguan production floor brings pattern engineering, fabric inspection, cutting, printing, wash testing and final packing under one roof. Visit us in person or by video call, see how your garments are made, and talk through your project with the people who will build it.',
+    'Our 1,800 m² Dongguan workshop runs four production lines and brings pattern engineering, fabric inspection, cutting, sewing, printing, wash testing and final packing under one roof. Visit us in person or by video call, see how your garments are made, and talk through your project with the people who will build it.',
   posterImage: workshopPoster,
-  posterAlt: 'Handsome Fashion workshop team packing finished hoodies',
-  youtubeEmbedUrl: 'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1&rel=0',
+  posterAlt: 'Handsome Fashion sewing team at work on the Dongguan production line',
+  videoSrc: '/videos/factory-tour.mp4',
   cta: { label: 'Learn More', href: '/about/manufacturing/' },
 };
 
@@ -202,13 +236,13 @@ export const SOLUTIONS = {
     },
     {
       title: 'For KOLs & Creators',
-      summary: 'Low starting quantities and guided merch development.',
+      summary: 'Low starting quantities, with your artwork printed in our own workshop.',
       href: '/service/private-customization/',
       image: solutionCreator,
     },
     {
       title: 'For Designers',
-      summary: 'Precise prototypes and close collaboration on your concepts.',
+      summary: 'Digital printing and precise prototypes for your original artwork.',
       href: '/design/design-ability/',
       image: solutionDesigner,
     },
@@ -220,24 +254,24 @@ export const SERVICE_SPLIT: ServiceSplitItem[] = [
     eyebrow: 'OEM Service',
     title: 'Cut & Sew Streetwear Manufacturing',
     paragraphs: [
-      'Bring your tech packs, measurements and artwork. Our engineers handle fabric sourcing, pattern grading, craft sampling and bulk production to your specification, with custom dye lots and fabric weights from 240 to 600GSM.',
+      'Bring your tech packs, measurements and artwork. Our engineers handle fabric sourcing, pattern grading, craft sampling and bulk production to your specification, from denim, corduroy and varsity jackets to fleece hoodies and tees in 240 to 600GSM.',
       'Acid wash, puff print, chenille and distressing can be combined on one garment, and every order is inspected to AQL 2.5 before shipment.',
     ],
     cta: { label: 'Start OEM', href: '/service/solution/' },
     image: serviceOem,
-    imageAlt: 'Model wearing a green and black varsity jacket with chenille patches',
+    imageAlt: 'Model wearing a washed denim jacket with embroidered lettering',
     imageCaption: 'Made For Street Culture',
   },
   {
     eyebrow: 'Private Labels',
     title: 'Build Your Own Brand Look And Identity',
     paragraphs: [
-      'Start from our tested streetwear blocks and make them yours with logo placement, custom dyed colors, woven neck labels, hangtags and branded packaging.',
+      'Start from our tested jacket, hoodie and tee blocks and make them yours with logo placement, custom dyed colors, woven neck labels, hangtags and branded packaging.',
       'It is the quickest route to market for a new label: low quantities per colorway let you validate a drop before you commit to a full run.',
     ],
     cta: { label: 'Start Private Labels', href: '/service/private-customization/' },
     image: servicePrivateLabel,
-    imageAlt: 'Model wearing a black bomber jacket with dense embroidery',
+    imageAlt: 'Model wearing a burgundy corduroy jacket with embroidered artwork',
     imageCaption: 'Made For Street Culture',
   },
 ];
