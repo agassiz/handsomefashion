@@ -94,7 +94,7 @@ const selectClass =
             data-attrs={JSON.stringify(product.attrs)}
             data-search={`${product.title} ${product.sku} ${Object.values(product.attrs).join(' ')}`.toLowerCase()}
           >
-            <ProductCard {...cardProps(product)} eager={i < 4} />
+            <ProductCard {...cardProps(product)} eager={i < 4} deferred={i >= PAGE_SIZE} />
           </div>
         ))
       }
@@ -174,12 +174,23 @@ const selectClass =
     if (currentPage < totalPages) pager.append(make('Next', currentPage + 1));
   }
 
+  // 初始隐藏的卡片没有图片地址，第一次显示时才填入
+  function loadImage(item: HTMLElement): void {
+    const img = item.querySelector<HTMLImageElement>('img[data-src]');
+    if (!img) return;
+    img.srcset = img.dataset.srcset!;
+    img.src = img.dataset.src!;
+    img.removeAttribute('data-src');
+    img.removeAttribute('data-srcset');
+  }
+
   function applyFilters(): void {
     const query = (searchInput?.value ?? '').trim().toLowerCase();
     const matched = items.filter((item) => matches(item, query));
     const totalPages = Math.max(1, Math.ceil(matched.length / pageSize));
     currentPage = Math.min(currentPage, totalPages);
     const visible = new Set(matched.slice((currentPage - 1) * pageSize, currentPage * pageSize));
+    visible.forEach(loadImage);
     items.forEach((item) => item.classList.toggle('hidden', !visible.has(item)));
     emptyState?.classList.toggle('hidden', matched.length > 0);
     renderPager(totalPages);
