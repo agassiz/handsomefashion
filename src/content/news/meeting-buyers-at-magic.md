@@ -2,7 +2,7 @@
 title: Meeting Buyers At MAGIC
 category: trade-show
 publishDate: 2026-11-04
-coverImage: ../../assets/images/blog/news-tradeshow.jpg
+coverImage: ../../assets/images/blog/news-magic-booth.jpg
 summary: At our MAGIC booth, buyers compare fabrics, examine embroidery and talk through fit and finish with our team.
 author: Handsome Fashion
 draft: false
