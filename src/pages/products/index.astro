@@ -85,7 +85,7 @@ const selectClass =
       </div>
     <div id="product-grid" class="mt-6 grid grid-cols-2 gap-x-5 gap-y-8 xl:grid-cols-4">
       {
-        allProducts.map((product) => (
+        allProducts.map((product, i) => (
           <div
             data-product-item
             data-category={product.category}
@@ -93,7 +93,7 @@ const selectClass =
             data-attrs={JSON.stringify(product.attrs)}
             data-search={`${product.title} ${product.sku} ${Object.values(product.attrs).join(' ')}`.toLowerCase()}
           >
-            <ProductCard {...cardProps(product)} />
+            <ProductCard {...cardProps(product)} eager={i < 4} />
           </div>
         ))
       }

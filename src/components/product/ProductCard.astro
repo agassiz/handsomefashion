@@ -12,9 +12,11 @@ export interface Props {
   fabric: string;
   craft: string;
   image: ImageMetadata;
+  /** 首屏第一排的卡片设为 true，图片不等懒加载直接请求 */
+  eager?: boolean;
 }
 
-const { slug, sku, title, category, moq, fabric, craft, image } = Astro.props;
+const { slug, sku, title, category, moq, fabric, craft, image, eager = false } = Astro.props;
 const href = `/products/${slug}/`;
 ---
 
@@ -23,8 +25,11 @@ const href = `/products/${slug}/`;
     <Image
       src={image}
       alt={title}
-      widths={[320, 640]}
-      sizes="(min-width: 1280px) 20vw, 45vw"
+      width={480}
+      widths={[240, 360, 480, 640]}
+      sizes="(min-width: 1280px) 235px, (min-width: 1024px) 30vw, 45vw"
+      quality={65}
+      loading={eager ? 'eager' : 'lazy'}
       class="aspect-square w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
     />
   </a>
