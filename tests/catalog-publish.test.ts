@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { catalogFromJson, catalogToSql, imageRowsFromFiles } from '../functions/lib/catalog-import.ts';
 import type { ProductJson, TaxonomyJson } from '../functions/lib/catalog-model.ts';
 import { runPublish, refreshPublishStatus } from '../functions/lib/publish.ts';
@@ -8,9 +8,11 @@ import { GitHubError, summarizeChecks, type GitHubClient, type TreeEntry } from 
 import { asD1, createDb, type FakeD1 } from './helpers/d1-sqlite.ts';
 
 const root = new URL('../', import.meta.url);
-const products = JSON.parse(readFileSync(new URL('src/data/catalog/products.json', root), 'utf8')) as ProductJson[];
-const taxonomy = JSON.parse(readFileSync(new URL('src/data/catalog/taxonomy.json', root), 'utf8')) as TaxonomyJson;
-const imageFiles = readdirSync(new URL('src/assets/images/catalog/', root)).filter((f) => !f.startsWith('.'));
+// 固定样例：线上目录会随后台发布变化，测试不能依赖它的款数和内容
+const fixtures = new URL('tests/fixtures/catalog/', root);
+const products = JSON.parse(readFileSync(new URL('products.json', fixtures), 'utf8')) as ProductJson[];
+const taxonomy = JSON.parse(readFileSync(new URL('taxonomy.json', fixtures), 'utf8')) as TaxonomyJson;
+const imageFiles = JSON.parse(readFileSync(new URL('image-files.json', fixtures), 'utf8')) as string[];
 const pagePaths = ['design/fabric.md', 'design/craft.md'];
 const pageTexts = pagePaths.map((p) => readFileSync(new URL(`src/content/pages/${p}`, root), 'utf8'));
 const NOW = new Date('2026-12-12T08:00:00.000Z');

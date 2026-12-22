@@ -1,0 +1,6348 @@
+[
+  {
+    "slug": "retro-mesh-football-jersey",
+    "sku": "HF-JS-101",
+    "title": "Retro Mesh Football Street Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-football",
+    "attrs": {
+      "fabric": "240GSM Mesh",
+      "craft": "Full Sublimation",
+      "fit": "Oversized",
+      "color": "White"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Relaxed boxy football silhouette engineered with custom striped rib V-neck collar, breathable poly-mesh body, and high-density woven chest crest.",
+    "body": [
+      "Built for contemporary blockcore capsules, this football street jersey pairs authentic athletic ventilation with a wider streetwear drape. Custom Pantone collar ribs and jacquard cuffs can be matched to your brand colorway starting from 50 pieces per style."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "240GSM 100% Recycled Polyester Mesh"
+      },
+      {
+        "label": "Fit Profile",
+        "value": "Boxy Drop-Shoulder Street Fit"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Supported)"
+      },
+      {
+        "label": "Branding Options",
+        "value": "Sublimation, Silicone Badge, Tackle Twill, Woven Jock Tag"
+      }
+    ],
+    "images": [
+      "jersey-football-01-front",
+      "jersey-football-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": -99,
+    "generated": false
+  },
+  {
+    "slug": "heavyweight-basketball-jersey",
+    "sku": "HF-JS-102",
+    "title": "City Tackle-Twill Basketball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-basketball",
+    "attrs": {
+      "fabric": "260GSM Double-Knit Mesh",
+      "craft": "Tackle Twill Applique",
+      "fit": "Relaxed",
+      "color": "Burgundy"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Heavyweight sleeveless basketball jersey finished with striped knit armhole ribbing and authentic zig-zag stitched tackle-twill lettering.",
+    "body": [
+      "Designed for street-sports drops and club capsules, this double-knit basketball silhouette delivers substantial weight without losing airflow. Tackle-twill numbers and arched chest lettering are stitched cleanly over reinforced backing."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "260GSM Double-Knit Athletic Mesh"
+      },
+      {
+        "label": "Trim Detail",
+        "value": "Custom Striped Knit Neck & Armholes"
+      },
+      {
+        "label": "Applique",
+        "value": "Multi-Layer Tackle Twill + Satin Stitch"
+      },
+      {
+        "label": "Custom Sizing",
+        "value": "S - 3XL"
+      }
+    ],
+    "images": [
+      "jersey-basketball-01-front",
+      "jersey-basketball-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": -98,
+    "generated": false
+  },
+  {
+    "slug": "long-sleeve-moto-street-jersey",
+    "sku": "HF-JS-103",
+    "title": "Long Sleeve Moto Racing Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-racing",
+    "attrs": {
+      "fabric": "220GSM Interlock Dry-Fit",
+      "craft": "Full Sublimation",
+      "fit": "Regular",
+      "color": "Silver"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Motorsport-inspired long sleeve street jersey featuring full-panel cut-and-sew colorblocking, 3M reflective piping, and high-resolution sublimation graphics.",
+    "body": [
+      "Combining motocross paneling with modern streetwear proportions, this long sleeve jersey accepts edge-to-edge sponsor-style artwork before assembly so seams never interrupt your graphics."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "220GSM Moisture-Wicking Interlock"
+      },
+      {
+        "label": "Sleeve Construction",
+        "value": "Raglan Motorsport Cut with Ribbed Cuffs"
+      },
+      {
+        "label": "Graphic Tech",
+        "value": "Edge-to-Edge Sublimation + Silicone Chest Print"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 2XL"
+      }
+    ],
+    "images": [
+      "jersey-racing-01-front",
+      "jersey-racing-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": -97,
+    "generated": false
+  },
+  {
+    "slug": "piping-button-baseball-jersey",
+    "sku": "HF-JS-104",
+    "title": "Piping Button-Down Baseball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-baseball",
+    "attrs": {
+      "fabric": "280GSM Poly-Cotton Mesh",
+      "craft": "Embroidery",
+      "fit": "Regular",
+      "color": "Royal Blue"
+    },
+    "moq": "80 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Classic button-front streetwear baseball jersey featuring contrast braided piping along the placket and sleeves with heavy felt chain-stitch chest typography.",
+    "body": [
+      "Tailored for effortless layering over heavyweight hoodies or boxy tees, this baseball silhouette offers crisp piping contrast and custom engraved buttons matched to your private-label trim package."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "280GSM Breathable Poly-Cotton Blend"
+      },
+      {
+        "label": "Closure",
+        "value": "Custom Engraved Matte Buttons"
+      },
+      {
+        "label": "Embroidery",
+        "value": "Chenille / Felt Chain-Stitch Patch"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      }
+    ],
+    "images": [
+      "jersey-baseball-01-front",
+      "jersey-baseball-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": -96,
+    "generated": false
+  },
+  {
+    "slug": "heavyweight-acid-wash-hoodie",
+    "sku": "HF-MN-201",
+    "title": "Heavyweight Acid Wash Hoodie 520GSM",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "520GSM French Terry",
+      "craft": "Acid Wash",
+      "fit": "Oversized",
+      "color": "Charcoal"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Signature boxy drop-shoulder hoodie with double-lined drawstring-free hood, reinforced 2x2 heavyweight ribbing, and custom mineral acid wash patina.",
+    "body": [
+      "Our flagship menswear hoodie block pairs dense 520GSM loopback French terry with controlled mineral acid washing so every garment carries an authentic vintage character while staying within tight shrinkage tolerances (<3%)."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "520GSM 100% Combed Cotton French Terry"
+      },
+      {
+        "label": "Ribbing",
+        "value": "580GSM 2x2 Cotton Spandex Rib"
+      },
+      {
+        "label": "Wash Process",
+        "value": "Enzyme + Mineral Acid Wash (Pre-Shrunk)"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 2XL (Oversized Boxy Block)"
+      }
+    ],
+    "images": [
+      "mens-hoodies-01-front",
+      "mens-hoodies-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": -95,
+    "generated": false
+  },
+  {
+    "slug": "boxy-300gsm-graphic-tee",
+    "sku": "HF-MN-202",
+    "title": "Boxy 300GSM Puff Print Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "3D Puff Print",
+      "fit": "Oversized",
+      "color": "Black"
+    },
+    "moq": "100 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Thick-collar boxy streetwear tee crafted from 300GSM dry-hand cotton jersey with raised 3D puff screen printing and subtle garment enzyme fade.",
+    "body": [
+      "Engineered to hold a structured silhouette without stiffness, our 300GSM boxy tee features a thick, non-sagging collar rib and crisp raised puff prints tested against 30+ wash cycles."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "300GSM 16s Open-End / Combed Cotton"
+      },
+      {
+        "label": "Collar",
+        "value": "2.8cm High-Density 1x1 Rib Neckband"
+      },
+      {
+        "label": "Print Craft",
+        "value": "Multi-Screen Plastisol + Raised Puff Ink"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      }
+    ],
+    "images": [
+      "mens-tees-01-front",
+      "mens-tees-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": -94,
+    "generated": false
+  },
+  {
+    "slug": "cropped-washed-zip-hoodie",
+    "sku": "HF-WM-301",
+    "title": "Cropped Washed Two-Way Zip Hoodie",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "fabric": "440GSM French Terry",
+      "craft": "Pigment Dye",
+      "fit": "Cropped",
+      "color": "Dusty Pink"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Cropped women's streetwear zip hoodie featuring tailored shoulder slope, heavy brushed nickel two-way zipper, and tonal garment-dyed wash finish.",
+    "body": [
+      "Developed specifically for women's contemporary streetwear proportions, this cropped zip hoodie balances structured volume through the sleeves with a clean, snug waistband and custom-dyed zipper tape."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "440GSM 100% Organic Cotton Terry"
+      },
+      {
+        "label": "Hardware",
+        "value": "Custom Logo Puller Two-Way Metal Zipper"
+      },
+      {
+        "label": "Silhouette",
+        "value": "Cropped Waistband with Extended Sleeves"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XL"
+      }
+    ],
+    "images": [
+      "womens-outerwear-01-front",
+      "womens-outerwear-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": -93,
+    "generated": false
+  },
+  {
+    "slug": "youth-heavy-cotton-track-set",
+    "sku": "HF-KD-401",
+    "title": "Youth Heavy Cotton Track Set",
+    "category": "kids",
+    "subcategory": "kids-sets",
+    "attrs": {
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Sage Green"
+    },
+    "moq": "80 sets",
+    "leadTime": "18-24 days",
+    "summary": "Cozy two-piece youth hoodie and relaxed sweatpant set made with OEKO-TEX certified low-shrinkage cotton fleece and zero-drawstring safety hood.",
+    "body": [
+      "Built for family capsules and youth streetwear lines, our kids' track set follows strict child-garment safety guidelines—removing neck cords while retaining authentic oversized streetwear proportions."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "380GSM Combed Cotton Fleece"
+      },
+      {
+        "label": "Safety Standard",
+        "value": "Cord-Free Hood & Non-Toxic Water-Based Inks"
+      },
+      {
+        "label": "Waistband",
+        "value": "Encased Soft Elastic with Reinforced Stitching"
+      },
+      {
+        "label": "Size Range",
+        "value": "4Y - 14Y"
+      }
+    ],
+    "images": [
+      "kids-sets-01-front",
+      "kids-sets-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": -92,
+    "generated": false
+  },
+  {
+    "slug": "heavyweight-enzyme-wash-boxy-tee-002",
+    "sku": "HF-MT002",
+    "title": "Heavyweight Enzyme Wash Boxy Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Enzyme Wash",
+      "fit": "Boxy"
+    },
+    "moq": "100 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Boxy boxy tee in 300GSM Cotton Jersey with enzyme wash, available in washed navy.",
+    "body": [
+      "A production-ready boxy tee with boxy proportions, built on 300GSM Cotton Jersey. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-tees-02-front",
+      "mens-tees-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "oversized-sand-graphic-tee-003",
+    "sku": "HF-MT003",
+    "title": "Oversized Sand Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Oversized"
+    },
+    "moq": "200 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Oversized graphic tee in 300GSM Cotton Jersey with screen print, available in sand.",
+    "body": [
+      "A production-ready graphic tee with oversized proportions, built on 300GSM Cotton Jersey. Finished with screen print that holds up through repeated wash testing.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "mens-tees-03-front",
+      "mens-tees-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "vintage-acid-wash-graphic-tee-004",
+    "sku": "HF-MT004",
+    "title": "Vintage Acid Wash Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Black",
+      "fabric": "240GSM Mesh",
+      "craft": "Acid Wash",
+      "fit": "Boxy"
+    },
+    "moq": "200 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Boxy graphic tee in 240GSM Mesh with acid wash, available in black.",
+    "body": [
+      "The boxy fit of this graphic tee is developed around 240GSM Mesh. The black colorway is dyed in controlled batches for shade consistency.",
+      "Acid wash placement can be moved or resized to match your artwork. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Acid Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Black"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-tees-01-front",
+      "mens-tees-01-back"
+    ],
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "street-oversized-boxy-tee-005",
+    "sku": "HF-MT005",
+    "title": "Street Oversized Boxy Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "240GSM Mesh",
+      "craft": "Enzyme Wash",
+      "fit": "Oversized"
+    },
+    "moq": "100 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Oversized boxy tee in 240GSM Mesh with enzyme wash, available in washed navy.",
+    "body": [
+      "This boxy tee pairs 240GSM Mesh with oversized proportions that keep their structure. Pattern grading covers XS to 3XL with a documented size chart.",
+      "The washed navy colorway is dyed in controlled batches for shade consistency. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "mens-tees-02-front",
+      "mens-tees-02-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "statement-screen-print-graphic-tee-006",
+    "sku": "HF-MT006",
+    "title": "Statement Screen Print Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Regular"
+    },
+    "moq": "300 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Regular graphic tee in 300GSM Cotton Jersey with screen print, available in sand.",
+    "body": [
+      "The regular fit of this graphic tee is developed around 300GSM Cotton Jersey. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "mens-tees-03-front",
+      "mens-tees-03-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "classic-acid-wash-graphic-tee-007",
+    "sku": "HF-MT007",
+    "title": "Classic Acid Wash Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Black",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Acid Wash",
+      "fit": "Oversized"
+    },
+    "moq": "300 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Oversized graphic tee in 300GSM Cotton Jersey with acid wash, available in black.",
+    "body": [
+      "This graphic tee pairs 300GSM Cotton Jersey with oversized proportions that keep their structure. Acid wash placement can be moved or resized to match your artwork.",
+      "The black colorway is dyed in controlled batches for shade consistency. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Acid Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Black"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-tees-01-front",
+      "mens-tees-01-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 7,
+    "generated": true
+  },
+  {
+    "slug": "utility-3d-puff-print-boxy-tee-008",
+    "sku": "HF-MT008",
+    "title": "Utility 3D Puff Print Boxy Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "240GSM Mesh",
+      "craft": "3D Puff Print",
+      "fit": "Regular"
+    },
+    "moq": "300 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Regular boxy tee in 240GSM Mesh with 3d puff print, available in washed navy.",
+    "body": [
+      "A production-ready boxy tee with regular proportions, built on 240GSM Mesh. Pattern grading covers XS to 3XL with a documented size chart.",
+      "3D Puff Print placement can be moved or resized to match your artwork. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "3D Puff Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-tees-02-front",
+      "mens-tees-02-back"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 8,
+    "generated": true
+  },
+  {
+    "slug": "boxy-sand-graphic-tee-009",
+    "sku": "HF-MT009",
+    "title": "Boxy Sand Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "240GSM Mesh",
+      "craft": "Screen Print",
+      "fit": "Boxy"
+    },
+    "moq": "100 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Boxy graphic tee in 240GSM Mesh with screen print, available in sand.",
+    "body": [
+      "This graphic tee pairs 240GSM Mesh with boxy proportions that keep their structure. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Screen print placement can be moved or resized to match your artwork. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-tees-03-front",
+      "mens-tees-03-back"
+    ],
+    "collection": "seasonal",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 9,
+    "generated": true
+  },
+  {
+    "slug": "regular-black-graphic-tee-010",
+    "sku": "HF-MT010",
+    "title": "Regular Black Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Black",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Acid Wash",
+      "fit": "Regular"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Regular graphic tee in 300GSM Cotton Jersey with acid wash, available in black.",
+    "body": [
+      "Made for brands that want regular proportions, this graphic tee is cut from 300GSM Cotton Jersey. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Finished with acid wash that holds up through repeated wash testing. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Acid Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Black"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-tees-01-front",
+      "mens-tees-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 10,
+    "generated": true
+  },
+  {
+    "slug": "washed-navy-3d-puff-print-boxy-tee-011",
+    "sku": "HF-MT011",
+    "title": "Washed Navy 3D Puff Print Boxy Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "3D Puff Print",
+      "fit": "Boxy"
+    },
+    "moq": "100 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Boxy boxy tee in 300GSM Cotton Jersey with 3d puff print, available in washed navy.",
+    "body": [
+      "The boxy fit of this boxy tee is developed around 300GSM Cotton Jersey. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "3D Puff Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-tees-02-front",
+      "mens-tees-02-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": true,
+    "order": 11,
+    "generated": true
+  },
+  {
+    "slug": "essential-oversized-graphic-tee-012",
+    "sku": "HF-MT012",
+    "title": "Essential Oversized Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "240GSM Mesh",
+      "craft": "Enzyme Wash",
+      "fit": "Oversized"
+    },
+    "moq": "300 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Oversized graphic tee in 240GSM Mesh with enzyme wash, available in sand.",
+    "body": [
+      "Made for brands that want oversized proportions, this graphic tee is cut from 240GSM Mesh. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "mens-tees-03-front",
+      "mens-tees-03-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 12,
+    "generated": true
+  },
+  {
+    "slug": "layered-distressed-finish-zip-hoodie-002",
+    "sku": "HF-MH002",
+    "title": "Layered Distressed Finish Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Forest Green",
+      "fabric": "520GSM French Terry",
+      "craft": "Distressed Finish",
+      "fit": "Oversized"
+    },
+    "moq": "50 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Oversized zip hoodie in 520GSM French Terry with distressed finish, available in forest green.",
+    "body": [
+      "This zip hoodie pairs 520GSM French Terry with oversized proportions that keep their structure. The forest green colorway is dyed in controlled batches for shade consistency.",
+      "Distressed finish placement can be moved or resized to match your artwork. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "520GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Distressed Finish"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Forest Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-hoodies-02-front",
+      "mens-hoodies-02-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "street-boxy-pullover-hoodie-003",
+    "sku": "HF-MH003",
+    "title": "Street Boxy Pullover Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "520GSM French Terry",
+      "craft": "Acid Wash",
+      "fit": "Boxy"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Boxy pullover hoodie in 520GSM French Terry with acid wash, available in charcoal.",
+    "body": [
+      "The boxy fit of this pullover hoodie is developed around 520GSM French Terry. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Acid wash placement can be moved or resized to match your artwork. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "520GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Acid Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "mens-hoodies-03-front",
+      "mens-hoodies-03-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "heavyweight-embroidery-hoodie-004",
+    "sku": "HF-MH004",
+    "title": "Heavyweight Embroidery Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "440GSM French Terry",
+      "craft": "Embroidery",
+      "fit": "Oversized"
+    },
+    "moq": "300 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Oversized hoodie in 440GSM French Terry with embroidery, available in charcoal.",
+    "body": [
+      "Made for brands that want oversized proportions, this hoodie is cut from 440GSM French Terry. The charcoal colorway is dyed in controlled batches for shade consistency.",
+      "Embroidery placement can be moved or resized to match your artwork. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "mens-hoodies-01-front",
+      "mens-hoodies-01-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "statement-boxy-zip-hoodie-005",
+    "sku": "HF-MH005",
+    "title": "Statement Boxy Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Forest Green",
+      "fabric": "440GSM French Terry",
+      "craft": "Distressed Finish",
+      "fit": "Boxy"
+    },
+    "moq": "150 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Boxy zip hoodie in 440GSM French Terry with distressed finish, available in forest green.",
+    "body": [
+      "The boxy fit of this zip hoodie is developed around 440GSM French Terry. The forest green colorway is dyed in controlled batches for shade consistency.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Distressed Finish"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Forest Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-hoodies-02-front",
+      "mens-hoodies-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "essential-acid-wash-pullover-hoodie-006",
+    "sku": "HF-MH006",
+    "title": "Essential Acid Wash Pullover Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "520GSM French Terry",
+      "craft": "Acid Wash",
+      "fit": "Relaxed"
+    },
+    "moq": "250 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Relaxed pullover hoodie in 520GSM French Terry with acid wash, available in charcoal.",
+    "body": [
+      "The relaxed fit of this pullover hoodie is developed around 520GSM French Terry. Finished with acid wash that holds up through repeated wash testing.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "520GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Acid Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-hoodies-03-front",
+      "mens-hoodies-03-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "premium-embroidery-hoodie-007",
+    "sku": "HF-MH007",
+    "title": "Premium Embroidery Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "520GSM French Terry",
+      "craft": "Embroidery",
+      "fit": "Boxy"
+    },
+    "moq": "100 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Boxy hoodie in 520GSM French Terry with embroidery, available in charcoal.",
+    "body": [
+      "This hoodie pairs 520GSM French Terry with boxy proportions that keep their structure. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Finished with embroidery that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "520GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-hoodies-01-front",
+      "mens-hoodies-01-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 7,
+    "generated": true
+  },
+  {
+    "slug": "forest-green-screen-print-zip-hoodie-008",
+    "sku": "HF-MH008",
+    "title": "Forest Green Screen Print Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Forest Green",
+      "fabric": "440GSM French Terry",
+      "craft": "Screen Print",
+      "fit": "Relaxed"
+    },
+    "moq": "150 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Relaxed zip hoodie in 440GSM French Terry with screen print, available in forest green.",
+    "body": [
+      "The relaxed fit of this zip hoodie is developed around 440GSM French Terry. Screen print placement can be moved or resized to match your artwork.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Forest Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-hoodies-02-front",
+      "mens-hoodies-02-back"
+    ],
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 8,
+    "generated": true
+  },
+  {
+    "slug": "statement-acid-wash-pullover-hoodie-009",
+    "sku": "HF-MH009",
+    "title": "Statement Acid Wash Pullover Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "440GSM French Terry",
+      "craft": "Acid Wash",
+      "fit": "Oversized"
+    },
+    "moq": "250 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Oversized pullover hoodie in 440GSM French Terry with acid wash, available in charcoal.",
+    "body": [
+      "The oversized fit of this pullover hoodie is developed around 440GSM French Terry. Finished with acid wash that holds up through repeated wash testing.",
+      "The charcoal colorway is dyed in controlled batches for shade consistency. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Acid Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "mens-hoodies-03-front",
+      "mens-hoodies-03-back"
+    ],
+    "collection": "seasonal",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 9,
+    "generated": true
+  },
+  {
+    "slug": "charcoal-embroidery-hoodie-010",
+    "sku": "HF-MH010",
+    "title": "Charcoal Embroidery Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "520GSM French Terry",
+      "craft": "Embroidery",
+      "fit": "Relaxed"
+    },
+    "moq": "200 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Relaxed hoodie in 520GSM French Terry with embroidery, available in charcoal.",
+    "body": [
+      "This hoodie pairs 520GSM French Terry with relaxed proportions that keep their structure. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Finished with embroidery that holds up through repeated wash testing. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "520GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-hoodies-01-front",
+      "mens-hoodies-01-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 10,
+    "generated": true
+  },
+  {
+    "slug": "essential-screen-print-zip-hoodie-011",
+    "sku": "HF-MH011",
+    "title": "Essential Screen Print Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Forest Green",
+      "fabric": "520GSM French Terry",
+      "craft": "Screen Print",
+      "fit": "Oversized"
+    },
+    "moq": "100 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Oversized zip hoodie in 520GSM French Terry with screen print, available in forest green.",
+    "body": [
+      "A production-ready zip hoodie with oversized proportions, built on 520GSM French Terry. Finished with screen print that holds up through repeated wash testing.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "520GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Forest Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-hoodies-02-front",
+      "mens-hoodies-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 11,
+    "generated": true
+  },
+  {
+    "slug": "boxy-charcoal-pullover-hoodie-012",
+    "sku": "HF-MH012",
+    "title": "Boxy Charcoal Pullover Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "440GSM French Terry",
+      "craft": "Distressed Finish",
+      "fit": "Boxy"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Boxy pullover hoodie in 440GSM French Terry with distressed finish, available in charcoal.",
+    "body": [
+      "Made for brands that want boxy proportions, this pullover hoodie is cut from 440GSM French Terry. The charcoal colorway is dyed in controlled batches for shade consistency.",
+      "Distressed finish placement can be moved or resized to match your artwork. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Distressed Finish"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-hoodies-03-front",
+      "mens-hoodies-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "bestseller"
+    ],
+    "featured": true,
+    "order": 12,
+    "generated": true
+  },
+  {
+    "slug": "signature-distressed-finish-cargo-pant-001",
+    "sku": "HF-MP001",
+    "title": "Signature Distressed Finish Cargo Pant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "Ripstop Nylon",
+      "craft": "Distressed Finish",
+      "fit": "Relaxed"
+    },
+    "moq": "100 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Relaxed cargo pant in Ripstop Nylon with distressed finish, available in sand.",
+    "body": [
+      "The relaxed fit of this cargo pant is developed around ripstop nylon. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Distressed finish placement can be moved or resized to match your artwork. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Ripstop Nylon"
+      },
+      {
+        "label": "Craft",
+        "value": "Distressed Finish"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-pants-01-front",
+      "mens-pants-01-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 1,
+    "generated": true
+  },
+  {
+    "slug": "washed-navy-enzyme-wash-sweatpant-002",
+    "sku": "HF-MP002",
+    "title": "Washed Navy Enzyme Wash Sweatpant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "Washed Cotton Twill",
+      "craft": "Enzyme Wash",
+      "fit": "Oversized"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Oversized sweatpant in Washed Cotton Twill with enzyme wash, available in washed navy.",
+    "body": [
+      "This sweatpant pairs washed cotton twill with oversized proportions that keep their structure. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Finished with enzyme wash that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Washed Cotton Twill"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-pants-02-front",
+      "mens-pants-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "utility-regular-track-pant-003",
+    "sku": "HF-MP003",
+    "title": "Utility Regular Track Pant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "150 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Regular track pant in 380GSM Cotton Fleece with embroidery, available in charcoal.",
+    "body": [
+      "Made for brands that want regular proportions, this track pant is cut from 380GSM Cotton Fleece. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-pants-03-front",
+      "mens-pants-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "oversized-sand-cargo-pant-004",
+    "sku": "HF-MP004",
+    "title": "Oversized Sand Cargo Pant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "Washed Cotton Twill",
+      "craft": "Enzyme Wash",
+      "fit": "Oversized"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Oversized cargo pant in Washed Cotton Twill with enzyme wash, available in sand.",
+    "body": [
+      "The oversized fit of this cargo pant is developed around washed cotton twill. Enzyme wash placement can be moved or resized to match your artwork.",
+      "Finished with enzyme wash that holds up through repeated wash testing. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Washed Cotton Twill"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "mens-pants-01-front",
+      "mens-pants-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "layered-embroidery-sweatpant-005",
+    "sku": "HF-MP005",
+    "title": "Layered Embroidery Sweatpant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "100 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Regular sweatpant in 380GSM Cotton Fleece with embroidery, available in washed navy.",
+    "body": [
+      "This sweatpant pairs 380GSM Cotton Fleece with regular proportions that keep their structure. Embroidery placement can be moved or resized to match your artwork.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-pants-02-front",
+      "mens-pants-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "premium-relaxed-track-pant-006",
+    "sku": "HF-MP006",
+    "title": "Premium Relaxed Track Pant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "Ripstop Nylon",
+      "craft": "Distressed Finish",
+      "fit": "Relaxed"
+    },
+    "moq": "200 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Relaxed track pant in Ripstop Nylon with distressed finish, available in charcoal.",
+    "body": [
+      "A production-ready track pant with relaxed proportions, built on ripstop nylon. Finished with distressed finish that holds up through repeated wash testing.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Ripstop Nylon"
+      },
+      {
+        "label": "Craft",
+        "value": "Distressed Finish"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "mens-pants-03-front",
+      "mens-pants-03-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "classic-embroidery-cargo-pant-007",
+    "sku": "HF-MP007",
+    "title": "Classic Embroidery Cargo Pant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "100 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Regular cargo pant in 380GSM Cotton Fleece with embroidery, available in sand.",
+    "body": [
+      "Made for brands that want regular proportions, this cargo pant is cut from 380GSM Cotton Fleece. Embroidery placement can be moved or resized to match your artwork.",
+      "The sand colorway is dyed in controlled batches for shade consistency. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-pants-01-front",
+      "mens-pants-01-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "bestseller"
+    ],
+    "featured": true,
+    "order": 7,
+    "generated": true
+  },
+  {
+    "slug": "statement-relaxed-sweatpant-008",
+    "sku": "HF-MP008",
+    "title": "Statement Relaxed Sweatpant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "Ripstop Nylon",
+      "craft": "Distressed Finish",
+      "fit": "Relaxed"
+    },
+    "moq": "100 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Relaxed sweatpant in Ripstop Nylon with distressed finish, available in washed navy.",
+    "body": [
+      "The relaxed fit of this sweatpant is developed around ripstop nylon. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "The washed navy colorway is dyed in controlled batches for shade consistency. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Ripstop Nylon"
+      },
+      {
+        "label": "Craft",
+        "value": "Distressed Finish"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-pants-02-front",
+      "mens-pants-02-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 8,
+    "generated": true
+  },
+  {
+    "slug": "charcoal-enzyme-wash-track-pant-009",
+    "sku": "HF-MP009",
+    "title": "Charcoal Enzyme Wash Track Pant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "Washed Cotton Twill",
+      "craft": "Enzyme Wash",
+      "fit": "Oversized"
+    },
+    "moq": "300 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Oversized track pant in Washed Cotton Twill with enzyme wash, available in charcoal.",
+    "body": [
+      "The oversized fit of this track pant is developed around washed cotton twill. Pattern grading covers XS to 3XL with a documented size chart.",
+      "The charcoal colorway is dyed in controlled batches for shade consistency. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Washed Cotton Twill"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-pants-03-front",
+      "mens-pants-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 9,
+    "generated": true
+  },
+  {
+    "slug": "vintage-distressed-finish-cargo-pant-010",
+    "sku": "HF-MP010",
+    "title": "Vintage Distressed Finish Cargo Pant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "Ripstop Nylon",
+      "craft": "Distressed Finish",
+      "fit": "Relaxed"
+    },
+    "moq": "50 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Relaxed cargo pant in Ripstop Nylon with distressed finish, available in sand.",
+    "body": [
+      "A production-ready cargo pant with relaxed proportions, built on ripstop nylon. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Finished with distressed finish that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Ripstop Nylon"
+      },
+      {
+        "label": "Craft",
+        "value": "Distressed Finish"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-pants-01-front",
+      "mens-pants-01-back"
+    ],
+    "collection": "seasonal",
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 10,
+    "generated": true
+  },
+  {
+    "slug": "oversized-washed-navy-sweatpant-011",
+    "sku": "HF-MP011",
+    "title": "Oversized Washed Navy Sweatpant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "Washed Cotton Twill",
+      "craft": "Enzyme Wash",
+      "fit": "Oversized"
+    },
+    "moq": "300 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Oversized sweatpant in Washed Cotton Twill with enzyme wash, available in washed navy.",
+    "body": [
+      "A production-ready sweatpant with oversized proportions, built on washed cotton twill. Finished with enzyme wash that holds up through repeated wash testing.",
+      "Enzyme wash placement can be moved or resized to match your artwork. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Washed Cotton Twill"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-pants-02-front",
+      "mens-pants-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 11,
+    "generated": true
+  },
+  {
+    "slug": "vintage-regular-track-pant-012",
+    "sku": "HF-MP012",
+    "title": "Vintage Regular Track Pant",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "200 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Regular track pant in 380GSM Cotton Fleece with embroidery, available in charcoal.",
+    "body": [
+      "This track pant pairs 380GSM Cotton Fleece with regular proportions that keep their structure. Finished with embroidery that holds up through repeated wash testing.",
+      "Embroidery placement can be moved or resized to match your artwork. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "mens-pants-03-front",
+      "mens-pants-03-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 12,
+    "generated": true
+  },
+  {
+    "slug": "boxy-off-white-baby-tee-001",
+    "sku": "HF-WT001",
+    "title": "Boxy Off White Baby Tee",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Off White",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Embroidery",
+      "fit": "Boxy"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Boxy baby tee in 300GSM Cotton Jersey with embroidery, available in off white.",
+    "body": [
+      "This baby tee pairs 300GSM Cotton Jersey with boxy proportions that keep their structure. The off white colorway is dyed in controlled batches for shade consistency.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Off White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-tops-01-front",
+      "womens-tops-01-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 1,
+    "generated": true
+  },
+  {
+    "slug": "cropped-sage-green-cropped-tee-002",
+    "sku": "HF-WT002",
+    "title": "Cropped Sage Green Cropped Tee",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Sage Green",
+      "fabric": "240GSM Mesh",
+      "craft": "Enzyme Wash",
+      "fit": "Cropped"
+    },
+    "moq": "100 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Cropped cropped tee in 240GSM Mesh with enzyme wash, available in sage green.",
+    "body": [
+      "Made for brands that want cropped proportions, this cropped tee is cut from 240GSM Mesh. Enzyme wash placement can be moved or resized to match your artwork.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Cropped"
+      },
+      {
+        "label": "Color",
+        "value": "Sage Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "womens-tops-02-front",
+      "womens-tops-02-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "premium-regular-tank-003",
+    "sku": "HF-WT003",
+    "title": "Premium Regular Tank",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Black",
+      "fabric": "240GSM Mesh",
+      "craft": "Screen Print",
+      "fit": "Regular"
+    },
+    "moq": "300 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Regular tank in 240GSM Mesh with screen print, available in black.",
+    "body": [
+      "A production-ready tank with regular proportions, built on 240GSM Mesh. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Finished with screen print that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Black"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-tops-03-front",
+      "womens-tops-03-back"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "off-white-enzyme-wash-baby-tee-004",
+    "sku": "HF-WT004",
+    "title": "Off White Enzyme Wash Baby Tee",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Off White",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Enzyme Wash",
+      "fit": "Cropped"
+    },
+    "moq": "250 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Cropped baby tee in 300GSM Cotton Jersey with enzyme wash, available in off white.",
+    "body": [
+      "A production-ready baby tee with cropped proportions, built on 300GSM Cotton Jersey. Finished with enzyme wash that holds up through repeated wash testing.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Cropped"
+      },
+      {
+        "label": "Color",
+        "value": "Off White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "womens-tops-01-front",
+      "womens-tops-01-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "essential-screen-print-cropped-tee-005",
+    "sku": "HF-WT005",
+    "title": "Essential Screen Print Cropped Tee",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Sage Green",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Regular"
+    },
+    "moq": "250 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Regular cropped tee in 300GSM Cotton Jersey with screen print, available in sage green.",
+    "body": [
+      "A production-ready cropped tee with regular proportions, built on 300GSM Cotton Jersey. Screen print placement can be moved or resized to match your artwork.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Sage Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "womens-tops-02-front",
+      "womens-tops-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "boxy-black-tank-006",
+    "sku": "HF-WT006",
+    "title": "Boxy Black Tank",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Black",
+      "fabric": "240GSM Mesh",
+      "craft": "Embroidery",
+      "fit": "Boxy"
+    },
+    "moq": "100 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Boxy tank in 240GSM Mesh with embroidery, available in black.",
+    "body": [
+      "This tank pairs 240GSM Mesh with boxy proportions that keep their structure. The black colorway is dyed in controlled batches for shade consistency.",
+      "Embroidery placement can be moved or resized to match your artwork. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Black"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-tops-03-front",
+      "womens-tops-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": true,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "signature-regular-baby-tee-007",
+    "sku": "HF-WT007",
+    "title": "Signature Regular Baby Tee",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Off White",
+      "fabric": "240GSM Mesh",
+      "craft": "Screen Print",
+      "fit": "Regular"
+    },
+    "moq": "250 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Regular baby tee in 240GSM Mesh with screen print, available in off white.",
+    "body": [
+      "A production-ready baby tee with regular proportions, built on 240GSM Mesh. Screen print placement can be moved or resized to match your artwork.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Off White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "womens-tops-01-front",
+      "womens-tops-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 7,
+    "generated": true
+  },
+  {
+    "slug": "statement-boxy-cropped-tee-008",
+    "sku": "HF-WT008",
+    "title": "Statement Boxy Cropped Tee",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Sage Green",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Embroidery",
+      "fit": "Boxy"
+    },
+    "moq": "50 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Boxy cropped tee in 300GSM Cotton Jersey with embroidery, available in sage green.",
+    "body": [
+      "This cropped tee pairs 300GSM Cotton Jersey with boxy proportions that keep their structure. Embroidery placement can be moved or resized to match your artwork.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Sage Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "womens-tops-02-front",
+      "womens-tops-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 8,
+    "generated": true
+  },
+  {
+    "slug": "black-enzyme-wash-tank-009",
+    "sku": "HF-WT009",
+    "title": "Black Enzyme Wash Tank",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Black",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Enzyme Wash",
+      "fit": "Cropped"
+    },
+    "moq": "250 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Cropped tank in 300GSM Cotton Jersey with enzyme wash, available in black.",
+    "body": [
+      "Made for brands that want cropped proportions, this tank is cut from 300GSM Cotton Jersey. Enzyme wash placement can be moved or resized to match your artwork.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Cropped"
+      },
+      {
+        "label": "Color",
+        "value": "Black"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "womens-tops-03-front",
+      "womens-tops-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 9,
+    "generated": true
+  },
+  {
+    "slug": "layered-embroidery-baby-tee-010",
+    "sku": "HF-WT010",
+    "title": "Layered Embroidery Baby Tee",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Off White",
+      "fabric": "240GSM Mesh",
+      "craft": "Embroidery",
+      "fit": "Boxy"
+    },
+    "moq": "150 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Boxy baby tee in 240GSM Mesh with embroidery, available in off white.",
+    "body": [
+      "Made for brands that want boxy proportions, this baby tee is cut from 240GSM Mesh. The off white colorway is dyed in controlled batches for shade consistency.",
+      "Finished with embroidery that holds up through repeated wash testing. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Off White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "womens-tops-01-front",
+      "womens-tops-01-back"
+    ],
+    "collection": "seasonal",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 10,
+    "generated": true
+  },
+  {
+    "slug": "heavyweight-cropped-cropped-tee-011",
+    "sku": "HF-WT011",
+    "title": "Heavyweight Cropped Cropped Tee",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Sage Green",
+      "fabric": "240GSM Mesh",
+      "craft": "Enzyme Wash",
+      "fit": "Cropped"
+    },
+    "moq": "300 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Cropped cropped tee in 240GSM Mesh with enzyme wash, available in sage green.",
+    "body": [
+      "The cropped fit of this cropped tee is developed around 240GSM Mesh. The sage green colorway is dyed in controlled batches for shade consistency.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Cropped"
+      },
+      {
+        "label": "Color",
+        "value": "Sage Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "womens-tops-02-front",
+      "womens-tops-02-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 11,
+    "generated": true
+  },
+  {
+    "slug": "street-regular-tank-012",
+    "sku": "HF-WT012",
+    "title": "Street Regular Tank",
+    "category": "womens",
+    "subcategory": "womens-tops",
+    "attrs": {
+      "color": "Black",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Regular"
+    },
+    "moq": "200 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Regular tank in 300GSM Cotton Jersey with screen print, available in black.",
+    "body": [
+      "Made for brands that want regular proportions, this tank is cut from 300GSM Cotton Jersey. Finished with screen print that holds up through repeated wash testing.",
+      "The black colorway is dyed in controlled batches for shade consistency. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Black"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-tops-03-front",
+      "womens-tops-03-back"
+    ],
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 12,
+    "generated": true
+  },
+  {
+    "slug": "washed-navy-pigment-dye-track-jacket-002",
+    "sku": "HF-WO002",
+    "title": "Washed Navy Pigment Dye Track Jacket",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "440GSM French Terry",
+      "craft": "Pigment Dye",
+      "fit": "Cropped"
+    },
+    "moq": "300 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Cropped track jacket in 440GSM French Terry with pigment dye, available in washed navy.",
+    "body": [
+      "The cropped fit of this track jacket is developed around 440GSM French Terry. The washed navy colorway is dyed in controlled batches for shade consistency.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Pigment Dye"
+      },
+      {
+        "label": "Fit",
+        "value": "Cropped"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "womens-outerwear-02-front",
+      "womens-outerwear-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "sand-embroidery-bomber-003",
+    "sku": "HF-WO003",
+    "title": "Sand Embroidery Bomber",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Oversized"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Oversized bomber in 380GSM Cotton Fleece with embroidery, available in sand.",
+    "body": [
+      "A production-ready bomber with oversized proportions, built on 380GSM Cotton Fleece. Embroidery placement can be moved or resized to match your artwork.",
+      "The sand colorway is dyed in controlled batches for shade consistency. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-outerwear-03-front",
+      "womens-outerwear-03-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "dusty-pink-pigment-dye-zip-hoodie-004",
+    "sku": "HF-WO004",
+    "title": "Dusty Pink Pigment Dye Zip Hoodie",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "color": "Dusty Pink",
+      "fabric": "440GSM French Terry",
+      "craft": "Pigment Dye",
+      "fit": "Cropped"
+    },
+    "moq": "50 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Cropped zip hoodie in 440GSM French Terry with pigment dye, available in dusty pink.",
+    "body": [
+      "Made for brands that want cropped proportions, this zip hoodie is cut from 440GSM French Terry. Finished with pigment dye that holds up through repeated wash testing.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Pigment Dye"
+      },
+      {
+        "label": "Fit",
+        "value": "Cropped"
+      },
+      {
+        "label": "Color",
+        "value": "Dusty Pink"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "womens-outerwear-01-front",
+      "womens-outerwear-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "washed-navy-embroidery-track-jacket-005",
+    "sku": "HF-WO005",
+    "title": "Washed Navy Embroidery Track Jacket",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Oversized"
+    },
+    "moq": "300 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Oversized track jacket in 380GSM Cotton Fleece with embroidery, available in washed navy.",
+    "body": [
+      "This track jacket pairs 380GSM Cotton Fleece with oversized proportions that keep their structure. Pattern grading covers XS to 3XL with a documented size chart.",
+      "The washed navy colorway is dyed in controlled batches for shade consistency. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-outerwear-02-front",
+      "womens-outerwear-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "classic-distressed-finish-bomber-006",
+    "sku": "HF-WO006",
+    "title": "Classic Distressed Finish Bomber",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "Ripstop Nylon",
+      "craft": "Distressed Finish",
+      "fit": "Regular"
+    },
+    "moq": "300 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Regular bomber in Ripstop Nylon with distressed finish, available in sand.",
+    "body": [
+      "This bomber pairs ripstop nylon with regular proportions that keep their structure. Distressed finish placement can be moved or resized to match your artwork.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Ripstop Nylon"
+      },
+      {
+        "label": "Craft",
+        "value": "Distressed Finish"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "womens-outerwear-03-front",
+      "womens-outerwear-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "dusty-pink-embroidery-zip-hoodie-007",
+    "sku": "HF-WO007",
+    "title": "Dusty Pink Embroidery Zip Hoodie",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "color": "Dusty Pink",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Oversized"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Oversized zip hoodie in 380GSM Cotton Fleece with embroidery, available in dusty pink.",
+    "body": [
+      "This zip hoodie pairs 380GSM Cotton Fleece with oversized proportions that keep their structure. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Dusty Pink"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-outerwear-01-front",
+      "womens-outerwear-01-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 7,
+    "generated": true
+  },
+  {
+    "slug": "regular-washed-navy-track-jacket-008",
+    "sku": "HF-WO008",
+    "title": "Regular Washed Navy Track Jacket",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "color": "Washed Navy",
+      "fabric": "Ripstop Nylon",
+      "craft": "Distressed Finish",
+      "fit": "Regular"
+    },
+    "moq": "100 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Regular track jacket in Ripstop Nylon with distressed finish, available in washed navy.",
+    "body": [
+      "Made for brands that want regular proportions, this track jacket is cut from ripstop nylon. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Ripstop Nylon"
+      },
+      {
+        "label": "Craft",
+        "value": "Distressed Finish"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Washed Navy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-outerwear-02-front",
+      "womens-outerwear-02-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 8,
+    "generated": true
+  },
+  {
+    "slug": "layered-cropped-bomber-009",
+    "sku": "HF-WO009",
+    "title": "Layered Cropped Bomber",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "440GSM French Terry",
+      "craft": "Pigment Dye",
+      "fit": "Cropped"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Cropped bomber in 440GSM French Terry with pigment dye, available in sand.",
+    "body": [
+      "This bomber pairs 440GSM French Terry with cropped proportions that keep their structure. Finished with pigment dye that holds up through repeated wash testing.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Pigment Dye"
+      },
+      {
+        "label": "Fit",
+        "value": "Cropped"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "womens-outerwear-03-front",
+      "womens-outerwear-03-back"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 9,
+    "generated": true
+  },
+  {
+    "slug": "dusty-pink-distressed-finish-zip-hoodie-010",
+    "sku": "HF-WO010",
+    "title": "Dusty Pink Distressed Finish Zip Hoodie",
+    "category": "womens",
+    "subcategory": "womens-outerwear",
+    "attrs": {
+      "color": "Dusty Pink",
+      "fabric": "Ripstop Nylon",
+      "craft": "Distressed Finish",
+      "fit": "Regular"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Regular zip hoodie in Ripstop Nylon with distressed finish, available in dusty pink.",
+    "body": [
+      "Made for brands that want regular proportions, this zip hoodie is cut from ripstop nylon. Finished with distressed finish that holds up through repeated wash testing.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Ripstop Nylon"
+      },
+      {
+        "label": "Craft",
+        "value": "Distressed Finish"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Dusty Pink"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-outerwear-01-front",
+      "womens-outerwear-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 10,
+    "generated": true
+  },
+  {
+    "slug": "layered-regular-wide-leg-pant-001",
+    "sku": "HF-WB001",
+    "title": "Layered Regular Wide-Leg Pant",
+    "category": "womens",
+    "subcategory": "womens-bottoms",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "Ripstop Nylon",
+      "craft": "Enzyme Wash",
+      "fit": "Regular"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Regular wide-leg pant in Ripstop Nylon with enzyme wash, available in charcoal.",
+    "body": [
+      "This wide-leg pant pairs ripstop nylon with regular proportions that keep their structure. Enzyme wash placement can be moved or resized to match your artwork.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Ripstop Nylon"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "womens-bottoms-01-front",
+      "womens-bottoms-01-back"
+    ],
+    "tags": [],
+    "featured": true,
+    "order": 1,
+    "generated": true
+  },
+  {
+    "slug": "sand-embroidery-jogger-002",
+    "sku": "HF-WB002",
+    "title": "Sand Embroidery Jogger",
+    "category": "womens",
+    "subcategory": "womens-bottoms",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "Washed Cotton Twill",
+      "craft": "Embroidery",
+      "fit": "Oversized"
+    },
+    "moq": "200 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Oversized jogger in Washed Cotton Twill with embroidery, available in sand.",
+    "body": [
+      "The oversized fit of this jogger is developed around washed cotton twill. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Finished with embroidery that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Washed Cotton Twill"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-bottoms-02-front",
+      "womens-bottoms-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "relaxed-forest-green-sweat-short-003",
+    "sku": "HF-WB003",
+    "title": "Relaxed Forest Green Sweat Short",
+    "category": "womens",
+    "subcategory": "womens-bottoms",
+    "attrs": {
+      "color": "Forest Green",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Pigment Dye",
+      "fit": "Relaxed"
+    },
+    "moq": "150 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Relaxed sweat short in 380GSM Cotton Fleece with pigment dye, available in forest green.",
+    "body": [
+      "A production-ready sweat short with relaxed proportions, built on 380GSM Cotton Fleece. Pattern grading covers XS to 3XL with a documented size chart.",
+      "The forest green colorway is dyed in controlled batches for shade consistency. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Pigment Dye"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Forest Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-bottoms-03-front",
+      "womens-bottoms-03-back"
+    ],
+    "collection": "seasonal",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "charcoal-embroidery-wide-leg-pant-004",
+    "sku": "HF-WB004",
+    "title": "Charcoal Embroidery Wide-Leg Pant",
+    "category": "womens",
+    "subcategory": "womens-bottoms",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "Washed Cotton Twill",
+      "craft": "Embroidery",
+      "fit": "Oversized"
+    },
+    "moq": "200 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Oversized wide-leg pant in Washed Cotton Twill with embroidery, available in charcoal.",
+    "body": [
+      "The oversized fit of this wide-leg pant is developed around washed cotton twill. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Embroidery placement can be moved or resized to match your artwork. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Washed Cotton Twill"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "womens-bottoms-01-front",
+      "womens-bottoms-01-back"
+    ],
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "statement-relaxed-jogger-005",
+    "sku": "HF-WB005",
+    "title": "Statement Relaxed Jogger",
+    "category": "womens",
+    "subcategory": "womens-bottoms",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Pigment Dye",
+      "fit": "Relaxed"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Relaxed jogger in 380GSM Cotton Fleece with pigment dye, available in sand.",
+    "body": [
+      "Made for brands that want relaxed proportions, this jogger is cut from 380GSM Cotton Fleece. Pattern grading covers XS to 3XL with a documented size chart.",
+      "The sand colorway is dyed in controlled batches for shade consistency. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Pigment Dye"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "womens-bottoms-02-front",
+      "womens-bottoms-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "layered-regular-sweat-short-006",
+    "sku": "HF-WB006",
+    "title": "Layered Regular Sweat Short",
+    "category": "womens",
+    "subcategory": "womens-bottoms",
+    "attrs": {
+      "color": "Forest Green",
+      "fabric": "Ripstop Nylon",
+      "craft": "Enzyme Wash",
+      "fit": "Regular"
+    },
+    "moq": "100 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Regular sweat short in Ripstop Nylon with enzyme wash, available in forest green.",
+    "body": [
+      "The regular fit of this sweat short is developed around ripstop nylon. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Ripstop Nylon"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Forest Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "womens-bottoms-03-front",
+      "womens-bottoms-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "relaxed-charcoal-wide-leg-pant-007",
+    "sku": "HF-WB007",
+    "title": "Relaxed Charcoal Wide-Leg Pant",
+    "category": "womens",
+    "subcategory": "womens-bottoms",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Pigment Dye",
+      "fit": "Relaxed"
+    },
+    "moq": "50 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Relaxed wide-leg pant in 380GSM Cotton Fleece with pigment dye, available in charcoal.",
+    "body": [
+      "Made for brands that want relaxed proportions, this wide-leg pant is cut from 380GSM Cotton Fleece. Finished with pigment dye that holds up through repeated wash testing.",
+      "Pigment dye placement can be moved or resized to match your artwork. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Pigment Dye"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "womens-bottoms-01-front",
+      "womens-bottoms-01-back"
+    ],
+    "collection": "collab",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 7,
+    "generated": true
+  },
+  {
+    "slug": "essential-regular-jogger-008",
+    "sku": "HF-WB008",
+    "title": "Essential Regular Jogger",
+    "category": "womens",
+    "subcategory": "womens-bottoms",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "Ripstop Nylon",
+      "craft": "Enzyme Wash",
+      "fit": "Regular"
+    },
+    "moq": "200 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Regular jogger in Ripstop Nylon with enzyme wash, available in sand.",
+    "body": [
+      "Made for brands that want regular proportions, this jogger is cut from ripstop nylon. The sand colorway is dyed in controlled batches for shade consistency.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "Ripstop Nylon"
+      },
+      {
+        "label": "Craft",
+        "value": "Enzyme Wash"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "womens-bottoms-02-front",
+      "womens-bottoms-02-back"
+    ],
+    "collection": "collab",
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 8,
+    "generated": true
+  },
+  {
+    "slug": "essential-relaxed-hoodie-set-002",
+    "sku": "HF-KS002",
+    "title": "Essential Relaxed Hoodie Set",
+    "category": "kids",
+    "subcategory": "kids-sets",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "440GSM French Terry",
+      "craft": "Screen Print",
+      "fit": "Relaxed"
+    },
+    "moq": "150 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Relaxed hoodie set in 440GSM French Terry with screen print, available in sand.",
+    "body": [
+      "This hoodie set pairs 440GSM French Terry with relaxed proportions that keep their structure. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Screen print placement can be moved or resized to match your artwork. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "kids-sets-02-front",
+      "kids-sets-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "layered-relaxed-jogger-set-003",
+    "sku": "HF-KS003",
+    "title": "Layered Relaxed Jogger Set",
+    "category": "kids",
+    "subcategory": "kids-sets",
+    "attrs": {
+      "color": "Dusty Pink",
+      "fabric": "440GSM French Terry",
+      "craft": "Screen Print",
+      "fit": "Relaxed"
+    },
+    "moq": "100 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Relaxed jogger set in 440GSM French Terry with screen print, available in dusty pink.",
+    "body": [
+      "A production-ready jogger set with relaxed proportions, built on 440GSM French Terry. Finished with screen print that holds up through repeated wash testing.",
+      "The dusty pink colorway is dyed in controlled batches for shade consistency. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Dusty Pink"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "kids-sets-03-front",
+      "kids-sets-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "sage-green-embroidery-track-set-004",
+    "sku": "HF-KS004",
+    "title": "Sage Green Embroidery Track Set",
+    "category": "kids",
+    "subcategory": "kids-sets",
+    "attrs": {
+      "color": "Sage Green",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "200 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Regular track set in 380GSM Cotton Fleece with embroidery, available in sage green.",
+    "body": [
+      "This track set pairs 380GSM Cotton Fleece with regular proportions that keep their structure. Embroidery placement can be moved or resized to match your artwork.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Sage Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "kids-sets-01-front",
+      "kids-sets-01-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "utility-embroidery-hoodie-set-005",
+    "sku": "HF-KS005",
+    "title": "Utility Embroidery Hoodie Set",
+    "category": "kids",
+    "subcategory": "kids-sets",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "100 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Regular hoodie set in 380GSM Cotton Fleece with embroidery, available in sand.",
+    "body": [
+      "Made for brands that want regular proportions, this hoodie set is cut from 380GSM Cotton Fleece. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Embroidery placement can be moved or resized to match your artwork. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "kids-sets-02-front",
+      "kids-sets-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "utility-relaxed-jogger-set-006",
+    "sku": "HF-KS006",
+    "title": "Utility Relaxed Jogger Set",
+    "category": "kids",
+    "subcategory": "kids-sets",
+    "attrs": {
+      "color": "Dusty Pink",
+      "fabric": "440GSM French Terry",
+      "craft": "Screen Print",
+      "fit": "Relaxed"
+    },
+    "moq": "200 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Relaxed jogger set in 440GSM French Terry with screen print, available in dusty pink.",
+    "body": [
+      "A production-ready jogger set with relaxed proportions, built on 440GSM French Terry. Screen print placement can be moved or resized to match your artwork.",
+      "Finished with screen print that holds up through repeated wash testing. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Dusty Pink"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "kids-sets-03-front",
+      "kids-sets-03-back"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "statement-screen-print-track-set-007",
+    "sku": "HF-KS007",
+    "title": "Statement Screen Print Track Set",
+    "category": "kids",
+    "subcategory": "kids-sets",
+    "attrs": {
+      "color": "Sage Green",
+      "fabric": "440GSM French Terry",
+      "craft": "Screen Print",
+      "fit": "Relaxed"
+    },
+    "moq": "200 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Relaxed track set in 440GSM French Terry with screen print, available in sage green.",
+    "body": [
+      "This track set pairs 440GSM French Terry with relaxed proportions that keep their structure. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Sage Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "kids-sets-01-front",
+      "kids-sets-01-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 7,
+    "generated": true
+  },
+  {
+    "slug": "regular-sand-hoodie-set-008",
+    "sku": "HF-KS008",
+    "title": "Regular Sand Hoodie Set",
+    "category": "kids",
+    "subcategory": "kids-sets",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Regular hoodie set in 380GSM Cotton Fleece with embroidery, available in sand.",
+    "body": [
+      "This hoodie set pairs 380GSM Cotton Fleece with regular proportions that keep their structure. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Embroidery placement can be moved or resized to match your artwork. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "kids-sets-02-front",
+      "kids-sets-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 8,
+    "generated": true
+  },
+  {
+    "slug": "white-screen-print-graphic-tee-001",
+    "sku": "HF-KT001",
+    "title": "White Screen Print Graphic Tee",
+    "category": "kids",
+    "subcategory": "kids-tops",
+    "attrs": {
+      "color": "White",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Boxy"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Boxy graphic tee in 300GSM Cotton Jersey with screen print, available in white.",
+    "body": [
+      "This graphic tee pairs 300GSM Cotton Jersey with boxy proportions that keep their structure. Finished with screen print that holds up through repeated wash testing.",
+      "Screen print placement can be moved or resized to match your artwork. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "kids-tops-01-front",
+      "kids-tops-01-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 1,
+    "generated": true
+  },
+  {
+    "slug": "regular-royal-blue-long-sleeve-tee-002",
+    "sku": "HF-KT002",
+    "title": "Regular Royal Blue Long Sleeve Tee",
+    "category": "kids",
+    "subcategory": "kids-tops",
+    "attrs": {
+      "color": "Royal Blue",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "3D Puff Print",
+      "fit": "Regular"
+    },
+    "moq": "300 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Regular long sleeve tee in 300GSM Cotton Jersey with 3d puff print, available in royal blue.",
+    "body": [
+      "A production-ready long sleeve tee with regular proportions, built on 300GSM Cotton Jersey. The royal blue colorway is dyed in controlled batches for shade consistency.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "3D Puff Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Royal Blue"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "kids-tops-02-front",
+      "kids-tops-02-back"
+    ],
+    "collection": "collab",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "off-white-3d-puff-print-graphic-tee-003",
+    "sku": "HF-KT003",
+    "title": "Off White 3D Puff Print Graphic Tee",
+    "category": "kids",
+    "subcategory": "kids-tops",
+    "attrs": {
+      "color": "Off White",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "3D Puff Print",
+      "fit": "Regular"
+    },
+    "moq": "150 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Regular graphic tee in 300GSM Cotton Jersey with 3d puff print, available in off white.",
+    "body": [
+      "A production-ready graphic tee with regular proportions, built on 300GSM Cotton Jersey. Finished with 3D Puff Print that holds up through repeated wash testing.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "3D Puff Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Off White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "kids-tops-03-front",
+      "kids-tops-03-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "street-screen-print-graphic-tee-004",
+    "sku": "HF-KT004",
+    "title": "Street Screen Print Graphic Tee",
+    "category": "kids",
+    "subcategory": "kids-tops",
+    "attrs": {
+      "color": "White",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Boxy"
+    },
+    "moq": "250 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Boxy graphic tee in 300GSM Cotton Jersey with screen print, available in white.",
+    "body": [
+      "A production-ready graphic tee with boxy proportions, built on 300GSM Cotton Jersey. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Finished with screen print that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "kids-tops-01-front",
+      "kids-tops-01-back"
+    ],
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "essential-screen-print-long-sleeve-tee-005",
+    "sku": "HF-KT005",
+    "title": "Essential Screen Print Long Sleeve Tee",
+    "category": "kids",
+    "subcategory": "kids-tops",
+    "attrs": {
+      "color": "Royal Blue",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Boxy"
+    },
+    "moq": "50 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Boxy long sleeve tee in 300GSM Cotton Jersey with screen print, available in royal blue.",
+    "body": [
+      "A production-ready long sleeve tee with boxy proportions, built on 300GSM Cotton Jersey. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Screen print placement can be moved or resized to match your artwork. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Royal Blue"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "kids-tops-02-front",
+      "kids-tops-02-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "regular-off-white-graphic-tee-006",
+    "sku": "HF-KT006",
+    "title": "Regular Off White Graphic Tee",
+    "category": "kids",
+    "subcategory": "kids-tops",
+    "attrs": {
+      "color": "Off White",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "3D Puff Print",
+      "fit": "Regular"
+    },
+    "moq": "150 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Regular graphic tee in 300GSM Cotton Jersey with 3d puff print, available in off white.",
+    "body": [
+      "A production-ready graphic tee with regular proportions, built on 300GSM Cotton Jersey. Finished with 3D Puff Print that holds up through repeated wash testing.",
+      "3D Puff Print placement can be moved or resized to match your artwork. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "3D Puff Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Off White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "kids-tops-03-front",
+      "kids-tops-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "essential-3d-puff-print-graphic-tee-007",
+    "sku": "HF-KT007",
+    "title": "Essential 3D Puff Print Graphic Tee",
+    "category": "kids",
+    "subcategory": "kids-tops",
+    "attrs": {
+      "color": "White",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "3D Puff Print",
+      "fit": "Regular"
+    },
+    "moq": "300 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Regular graphic tee in 300GSM Cotton Jersey with 3d puff print, available in white.",
+    "body": [
+      "The regular fit of this graphic tee is developed around 300GSM Cotton Jersey. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "The white colorway is dyed in controlled batches for shade consistency. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "3D Puff Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "kids-tops-01-front",
+      "kids-tops-01-back"
+    ],
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 7,
+    "generated": true
+  },
+  {
+    "slug": "premium-boxy-long-sleeve-tee-008",
+    "sku": "HF-KT008",
+    "title": "Premium Boxy Long Sleeve Tee",
+    "category": "kids",
+    "subcategory": "kids-tops",
+    "attrs": {
+      "color": "Royal Blue",
+      "fabric": "300GSM Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Boxy"
+    },
+    "moq": "300 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Boxy long sleeve tee in 300GSM Cotton Jersey with screen print, available in royal blue.",
+    "body": [
+      "A production-ready long sleeve tee with boxy proportions, built on 300GSM Cotton Jersey. Finished with screen print that holds up through repeated wash testing.",
+      "Screen print placement can be moved or resized to match your artwork. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "300GSM Cotton Jersey"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Royal Blue"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "kids-tops-02-front",
+      "kids-tops-02-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 8,
+    "generated": true
+  },
+  {
+    "slug": "relaxed-forest-green-zip-hoodie-001",
+    "sku": "HF-KO001",
+    "title": "Relaxed Forest Green Zip Hoodie",
+    "category": "kids",
+    "subcategory": "kids-outerwear",
+    "attrs": {
+      "color": "Forest Green",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Pigment Dye",
+      "fit": "Relaxed"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Relaxed zip hoodie in 380GSM Cotton Fleece with pigment dye, available in forest green.",
+    "body": [
+      "Made for brands that want relaxed proportions, this zip hoodie is cut from 380GSM Cotton Fleece. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "The forest green colorway is dyed in controlled batches for shade consistency. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Pigment Dye"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Forest Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "kids-outerwear-01-front",
+      "kids-outerwear-01-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 1,
+    "generated": true
+  },
+  {
+    "slug": "charcoal-embroidery-track-jacket-002",
+    "sku": "HF-KO002",
+    "title": "Charcoal Embroidery Track Jacket",
+    "category": "kids",
+    "subcategory": "kids-outerwear",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "440GSM French Terry",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Regular track jacket in 440GSM French Terry with embroidery, available in charcoal.",
+    "body": [
+      "A production-ready track jacket with regular proportions, built on 440GSM French Terry. Embroidery placement can be moved or resized to match your artwork.",
+      "Finished with embroidery that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "kids-outerwear-02-front",
+      "kids-outerwear-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "regular-burgundy-zip-hoodie-003",
+    "sku": "HF-KO003",
+    "title": "Regular Burgundy Zip Hoodie",
+    "category": "kids",
+    "subcategory": "kids-outerwear",
+    "attrs": {
+      "color": "Burgundy",
+      "fabric": "440GSM French Terry",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Regular zip hoodie in 440GSM French Terry with embroidery, available in burgundy.",
+    "body": [
+      "The regular fit of this zip hoodie is developed around 440GSM French Terry. Embroidery placement can be moved or resized to match your artwork.",
+      "Finished with embroidery that holds up through repeated wash testing. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Burgundy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "kids-outerwear-03-front",
+      "kids-outerwear-03-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "forest-green-pigment-dye-zip-hoodie-004",
+    "sku": "HF-KO004",
+    "title": "Forest Green Pigment Dye Zip Hoodie",
+    "category": "kids",
+    "subcategory": "kids-outerwear",
+    "attrs": {
+      "color": "Forest Green",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Pigment Dye",
+      "fit": "Relaxed"
+    },
+    "moq": "200 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Relaxed zip hoodie in 380GSM Cotton Fleece with pigment dye, available in forest green.",
+    "body": [
+      "This zip hoodie pairs 380GSM Cotton Fleece with relaxed proportions that keep their structure. The forest green colorway is dyed in controlled batches for shade consistency.",
+      "Pigment dye placement can be moved or resized to match your artwork. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Pigment Dye"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Forest Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "kids-outerwear-01-front",
+      "kids-outerwear-01-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "charcoal-pigment-dye-track-jacket-005",
+    "sku": "HF-KO005",
+    "title": "Charcoal Pigment Dye Track Jacket",
+    "category": "kids",
+    "subcategory": "kids-outerwear",
+    "attrs": {
+      "color": "Charcoal",
+      "fabric": "380GSM Cotton Fleece",
+      "craft": "Pigment Dye",
+      "fit": "Relaxed"
+    },
+    "moq": "50 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Relaxed track jacket in 380GSM Cotton Fleece with pigment dye, available in charcoal.",
+    "body": [
+      "Made for brands that want relaxed proportions, this track jacket is cut from 380GSM Cotton Fleece. The charcoal colorway is dyed in controlled batches for shade consistency.",
+      "Pigment dye placement can be moved or resized to match your artwork. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "380GSM Cotton Fleece"
+      },
+      {
+        "label": "Craft",
+        "value": "Pigment Dye"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Charcoal"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "kids-outerwear-02-front",
+      "kids-outerwear-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "utility-regular-zip-hoodie-006",
+    "sku": "HF-KO006",
+    "title": "Utility Regular Zip Hoodie",
+    "category": "kids",
+    "subcategory": "kids-outerwear",
+    "attrs": {
+      "color": "Burgundy",
+      "fabric": "440GSM French Terry",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "50 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Regular zip hoodie in 440GSM French Terry with embroidery, available in burgundy.",
+    "body": [
+      "The regular fit of this zip hoodie is developed around 440GSM French Terry. Finished with embroidery that holds up through repeated wash testing.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "440GSM French Terry"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Burgundy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "kids-outerwear-03-front",
+      "kids-outerwear-03-back"
+    ],
+    "tags": [
+      "new",
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "oversized-royal-blue-mesh-football-top-002",
+    "sku": "HF-JF002",
+    "title": "Oversized Royal Blue Mesh Football Top",
+    "category": "jersey",
+    "subcategory": "jersey-football",
+    "attrs": {
+      "color": "Royal Blue",
+      "fabric": "220GSM Interlock Dry-Fit",
+      "craft": "Tackle Twill Applique",
+      "fit": "Oversized"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Oversized mesh football top in 220GSM Interlock Dry-Fit with tackle twill applique, available in royal blue.",
+    "body": [
+      "The oversized fit of this mesh football top is developed around 220GSM Interlock Dry-Fit. Finished with tackle twill applique that holds up through repeated wash testing.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "220GSM Interlock Dry-Fit"
+      },
+      {
+        "label": "Craft",
+        "value": "Tackle Twill Applique"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Royal Blue"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "jersey-football-02-front",
+      "jersey-football-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "utility-boxy-football-jersey-003",
+    "sku": "HF-JF003",
+    "title": "Utility Boxy Football Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-football",
+    "attrs": {
+      "color": "Forest Green",
+      "fabric": "220GSM Interlock Dry-Fit",
+      "craft": "Full Sublimation",
+      "fit": "Boxy"
+    },
+    "moq": "200 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Boxy football jersey in 220GSM Interlock Dry-Fit with full sublimation, available in forest green.",
+    "body": [
+      "Made for brands that want boxy proportions, this football jersey is cut from 220GSM Interlock Dry-Fit. The forest green colorway is dyed in controlled batches for shade consistency.",
+      "Finished with full sublimation that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "220GSM Interlock Dry-Fit"
+      },
+      {
+        "label": "Craft",
+        "value": "Full Sublimation"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Forest Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "jersey-football-03-front",
+      "jersey-football-03-back"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "layered-oversized-football-jersey-004",
+    "sku": "HF-JF004",
+    "title": "Layered Oversized Football Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-football",
+    "attrs": {
+      "color": "White",
+      "fabric": "240GSM Mesh",
+      "craft": "Tackle Twill Applique",
+      "fit": "Oversized"
+    },
+    "moq": "200 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Oversized football jersey in 240GSM Mesh with tackle twill applique, available in white.",
+    "body": [
+      "The oversized fit of this football jersey is developed around 240GSM Mesh. Tackle twill applique placement can be moved or resized to match your artwork.",
+      "Finished with tackle twill applique that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Tackle Twill Applique"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "jersey-football-01-front",
+      "jersey-football-01-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "classic-full-sublimation-mesh-football-top-005",
+    "sku": "HF-JF005",
+    "title": "Classic Full Sublimation Mesh Football Top",
+    "category": "jersey",
+    "subcategory": "jersey-football",
+    "attrs": {
+      "color": "Royal Blue",
+      "fabric": "240GSM Mesh",
+      "craft": "Full Sublimation",
+      "fit": "Boxy"
+    },
+    "moq": "200 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Boxy mesh football top in 240GSM Mesh with full sublimation, available in royal blue.",
+    "body": [
+      "Made for brands that want boxy proportions, this mesh football top is cut from 240GSM Mesh. Full sublimation placement can be moved or resized to match your artwork.",
+      "The royal blue colorway is dyed in controlled batches for shade consistency. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Full Sublimation"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Royal Blue"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "jersey-football-02-front",
+      "jersey-football-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "premium-regular-football-jersey-006",
+    "sku": "HF-JF006",
+    "title": "Premium Regular Football Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-football",
+    "attrs": {
+      "color": "Forest Green",
+      "fabric": "220GSM Interlock Dry-Fit",
+      "craft": "Screen Print",
+      "fit": "Regular"
+    },
+    "moq": "150 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Regular football jersey in 220GSM Interlock Dry-Fit with screen print, available in forest green.",
+    "body": [
+      "Made for brands that want regular proportions, this football jersey is cut from 220GSM Interlock Dry-Fit. Finished with screen print that holds up through repeated wash testing.",
+      "Screen print placement can be moved or resized to match your artwork. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "220GSM Interlock Dry-Fit"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Forest Green"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "jersey-football-03-front",
+      "jersey-football-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "utility-full-sublimation-football-jersey-007",
+    "sku": "HF-JF007",
+    "title": "Utility Full Sublimation Football Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-football",
+    "attrs": {
+      "color": "White",
+      "fabric": "220GSM Interlock Dry-Fit",
+      "craft": "Full Sublimation",
+      "fit": "Boxy"
+    },
+    "moq": "300 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Boxy football jersey in 220GSM Interlock Dry-Fit with full sublimation, available in white.",
+    "body": [
+      "The boxy fit of this football jersey is developed around 220GSM Interlock Dry-Fit. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Finished with full sublimation that holds up through repeated wash testing. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "220GSM Interlock Dry-Fit"
+      },
+      {
+        "label": "Craft",
+        "value": "Full Sublimation"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "jersey-football-01-front",
+      "jersey-football-01-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 7,
+    "generated": true
+  },
+  {
+    "slug": "regular-royal-blue-mesh-football-top-008",
+    "sku": "HF-JF008",
+    "title": "Regular Royal Blue Mesh Football Top",
+    "category": "jersey",
+    "subcategory": "jersey-football",
+    "attrs": {
+      "color": "Royal Blue",
+      "fabric": "240GSM Mesh",
+      "craft": "Screen Print",
+      "fit": "Regular"
+    },
+    "moq": "100 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Regular mesh football top in 240GSM Mesh with screen print, available in royal blue.",
+    "body": [
+      "This mesh football top pairs 240GSM Mesh with regular proportions that keep their structure. Finished with screen print that holds up through repeated wash testing.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Royal Blue"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "jersey-football-02-front",
+      "jersey-football-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 8,
+    "generated": true
+  },
+  {
+    "slug": "statement-full-sublimation-mesh-tank-jersey-002",
+    "sku": "HF-JBASK002",
+    "title": "Statement Full Sublimation Mesh Tank Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-basketball",
+    "attrs": {
+      "color": "White",
+      "fabric": "240GSM Mesh",
+      "craft": "Full Sublimation",
+      "fit": "Oversized"
+    },
+    "moq": "150 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Oversized mesh tank jersey in 240GSM Mesh with full sublimation, available in white.",
+    "body": [
+      "This mesh tank jersey pairs 240GSM Mesh with oversized proportions that keep their structure. The white colorway is dyed in controlled batches for shade consistency.",
+      "Full sublimation placement can be moved or resized to match your artwork. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Full Sublimation"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "jersey-basketball-02-front",
+      "jersey-basketball-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "vintage-regular-basketball-jersey-003",
+    "sku": "HF-JBASK003",
+    "title": "Vintage Regular Basketball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-basketball",
+    "attrs": {
+      "color": "Burgundy",
+      "fabric": "240GSM Mesh",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "150 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Regular basketball jersey in 240GSM Mesh with embroidery, available in burgundy.",
+    "body": [
+      "Made for brands that want regular proportions, this basketball jersey is cut from 240GSM Mesh. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Burgundy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "jersey-basketball-03-front",
+      "jersey-basketball-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "utility-oversized-basketball-jersey-004",
+    "sku": "HF-JBASK004",
+    "title": "Utility Oversized Basketball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-basketball",
+    "attrs": {
+      "color": "Burgundy",
+      "fabric": "260GSM Double-Knit Mesh",
+      "craft": "Full Sublimation",
+      "fit": "Oversized"
+    },
+    "moq": "100 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Oversized basketball jersey in 260GSM Double-Knit Mesh with full sublimation, available in burgundy.",
+    "body": [
+      "This basketball jersey pairs 260GSM Double-Knit Mesh with oversized proportions that keep their structure. Full sublimation placement can be moved or resized to match your artwork.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "260GSM Double-Knit Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Full Sublimation"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Burgundy"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "jersey-basketball-01-front",
+      "jersey-basketball-01-back"
+    ],
+    "collection": "seasonal",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "premium-regular-mesh-tank-jersey-005",
+    "sku": "HF-JBASK005",
+    "title": "Premium Regular Mesh Tank Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-basketball",
+    "attrs": {
+      "color": "White",
+      "fabric": "260GSM Double-Knit Mesh",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "150 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Regular mesh tank jersey in 260GSM Double-Knit Mesh with embroidery, available in white.",
+    "body": [
+      "This mesh tank jersey pairs 260GSM Double-Knit Mesh with regular proportions that keep their structure. Embroidery placement can be moved or resized to match your artwork.",
+      "The white colorway is dyed in controlled batches for shade consistency. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "260GSM Double-Knit Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "jersey-basketball-02-front",
+      "jersey-basketball-02-back"
+    ],
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "heavyweight-relaxed-basketball-jersey-006",
+    "sku": "HF-JBASK006",
+    "title": "Heavyweight Relaxed Basketball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-basketball",
+    "attrs": {
+      "color": "Burgundy",
+      "fabric": "240GSM Mesh",
+      "craft": "Tackle Twill Applique",
+      "fit": "Relaxed"
+    },
+    "moq": "150 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Relaxed basketball jersey in 240GSM Mesh with tackle twill applique, available in burgundy.",
+    "body": [
+      "This basketball jersey pairs 240GSM Mesh with relaxed proportions that keep their structure. Finished with tackle twill applique that holds up through repeated wash testing.",
+      "The burgundy colorway is dyed in controlled batches for shade consistency. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Tackle Twill Applique"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Burgundy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "jersey-basketball-03-front",
+      "jersey-basketball-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "heavyweight-regular-basketball-jersey-007",
+    "sku": "HF-JBASK007",
+    "title": "Heavyweight Regular Basketball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-basketball",
+    "attrs": {
+      "color": "Burgundy",
+      "fabric": "240GSM Mesh",
+      "craft": "Embroidery",
+      "fit": "Regular"
+    },
+    "moq": "150 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Regular basketball jersey in 240GSM Mesh with embroidery, available in burgundy.",
+    "body": [
+      "Made for brands that want regular proportions, this basketball jersey is cut from 240GSM Mesh. Pattern grading covers XS to 3XL with a documented size chart.",
+      "The burgundy colorway is dyed in controlled batches for shade consistency. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Burgundy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "jersey-basketball-01-front",
+      "jersey-basketball-01-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 7,
+    "generated": true
+  },
+  {
+    "slug": "white-tackle-twill-applique-mesh-tank-jersey-008",
+    "sku": "HF-JBASK008",
+    "title": "White Tackle Twill Applique Mesh Tank Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-basketball",
+    "attrs": {
+      "color": "White",
+      "fabric": "260GSM Double-Knit Mesh",
+      "craft": "Tackle Twill Applique",
+      "fit": "Relaxed"
+    },
+    "moq": "200 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Relaxed mesh tank jersey in 260GSM Double-Knit Mesh with tackle twill applique, available in white.",
+    "body": [
+      "Made for brands that want relaxed proportions, this mesh tank jersey is cut from 260GSM Double-Knit Mesh. Finished with tackle twill applique that holds up through repeated wash testing.",
+      "The white colorway is dyed in controlled batches for shade consistency. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "260GSM Double-Knit Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Tackle Twill Applique"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "jersey-basketball-02-front",
+      "jersey-basketball-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 8,
+    "generated": true
+  },
+  {
+    "slug": "boxy-off-white-button-down-jersey-002",
+    "sku": "HF-JBASE002",
+    "title": "Boxy Off White Button-Down Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-baseball",
+    "attrs": {
+      "color": "Off White",
+      "fabric": "280GSM Poly-Cotton Mesh",
+      "craft": "Tackle Twill Applique",
+      "fit": "Boxy"
+    },
+    "moq": "250 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Boxy button-down jersey in 280GSM Poly-Cotton Mesh with tackle twill applique, available in off white.",
+    "body": [
+      "The boxy fit of this button-down jersey is developed around 280GSM Poly-Cotton Mesh. Finished with tackle twill applique that holds up through repeated wash testing.",
+      "Tackle twill applique placement can be moved or resized to match your artwork. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "280GSM Poly-Cotton Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Tackle Twill Applique"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Off White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "jersey-baseball-02-front",
+      "jersey-baseball-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": true,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "layered-relaxed-baseball-jersey-003",
+    "sku": "HF-JBASE003",
+    "title": "Layered Relaxed Baseball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-baseball",
+    "attrs": {
+      "color": "Burgundy",
+      "fabric": "280GSM Poly-Cotton Mesh",
+      "craft": "Tackle Twill Applique",
+      "fit": "Relaxed"
+    },
+    "moq": "100 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Relaxed baseball jersey in 280GSM Poly-Cotton Mesh with tackle twill applique, available in burgundy.",
+    "body": [
+      "This baseball jersey pairs 280GSM Poly-Cotton Mesh with relaxed proportions that keep their structure. The burgundy colorway is dyed in controlled batches for shade consistency.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "280GSM Poly-Cotton Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Tackle Twill Applique"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Burgundy"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "jersey-baseball-03-front",
+      "jersey-baseball-03-back"
+    ],
+    "collection": "essentials",
+    "tags": [
+      "bestseller"
+    ],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "premium-embroidery-baseball-jersey-004",
+    "sku": "HF-JBASE004",
+    "title": "Premium Embroidery Baseball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-baseball",
+    "attrs": {
+      "color": "Royal Blue",
+      "fabric": "260GSM Double-Knit Mesh",
+      "craft": "Embroidery",
+      "fit": "Boxy"
+    },
+    "moq": "300 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Boxy baseball jersey in 260GSM Double-Knit Mesh with embroidery, available in royal blue.",
+    "body": [
+      "Made for brands that want boxy proportions, this baseball jersey is cut from 260GSM Double-Knit Mesh. The royal blue colorway is dyed in controlled batches for shade consistency.",
+      "Finished with embroidery that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "260GSM Double-Knit Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Boxy"
+      },
+      {
+        "label": "Color",
+        "value": "Royal Blue"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "jersey-baseball-01-front",
+      "jersey-baseball-01-back"
+    ],
+    "collection": "seasonal",
+    "tags": [
+      "new"
+    ],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "relaxed-off-white-button-down-jersey-005",
+    "sku": "HF-JBASE005",
+    "title": "Relaxed Off White Button-Down Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-baseball",
+    "attrs": {
+      "color": "Off White",
+      "fabric": "260GSM Double-Knit Mesh",
+      "craft": "Embroidery",
+      "fit": "Relaxed"
+    },
+    "moq": "50 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Relaxed button-down jersey in 260GSM Double-Knit Mesh with embroidery, available in off white.",
+    "body": [
+      "This button-down jersey pairs 260GSM Double-Knit Mesh with relaxed proportions that keep their structure. Embroidery placement can be moved or resized to match your artwork.",
+      "Finished with embroidery that holds up through repeated wash testing. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "260GSM Double-Knit Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Embroidery"
+      },
+      {
+        "label": "Fit",
+        "value": "Relaxed"
+      },
+      {
+        "label": "Color",
+        "value": "Off White"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "jersey-baseball-02-front",
+      "jersey-baseball-02-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "burgundy-tackle-twill-applique-baseball-jersey-006",
+    "sku": "HF-JBASE006",
+    "title": "Burgundy Tackle Twill Applique Baseball Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-baseball",
+    "attrs": {
+      "color": "Burgundy",
+      "fabric": "280GSM Poly-Cotton Mesh",
+      "craft": "Tackle Twill Applique",
+      "fit": "Regular"
+    },
+    "moq": "200 pcs",
+    "leadTime": "18-22 days",
+    "summary": "Regular baseball jersey in 280GSM Poly-Cotton Mesh with tackle twill applique, available in burgundy.",
+    "body": [
+      "Made for brands that want regular proportions, this baseball jersey is cut from 280GSM Poly-Cotton Mesh. Pattern grading covers XS to 3XL with a documented size chart.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "280GSM Poly-Cotton Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Tackle Twill Applique"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Burgundy"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "jersey-baseball-03-front",
+      "jersey-baseball-03-back"
+    ],
+    "collection": "collab",
+    "tags": [],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  },
+  {
+    "slug": "utility-regular-moto-long-sleeve-002",
+    "sku": "HF-JR002",
+    "title": "Utility Regular Moto Long Sleeve",
+    "category": "jersey",
+    "subcategory": "jersey-racing",
+    "attrs": {
+      "color": "Black",
+      "fabric": "240GSM Mesh",
+      "craft": "Full Sublimation",
+      "fit": "Regular"
+    },
+    "moq": "300 pcs",
+    "leadTime": "15-20 days",
+    "summary": "Regular moto long sleeve in 240GSM Mesh with full sublimation, available in black.",
+    "body": [
+      "The regular fit of this moto long sleeve is developed around 240GSM Mesh. Finished with full sublimation that holds up through repeated wash testing.",
+      "Trims, neck labels and hang tags can be swapped for your own branding. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Full Sublimation"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Black"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - XXL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "jersey-racing-02-front",
+      "jersey-racing-02-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 2,
+    "generated": true
+  },
+  {
+    "slug": "sand-full-sublimation-racing-jersey-003",
+    "sku": "HF-JR003",
+    "title": "Sand Full Sublimation Racing Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-racing",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "240GSM Mesh",
+      "craft": "Full Sublimation",
+      "fit": "Regular"
+    },
+    "moq": "150 pcs",
+    "leadTime": "25-30 days",
+    "summary": "Regular racing jersey in 240GSM Mesh with full sublimation, available in sand.",
+    "body": [
+      "A production-ready racing jersey with regular proportions, built on 240GSM Mesh. Trims, neck labels and hang tags can be swapped for your own branding.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Full Sublimation"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Customer-specified packing"
+      }
+    ],
+    "images": [
+      "jersey-racing-03-front",
+      "jersey-racing-03-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 3,
+    "generated": true
+  },
+  {
+    "slug": "vintage-oversized-racing-jersey-004",
+    "sku": "HF-JR004",
+    "title": "Vintage Oversized Racing Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-racing",
+    "attrs": {
+      "color": "Silver",
+      "fabric": "220GSM Interlock Dry-Fit",
+      "craft": "Screen Print",
+      "fit": "Oversized"
+    },
+    "moq": "300 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Oversized racing jersey in 220GSM Interlock Dry-Fit with screen print, available in silver.",
+    "body": [
+      "This racing jersey pairs 220GSM Interlock Dry-Fit with oversized proportions that keep their structure. Pattern grading covers XS to 3XL with a documented size chart.",
+      "The silver colorway is dyed in controlled batches for shade consistency. Ask for a tech pack and we will return a costed quotation with lead time."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "220GSM Interlock Dry-Fit"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Silver"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Folded with tissue and hang tag"
+      }
+    ],
+    "images": [
+      "jersey-racing-01-front",
+      "jersey-racing-01-back"
+    ],
+    "collection": "essentials",
+    "tags": [],
+    "featured": false,
+    "order": 4,
+    "generated": true
+  },
+  {
+    "slug": "black-screen-print-moto-long-sleeve-005",
+    "sku": "HF-JR005",
+    "title": "Black Screen Print Moto Long Sleeve",
+    "category": "jersey",
+    "subcategory": "jersey-racing",
+    "attrs": {
+      "color": "Black",
+      "fabric": "220GSM Interlock Dry-Fit",
+      "craft": "Screen Print",
+      "fit": "Oversized"
+    },
+    "moq": "150 pcs",
+    "leadTime": "20-25 days",
+    "summary": "Oversized moto long sleeve in 220GSM Interlock Dry-Fit with screen print, available in black.",
+    "body": [
+      "A production-ready moto long sleeve with oversized proportions, built on 220GSM Interlock Dry-Fit. Screen print placement can be moved or resized to match your artwork.",
+      "Pattern grading covers XS to 3XL with a documented size chart. Colors, trims and finishes can be customized once the sample is approved."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "220GSM Interlock Dry-Fit"
+      },
+      {
+        "label": "Craft",
+        "value": "Screen Print"
+      },
+      {
+        "label": "Fit",
+        "value": "Oversized"
+      },
+      {
+        "label": "Color",
+        "value": "Black"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "jersey-racing-02-front",
+      "jersey-racing-02-back"
+    ],
+    "collection": "seasonal",
+    "tags": [],
+    "featured": false,
+    "order": 5,
+    "generated": true
+  },
+  {
+    "slug": "regular-sand-racing-jersey-006",
+    "sku": "HF-JR006",
+    "title": "Regular Sand Racing Jersey",
+    "category": "jersey",
+    "subcategory": "jersey-racing",
+    "attrs": {
+      "color": "Sand",
+      "fabric": "240GSM Mesh",
+      "craft": "Full Sublimation",
+      "fit": "Regular"
+    },
+    "moq": "200 pcs",
+    "leadTime": "20-24 days",
+    "summary": "Regular racing jersey in 240GSM Mesh with full sublimation, available in sand.",
+    "body": [
+      "A production-ready racing jersey with regular proportions, built on 240GSM Mesh. Full sublimation placement can be moved or resized to match your artwork.",
+      "Finished with full sublimation that holds up through repeated wash testing. Sampling usually takes a few days; bulk orders start from the stated MOQ."
+    ],
+    "specs": [
+      {
+        "label": "Fabric",
+        "value": "240GSM Mesh"
+      },
+      {
+        "label": "Craft",
+        "value": "Full Sublimation"
+      },
+      {
+        "label": "Fit",
+        "value": "Regular"
+      },
+      {
+        "label": "Color",
+        "value": "Sand"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 4XL"
+      },
+      {
+        "label": "Packing",
+        "value": "Individual poly bag, 50 pcs per carton"
+      }
+    ],
+    "images": [
+      "jersey-racing-03-front",
+      "jersey-racing-03-back"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 6,
+    "generated": true
+  }
+]

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { authenticateAdmin, hashPassword, login, signSession, verifyPassword, SESSION_TTL_SECONDS } from '../functions/lib/admin-auth.ts';
 import { ApiError, type AdminEnv } from '../functions/lib/admin-http.ts';
 import { catalogFromJson, catalogToSql, imageRowsFromFiles } from '../functions/lib/catalog-import.ts';
@@ -22,9 +22,11 @@ import { IMAGE_PART_CHARS, readImage, uploadImage } from '../functions/lib/admin
 import { asD1, createDb } from './helpers/d1-sqlite.ts';
 
 const root = new URL('../', import.meta.url);
-const products = JSON.parse(readFileSync(new URL('src/data/catalog/products.json', root), 'utf8')) as ProductJson[];
-const taxonomy = JSON.parse(readFileSync(new URL('src/data/catalog/taxonomy.json', root), 'utf8')) as TaxonomyJson;
-const imageFiles = readdirSync(new URL('src/assets/images/catalog/', root)).filter((f) => !f.startsWith('.'));
+// 固定样例：线上目录会随后台发布变化，测试不能依赖它的款数和内容
+const fixtures = new URL('tests/fixtures/catalog/', root);
+const products = JSON.parse(readFileSync(new URL('products.json', fixtures), 'utf8')) as ProductJson[];
+const taxonomy = JSON.parse(readFileSync(new URL('taxonomy.json', fixtures), 'utf8')) as TaxonomyJson;
+const imageFiles = JSON.parse(readFileSync(new URL('image-files.json', fixtures), 'utf8')) as string[];
 const NOW = '2026-12-12T09:00:00.000Z';
 
 async function seeded() {

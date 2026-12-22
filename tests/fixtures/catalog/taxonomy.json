@@ -1,0 +1,185 @@
+{
+  "categories": [
+    {
+      "id": "mens",
+      "name": "Men's Streetwear",
+      "shortName": "Men's",
+      "description": "Heavyweight hoodies, boxy drop-shoulder tees, utility cargos, and distressed denim tailored for contemporary menswear labels.",
+      "children": [
+        {
+          "id": "mens-tees",
+          "name": "T-shirts",
+          "count": 12
+        },
+        {
+          "id": "mens-hoodies",
+          "name": "Hoodies",
+          "count": 12
+        },
+        {
+          "id": "mens-pants",
+          "name": "Pants",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "id": "womens",
+      "name": "Women's Streetwear",
+      "shortName": "Women's",
+      "description": "Cropped zip hoodies, washed baby tees, tailored track sets, and structured knitwear engineered with precision grading.",
+      "children": [
+        {
+          "id": "womens-tops",
+          "name": "Tops",
+          "count": 12
+        },
+        {
+          "id": "womens-outerwear",
+          "name": "Outerwear",
+          "count": 10
+        },
+        {
+          "id": "womens-bottoms",
+          "name": "Bottoms",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Kids' Streetwear",
+      "shortName": "Kids'",
+      "description": "Soft combed-cotton youth hoodies, sets, and graphic tees produced under strict child-safe dye and trim standards.",
+      "children": [
+        {
+          "id": "kids-sets",
+          "name": "Sets",
+          "count": 8
+        },
+        {
+          "id": "kids-tops",
+          "name": "Tops",
+          "count": 8
+        },
+        {
+          "id": "kids-outerwear",
+          "name": "Outerwear",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "jersey",
+      "name": "Jersey & Sports",
+      "shortName": "Jersey",
+      "description": "Sublimated mesh football jerseys, heavyweight basketball silhouettes, and retro athletic tops with custom tackle twill.",
+      "children": [
+        {
+          "id": "jersey-football",
+          "name": "Football Jerseys",
+          "count": 8
+        },
+        {
+          "id": "jersey-basketball",
+          "name": "Basketball Jerseys",
+          "count": 8
+        },
+        {
+          "id": "jersey-baseball",
+          "name": "Baseball Jerseys",
+          "count": 6
+        },
+        {
+          "id": "jersey-racing",
+          "name": "Racing Jerseys",
+          "count": 6
+        }
+      ]
+    }
+  ],
+  "attributes": {
+    "fabric": {
+      "label": "Fabric",
+      "values": [
+        "300GSM Cotton Jersey",
+        "240GSM Mesh",
+        "260GSM Double-Knit Mesh",
+        "280GSM Poly-Cotton Mesh",
+        "220GSM Interlock Dry-Fit",
+        "440GSM French Terry",
+        "520GSM French Terry",
+        "380GSM Cotton Fleece",
+        "Ripstop Nylon",
+        "Washed Cotton Twill"
+      ]
+    },
+    "craft": {
+      "label": "Craft",
+      "values": [
+        "3D Puff Print",
+        "Screen Print",
+        "Embroidery",
+        "Acid Wash",
+        "Enzyme Wash",
+        "Pigment Dye",
+        "Tackle Twill Applique",
+        "Full Sublimation",
+        "Distressed Finish"
+      ]
+    },
+    "fit": {
+      "label": "Fit",
+      "values": [
+        "Boxy",
+        "Oversized",
+        "Regular",
+        "Relaxed",
+        "Cropped"
+      ]
+    },
+    "color": {
+      "label": "Color",
+      "values": [
+        "Black",
+        "Charcoal",
+        "White",
+        "Off White",
+        "Sand",
+        "Washed Navy",
+        "Royal Blue",
+        "Forest Green",
+        "Sage Green",
+        "Burgundy",
+        "Dusty Pink",
+        "Silver"
+      ]
+    }
+  },
+  "filters": [
+    "fabric",
+    "craft",
+    "fit",
+    "color"
+  ],
+  "collections": [
+    {
+      "id": "essentials",
+      "name": "Essentials",
+      "description": "Everyday blocks that sell steadily and reorder easily.",
+      "share": 0.3
+    },
+    {
+      "id": "seasonal",
+      "name": "Seasonal Drop",
+      "description": "Limited-run pieces built around this season's fabrics and washes.",
+      "share": 0.25
+    },
+    {
+      "id": "collab",
+      "name": "Designer Collab",
+      "description": "Pieces developed with independent designers and small labels.",
+      "share": 0.15
+    }
+  ]
+}
