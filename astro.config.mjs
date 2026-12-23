@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { appendFileSync, readdirSync, readFileSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import preact from '@astrojs/preact';
@@ -31,6 +31,28 @@ const postDates = new Map(
     }),
 );
 
+// 曾经上线、现已下架或删除的网址：跳到对应分类页（分类暂无产品时跳到产品列表）。
+// 产品重新上架后不再输出跳转，否则会盖住正常的产品页。
+const retired = JSON.parse(read('./src/data/retired-urls.json'));
+const liveSlugs = new Set(products.map((p) => p.slug));
+const retiredRedirects = [
+  ...Object.entries(retired.products)
+    .filter(([slug]) => !liveSlugs.has(slug))
+    .map(([slug, sub]) => [`/products/${slug}`, usedIds.has(sub) ? `/products/category/${sub}/` : '/products/']),
+  ...retired.posts.filter((id) => !postDates.has(`/blog/${id}/`)).map((id) => [`/blog/${id}`, '/blog/']),
+];
+const redirectsFile = {
+  name: 'retired-redirects',
+  hooks: {
+    // public/_redirects 已复制到输出目录，在其后追加；带斜杠和不带斜杠的写法都要有
+    'astro:build:done': ({ dir }) =>
+      appendFileSync(
+        new URL('_redirects', dir),
+        retiredRedirects.flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`]).join('\n') + '\n',
+      ),
+  },
+};
+
 export default defineConfig({
   site: process.env.SITE_URL || 'https://www.handsomefashion.cn',
   output: 'static',
@@ -44,6 +66,7 @@ export default defineConfig({
       },
     }),
     preact(),
+    redirectsFile,
   ],
   vite: {
     plugins: [tailwindcss()],
