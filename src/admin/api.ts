@@ -121,7 +121,17 @@ export const api = {
   session: () => request<{ login: string }>('GET', 'session'),
   logout: () => request('POST', 'logout'),
   login: (username: string, password: string) => request('POST', 'login', { username, password }, undefined, '/api/auth/'),
-  catalog: () => request<Snapshot>('GET', 'catalog'),
+  /** 产品分页读取再合并：一次返回全部会超出后端单次计算限额 */
+  catalog: async (): Promise<Snapshot> => {
+    const { productCount, ...base } = await request<Omit<Snapshot, 'products'> & { productCount: number }>('GET', 'catalog');
+    const products: AdminProduct[] = [];
+    while (products.length < productCount) {
+      const page = await request<{ products: AdminProduct[] }>('GET', `products?offset=${products.length}`);
+      if (page.products.length === 0) break; // 读取期间有产品被删除
+      products.push(...page.products);
+    }
+    return { ...base, products };
+  },
   createProduct: (p: unknown) => request('POST', 'products', p),
   updateProduct: (slug: string, p: unknown) => request('PUT', `products/${encodeURIComponent(slug)}`, p),
   deleteProduct: (slug: string, confirm: string) => request('DELETE', `products/${encodeURIComponent(slug)}`, { confirm }),

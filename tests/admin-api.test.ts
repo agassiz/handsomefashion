@@ -10,6 +10,8 @@ import {
   deleteCategory,
   deleteCollection,
   deleteProduct,
+  ADMIN_PRODUCTS_PAGE,
+  loadAdminProducts,
   loadAdminSnapshot,
   parseProductInput,
   updateAttribute,
@@ -181,6 +183,8 @@ test('新建产品：校验引用，slug 与 SKU 不能重复，新产品排在�
   await expectApiError(createProduct(db, parseProductInput(inputFrom(base, { slug: 'another', sku: base.sku })), NOW), 'sku_taken');
   await expectApiError(createProduct(db, parseProductInput(inputFrom(base, { slug: 'x2', sku: 'X-2', subcategory: 'kids-tops' })), NOW), 'subcategory_mismatch');
   await expectApiError(createProduct(db, parseProductInput(inputFrom(base, { slug: 'x3', sku: 'X-3', images: ['nope'] })), NOW), 'image_missing');
+  await expectApiError(createProduct(db, parseProductInput(inputFrom(base, { slug: 'x4', sku: 'X-4', collection: 'nope' })), NOW), 'collection_missing');
+  await expectApiError(createProduct(db, parseProductInput(inputFrom(base, { slug: 'x5', sku: 'X-5', attrs: { ...base.attrs, nope: 'x' } })), NOW), 'attr_unknown');
   await expectApiError(
     createProduct(db, parseProductInput(inputFrom(base, { slug: 'x4', sku: 'X-4', attrs: { ...base.attrs, fit: 'Huge' } })), NOW),
     'attr_value_unknown',
@@ -239,15 +243,33 @@ test('属性词表：被产品使用的取值不能删，新增取值可以', as
 test('快照：导入后无改动；修改后标出“有未发布改动”', async () => {
   const db = await seeded();
   let snap = await loadAdminSnapshot(db);
+  let list = await loadAdminProducts(db, 0);
   assert.equal(snap.publish.hasChanges, false);
-  assert.equal(snap.products.filter((p) => p.changed).length, 0);
-  assert.equal(snap.products.filter((p) => p.generated).length, 108);
-  assert.ok(snap.products.every((p) => p.locked));
+  assert.equal(snap.productCount, products.length);
+  assert.equal(list.filter((p) => p.changed).length, 0);
+  assert.equal(list.filter((p) => p.generated).length, 108);
+  assert.ok(list.every((p) => p.locked));
 
   await updateProduct(db, products[3].slug, parseProductInput(inputFrom(products[3], { title: 'Edited', status: 'published' })), NOW);
   snap = await loadAdminSnapshot(db);
+  list = await loadAdminProducts(db, 0);
   assert.equal(snap.publish.hasChanges, true);
-  assert.deepEqual(snap.products.filter((p) => p.changed).map((p) => p.slug), [products[3].slug]);
+  assert.deepEqual(list.filter((p) => p.changed).map((p) => p.slug), [products[3].slug]);
+});
+
+test('产品分页：逐页读取拼起来不重不漏，顺序与 position 一致，超出末尾返回空', async () => {
+  const db = await seeded();
+  const total = ADMIN_PRODUCTS_PAGE + 5;
+  for (let i = products.length; i < total; i++) {
+    await createProduct(db, parseProductInput(inputFrom(products[0], { slug: `page-test-${i}`, sku: `PT-${i}`, status: 'draft' })), NOW);
+  }
+  const first = await loadAdminProducts(db, 0);
+  const second = await loadAdminProducts(db, first.length);
+  assert.equal(first.length, ADMIN_PRODUCTS_PAGE);
+  assert.equal(second.length, 5);
+  assert.equal(new Set([...first, ...second].map((p) => p.slug)).size, total);
+  assert.equal(second.at(-1)?.slug, `page-test-${total - 1}`);
+  assert.deepEqual(await loadAdminProducts(db, total), []);
 });
 
 // ---------- 图片上传 ----------

@@ -1,14 +1,16 @@
 // 后台的增删改：输入校验、引用检查、网址锁定（首次发布后 slug / 分类 id / 合集 id 不可改）、删除保护。
 // 每次写入都更新 meta.catalog_changed_at，用来提示“有未发布的改动”。
 import { ApiError } from './admin-http.ts';
-import { loadCatalogState, loadImages } from './catalog-store.ts';
 import { youtubeId } from '../../src/lib/youtube.ts';
 import {
   ID_PATTERN,
   productJsonToRow,
   productRowToJson,
+  type AttributeRow,
+  type AttributeValueRow,
   type CategoryRow,
   type CollectionRow,
+  type ImageRow,
   type ProductJson,
   type ProductRow,
   type ProductStatus,
@@ -135,22 +137,33 @@ function touch(db: D1Database, now: string) {
     .bind(now);
 }
 
+/** 只查这一款产品引用到的行：整库读取在产品上千时会超出 Workers 免费版的单次 CPU 限额（错误 1102） */
 async function checkProductReferences(db: D1Database, p: ProductJson): Promise<void> {
-  const state = await loadCatalogState(db);
-  const category = state.categories.find((c) => c.id === p.category);
+  const inJson = (values: string[]) => JSON.stringify(values);
+  const attrKeys = Object.keys(p.attrs);
+  const [categories, collections, attributes, attributeValues, images] = await Promise.all([
+    db.prepare('SELECT id, parent_id FROM categories WHERE id IN (?1, ?2)').bind(p.category, p.subcategory).all<Pick<CategoryRow, 'id' | 'parent_id'>>(),
+    db.prepare('SELECT id FROM collections WHERE id = ?1').bind(p.collection ?? null).all<{ id: string }>(),
+    db.prepare('SELECT key FROM attributes WHERE key IN (SELECT value FROM json_each(?1))').bind(inJson(attrKeys)).all<{ key: string }>(),
+    db
+      .prepare('SELECT attr_key, value FROM attribute_values WHERE attr_key IN (SELECT value FROM json_each(?1)) AND value IN (SELECT value FROM json_each(?2))')
+      .bind(inJson(attrKeys), inJson(Object.values(p.attrs)))
+      .all<{ attr_key: string; value: string }>(),
+    db.prepare('SELECT key FROM images WHERE key IN (SELECT value FROM json_each(?1))').bind(inJson(p.images)).all<{ key: string }>(),
+  ]);
+
+  const category = categories.results.find((c) => c.id === p.category);
   if (!category || category.parent_id !== null) throw new ApiError(400, 'category_missing', p.category);
-  const sub = state.categories.find((c) => c.id === p.subcategory);
+  const sub = categories.results.find((c) => c.id === p.subcategory);
   if (!sub || sub.parent_id !== p.category) throw new ApiError(400, 'subcategory_mismatch', p.subcategory);
-  if (p.collection && !state.collections.some((c) => c.id === p.collection)) {
-    throw new ApiError(400, 'collection_missing', p.collection);
-  }
+  if (p.collection && collections.results.length === 0) throw new ApiError(400, 'collection_missing', p.collection);
   for (const [key, value] of Object.entries(p.attrs)) {
-    if (!state.attributes.some((a) => a.key === key)) throw new ApiError(400, 'attr_unknown', key);
-    if (!state.attributeValues.some((v) => v.attr_key === key && v.value === value)) {
+    if (!attributes.results.some((a) => a.key === key)) throw new ApiError(400, 'attr_unknown', key);
+    if (!attributeValues.results.some((v) => v.attr_key === key && v.value === value)) {
       throw new ApiError(400, 'attr_value_unknown', `${key}: ${value}`);
     }
   }
-  const imageKeys = new Set((await loadImages(db)).map((i) => i.key));
+  const imageKeys = new Set(images.results.map((i) => i.key));
   for (const key of p.images) if (!imageKeys.has(key)) throw new ApiError(400, 'image_missing', key);
 }
 
@@ -401,38 +414,59 @@ export async function deleteAttribute(db: D1Database, key: string, now: string):
 
 // ---------- 后台快照 ----------
 
-/** 后台界面一次取全：目录数据、图片池、发布状态（产品只有一百多款，整体返回最简单） */
+// 产品上千时一次返回全部会超出 Workers 免费版的单次 CPU 限额，因此产品单独分页读取
+export const ADMIN_PRODUCTS_PAGE = 200;
+
+async function loadLastPublishedAt(db: D1Database): Promise<string | null> {
+  const row = await db.prepare(`SELECT value FROM meta WHERE key = 'last_published_at'`).first<{ value: string }>();
+  return row?.value ?? null;
+}
+
+/** 除产品以外的后台数据：分类、属性词表、合集、图片池、发布状态，以及产品总数（前端据此分页） */
 export async function loadAdminSnapshot(db: D1Database) {
-  const state = await loadCatalogState(db);
-  const images = await loadImages(db);
-  const meta = await db.prepare('SELECT key, value FROM meta').all<{ key: string; value: string }>();
+  const [categories, attributes, attributeValues, collections, images, meta, count, publishes] = await Promise.all([
+    db.prepare('SELECT * FROM categories ORDER BY sort').all<CategoryRow>(),
+    db.prepare('SELECT * FROM attributes ORDER BY sort').all<AttributeRow>(),
+    db.prepare('SELECT * FROM attribute_values ORDER BY attr_key, sort').all<AttributeValueRow>(),
+    db.prepare('SELECT * FROM collections ORDER BY sort').all<CollectionRow>(),
+    db.prepare('SELECT key, in_repo FROM images ORDER BY key').all<Pick<ImageRow, 'key' | 'in_repo'>>(),
+    db.prepare('SELECT key, value FROM meta').all<{ key: string; value: string }>(),
+    db.prepare('SELECT COUNT(*) AS n FROM products').first<{ n: number }>(),
+    db.prepare('SELECT id, status, commit_sha, summary, error, created_at, finished_at FROM publishes ORDER BY id DESC LIMIT 20').all(),
+  ]);
   const metaMap = new Map(meta.results.map((m) => [m.key, m.value]));
   const lastPublishedAt = metaMap.get('last_published_at') ?? null;
   const changedAt = metaMap.get('catalog_changed_at') ?? null;
-  const { results: publishes } = await db
-    .prepare('SELECT id, status, commit_sha, summary, error, created_at, finished_at FROM publishes ORDER BY id DESC LIMIT 20')
-    .all();
 
   return {
-    categories: state.categories,
-    attributes: state.attributes.map((a) => ({
+    categories: categories.results,
+    attributes: attributes.results.map((a) => ({
       ...a,
-      values: state.attributeValues.filter((v) => v.attr_key === a.key).map((v) => v.value),
+      values: attributeValues.results.filter((v) => v.attr_key === a.key).map((v) => v.value),
     })),
-    collections: state.collections,
-    products: state.products.map((row) => ({
-      ...productRowToJson(row),
-      status: row.status,
-      locked: row.first_published_at !== null,
-      updatedAt: row.updated_at,
-      // 更新时间晚于上次发布（导入时记为一次发布）即为“有未发布改动”
-      changed: lastPublishedAt === null || row.updated_at > lastPublishedAt,
-    })),
-    images: images.map((i) => ({ key: i.key, inRepo: i.in_repo === 1 })),
+    collections: collections.results,
+    productCount: count!.n,
+    images: images.results.map((i) => ({ key: i.key, inRepo: i.in_repo === 1 })),
     publish: {
       lastPublishedAt,
       hasChanges: changedAt !== null && (lastPublishedAt === null || changedAt > lastPublishedAt),
-      history: publishes,
+      history: publishes.results,
     },
   };
+}
+
+/** 从 offset 起的一页产品（每页 ADMIN_PRODUCTS_PAGE 款），顺序与导出一致 */
+export async function loadAdminProducts(db: D1Database, offset: number) {
+  const [lastPublishedAt, rows] = await Promise.all([
+    loadLastPublishedAt(db),
+    db.prepare('SELECT * FROM products ORDER BY position, slug LIMIT ?1 OFFSET ?2').bind(ADMIN_PRODUCTS_PAGE, offset).all<ProductRow>(),
+  ]);
+  return rows.results.map((row) => ({
+    ...productRowToJson(row),
+    status: row.status,
+    locked: row.first_published_at !== null,
+    updatedAt: row.updated_at,
+    // 更新时间晚于上次发布（导入时记为一次发布）即为“有未发布改动”
+    changed: lastPublishedAt === null || row.updated_at > lastPublishedAt,
+  }));
 }

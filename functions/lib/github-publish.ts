@@ -161,24 +161,24 @@ export function planImages(
   protectedKeys: Set<string>,
 ): ImagePlan {
   const used = new Set(products.flatMap((p) => p.images));
-  const repoFiles = repoTree.filter((e) => e.type === 'blob' && e.path.startsWith(`${CATALOG_DIR}/`));
-  const repoKeys = new Set(repoFiles.map((e) => e.path.slice(CATALOG_DIR.length + 1).replace(/\.[a-z]+$/i, '')));
+  const prefix = `${CATALOG_DIR}/`;
+  // 图片有几千张，每个文件只解析一次 key（key 不含点号，见 ID_PATTERN）
+  const repoFiles = new Map<string, string>();
+  for (const e of repoTree) {
+    if (e.type === 'blob' && e.path.startsWith(prefix)) repoFiles.set(e.path, e.path.slice(prefix.length, e.path.lastIndexOf('.')));
+  }
+  const repoKeys = new Set(repoFiles.values());
   const byKey = new Map(images.map((i) => [i.key, i]));
 
   const add: ImageRow[] = [];
-  for (const key of [...used].sort()) {
-    if (repoKeys.has(key)) continue;
+  for (const key of [...used].filter((k) => !repoKeys.has(k)).sort()) {
     const image = byKey.get(key);
     if (!image) throw new Error(`图片 ${key} 未登记，校验应已拦截`);
     add.push(image);
   }
-  const remove = repoFiles
-    .filter((e) => {
-      const key = e.path.slice(CATALOG_DIR.length + 1).replace(/\.[a-z]+$/i, '');
-      return !used.has(key) && !protectedKeys.has(key);
-    })
-    .map((e) => e.path)
-    .sort();
+  const remove: string[] = [];
+  for (const [path, key] of repoFiles) if (!used.has(key) && !protectedKeys.has(key)) remove.push(path);
+  remove.sort();
   return { add, remove };
 }
 
