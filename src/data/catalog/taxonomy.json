@@ -9,47 +9,47 @@
         {
           "id": "mens-tees",
           "name": "T-shirts",
-          "count": 34
+          "count": 58
         },
         {
           "id": "mens-hoodies",
           "name": "Hoodies",
-          "count": 102
+          "count": 179
         },
         {
           "id": "mens-pants",
           "name": "Pants",
-          "count": 25
+          "count": 52
         },
         {
           "id": "mens-varsity",
           "name": "Varsity & Bomber Jackets",
-          "count": 99
+          "count": 102
         },
         {
           "id": "mens-leather",
           "name": "Leather Jackets",
-          "count": 45
+          "count": 90
         },
         {
           "id": "mens-outerwear",
           "name": "Outerwear & Denim",
-          "count": 74
+          "count": 110
         },
         {
           "id": "mens-sweatshirts",
           "name": "Sweatshirts",
-          "count": 29
+          "count": 78
         },
         {
           "id": "mens-sets",
           "name": "Tracksuits & Sets",
-          "count": 62
+          "count": 72
         },
         {
           "id": "mens-shorts",
           "name": "Shorts & Short Sets",
-          "count": 21
+          "count": 41
         }
       ]
     },
