@@ -4,6 +4,10 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
+# 备用域名与正式网站内容相同，不让搜索引擎收录
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
 /admin/*
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store

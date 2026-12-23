@@ -20,6 +20,8 @@ export interface SiteConfig {
   address: string;
   postcode: string;
   copyrightOwner: string;
+  /** 公司成立年份 */
+  foundingYear: string;
   socialLinks: SocialLink[];
   seo: {
     titleSuffix: string;
@@ -44,6 +46,7 @@ export const SITE_CONFIG: SiteConfig = {
   address: "4F, No. 277 Tai'an Road (Humen Section), Humen Town, Dongguan City, Guangdong Province, China",
   postcode: '523900',
   copyrightOwner: 'Dongguan Handsome Garment Co., Ltd.',
+  foundingYear: '2014',
   socialLinks: [
     { name: 'Instagram', href: 'https://instagram.com/' },
     { name: 'YouTube', href: 'https://youtube.com/' },

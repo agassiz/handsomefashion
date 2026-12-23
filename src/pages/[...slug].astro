@@ -7,6 +7,8 @@ import CertificateGallery from '@/components/blocks/CertificateGallery.astro';
 import FaqAccordion from '@/components/blocks/FaqAccordion.astro';
 import ResourceDownload from '@/components/blocks/ResourceDownload.astro';
 import OrderTrackingForm from '@/components/blocks/OrderTrackingForm.astro';
+import JsonLd from '@/components/global/JsonLd.astro';
+import { faqLd } from '@/lib/structured-data';
 import CtaBanner from '@/components/blocks/CtaBanner.astro';
 
 export async function getStaticPaths() {
@@ -19,6 +21,7 @@ export async function getStaticPaths() {
 
 const { page } = Astro.props;
 const { Content } = await render(page);
+const faqItems = page.data.blocks.flatMap((block) => (block.type === 'faq' ? block.items : []));
 const hasMarkdownBody = Boolean(page.body && page.body.trim().length > 0);
 ---
 
@@ -29,6 +32,7 @@ const hasMarkdownBody = Boolean(page.body && page.body.trim().length > 0);
   description={page.data.seoDescription}
   heroImage={page.data.heroImage}
 >
+  {faqItems.length > 0 && <JsonLd data={faqLd(faqItems)} />}
   {
     page.data.blocks.map((block) => {
       switch (block.type) {

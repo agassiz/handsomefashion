@@ -1,8 +1,10 @@
 ---
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
+import JsonLd from '@/components/global/JsonLd.astro';
+import { articleLd } from '@/lib/structured-data';
 import { getNewsCategoryById } from '@/data/categories';
 
 export async function getStaticPaths() {
@@ -18,6 +20,8 @@ const { Content } = await render(post);
 const categoryMeta = getNewsCategoryById(post.data.category);
 const formattedDate = post.data.publishDate.toISOString().slice(0, 10);
 
+const shareImage = await getImage({ src: post.data.coverImage, width: 1200, format: 'jpeg', quality: 80 });
+
 const otherPosts = (
   await getCollection('news', ({ data, id }) => !data.draft && id !== post.id)
 )
@@ -25,7 +29,20 @@ const otherPosts = (
   .slice(0, 2);
 ---
 
-<BaseLayout title={post.data.title} description={post.data.summary}>
+<BaseLayout title={post.data.title} description={post.data.summary} ogImage={shareImage.src} ogType="article">
+  <JsonLd
+    slot="head"
+    data={articleLd(
+      {
+        title: post.data.title,
+        summary: post.data.summary,
+        path: `/blog/${post.id}/`,
+        image: shareImage.src,
+        published: post.data.publishDate,
+      },
+      Astro.site!,
+    )}
+  />
   <Breadcrumb crumbs={[{ label: 'Blog', href: '/blog/' }, { label: post.data.title }]} />
   <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:py-16">
     <div class="flex flex-wrap items-center gap-3 text-xs text-ink-subtle">

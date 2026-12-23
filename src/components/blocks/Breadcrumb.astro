@@ -1,4 +1,7 @@
 ---
+import JsonLd from '@/components/global/JsonLd.astro';
+import { breadcrumbLd } from '@/lib/structured-data';
+
 export interface Crumb {
   label: string;
   href?: string;
@@ -28,3 +31,4 @@ const { crumbs } = Astro.props;
     }
   </ol>
 </nav>
+<JsonLd data={breadcrumbLd(crumbs, Astro.site!)} />

@@ -13,6 +13,9 @@ const CARD_SIZES = '(min-width: 1280px) 235px, (min-width: 1024px) 30vw, 45vw';
 export const cardImage = (src: ImageMetadata, loading: 'eager' | 'lazy' = 'lazy') =>
   getImage({ src, width: 480, widths: CARD_WIDTHS, sizes: CARD_SIZES, quality: QUALITY, loading });
 
+/** 分享到 WhatsApp、LinkedIn 等用的 JPG（部分平台不支持 WebP），每款一张 */
+export const shareImage = (src: ImageMetadata) => getImage({ src, width: 800, format: 'jpeg', quality: 75 });
+
 /** 详情页主图、图库缩略图和大图展示；480px 一档与卡片共用同一个文件 */
 export const detailImage = (src: ImageMetadata, loading: 'eager' | 'lazy' = 'lazy') =>
   getImage({ src, width: 1000, widths: DETAIL_WIDTHS, quality: QUALITY, loading });

@@ -1,0 +1,9 @@
+---
+import { serializeLd, type JsonLd } from '@/lib/structured-data';
+
+export interface Props {
+  data: JsonLd;
+}
+---
+
+<script is:inline type="application/ld+json" set:html={serializeLd(Astro.props.data)} />

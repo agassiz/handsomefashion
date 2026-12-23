@@ -8,10 +8,12 @@ import ProductCard from '@/components/product/ProductCard.astro';
 import CategorySidebar from '@/components/product/CategorySidebar.astro';
 import SupplierPromo from '@/components/product/SupplierPromo.astro';
 import SupplierChecklist from '@/components/product/SupplierChecklist.astro';
+import JsonLd from '@/components/global/JsonLd.astro';
+import { productLd } from '@/lib/structured-data';
 import InquiryForm from '@/components/forms/InquiryForm.astro';
 import { getProductCategoryById, type ProductCategoryId } from '@/data/categories';
 import { SITE_CONFIG } from '@/data/site';
-import { cardImage, detailImage } from '@/lib/product-images';
+import { cardImage, detailImage, shareImage } from '@/lib/product-images';
 import { allProducts, cardProps, categoryHref, productImage, relatedProducts, taxonomy } from '@/lib/catalog';
 
 export function getStaticPaths() {
@@ -28,6 +30,7 @@ const collection = taxonomy.collections.find((c) => c.id === product.collection)
 const galleryImages = product.images.map(productImage);
 const detailImages = await Promise.all(galleryImages.map((img) => detailImage(img)));
 const wishlistImage = await cardImage(galleryImages[0]);
+const ogImage = await shareImage(galleryImages[0]);
 const related = relatedProducts(product, 3);
 
 const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -47,9 +50,30 @@ const specRows: { label: string; value: string; href?: string }[] = [
   ...Object.entries(product.attrs).map(([key, value]) => ({ label: capitalize(key), value })),
   ...product.specs,
 ];
+
+const ld = productLd(
+  {
+    slug: product.slug,
+    sku: product.sku,
+    title: product.title,
+    summary: product.summary,
+    categoryName: sub?.name ?? categoryMeta?.name ?? product.category,
+    color: product.attrs.color,
+    material: product.specs.find((s) => s.label === 'Material')?.value,
+    properties: [
+      { label: 'MOQ', value: product.moq },
+      { label: 'Lead Time', value: product.leadTime },
+      ...Object.entries(product.attrs).map(([key, value]) => ({ label: capitalize(key), value })),
+      ...product.specs,
+    ],
+    images: [ogImage.src, ...detailImages.map((i) => i.src)],
+  },
+  Astro.site!,
+);
 ---
 
-<BaseLayout title={product.title} description={product.summary}>
+<BaseLayout title={product.title} description={product.summary} ogImage={ogImage.src}>
+  <JsonLd slot="head" data={ld} />
   <Breadcrumb
     crumbs={[
       { label: 'Products', href: '/products/' },

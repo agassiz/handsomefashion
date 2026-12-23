@@ -18,6 +18,7 @@ const { page, collection } = Astro.props;
 <BaseLayout
   title={`${collection.name} Collection${page.currentPage > 1 ? ` – Page ${page.currentPage}` : ''}`}
   description={collection.description}
+  noIndex={page.total === 0}
 >
   <Breadcrumb crumbs={[{ label: 'Products', href: '/products/' }, { label: `${collection.name} Collection` }]} />
 

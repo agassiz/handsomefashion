@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import JsonLd from '@/components/global/JsonLd.astro';
+import { organizationLd, websiteLd } from '@/lib/structured-data';
 import HeroSlider from '@/components/home/HeroSlider.astro';
 import FeatureStrip from '@/components/home/FeatureStrip.astro';
 import CaseOverview from '@/components/home/CaseOverview.astro';
@@ -13,6 +15,10 @@ import { BRAND_WALL } from '@/data/homeData';
 ---
 
 <BaseLayout theme="dark">
+  <Fragment slot="head">
+    <JsonLd data={organizationLd(Astro.site!)} />
+    <JsonLd data={websiteLd(Astro.site!)} />
+  </Fragment>
   <HeroSlider />
   <FeatureStrip />
   <CaseOverview />

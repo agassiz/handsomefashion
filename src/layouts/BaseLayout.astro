@@ -5,12 +5,16 @@ import Navbar from '@/components/global/Navbar.astro';
 import Footer from '@/components/global/Footer.astro';
 import FloatingBar from '@/components/global/FloatingBar.astro';
 import CookieBanner from '@/components/global/CookieBanner.astro';
+import { getImage } from 'astro:assets';
+import defaultShareImage from '@/assets/images/factory/workshop-poster.jpg';
 
 export interface Props {
   title?: string;
   description?: string;
   canonicalPath?: string;
+  /** 分享图网址；不传时用工厂照片 */
   ogImage?: string;
+  ogType?: 'website' | 'article';
   noIndex?: boolean;
   /** 正文底色：首页为深色，内页为白底 */
   theme?: 'light' | 'dark';
@@ -21,6 +25,7 @@ const {
   description = SITE_CONFIG.seo.defaultDescription,
   canonicalPath,
   ogImage,
+  ogType = 'website',
   noIndex = false,
   theme = 'light',
 } = Astro.props;
@@ -31,7 +36,8 @@ const resolvedTitle = title
 
 const siteBase = Astro.site ?? new URL(Astro.url.origin);
 const canonicalUrl = new URL(canonicalPath ?? Astro.url.pathname, siteBase).toString();
-const resolvedOgImage = ogImage ? new URL(ogImage, siteBase).toString() : undefined;
+const shareImage = ogImage ?? (await getImage({ src: defaultShareImage, width: 1200, format: 'jpeg', quality: 80 })).src;
+const resolvedOgImage = new URL(shareImage, siteBase).toString();
 ---
 
 <!doctype html>
@@ -43,19 +49,19 @@ const resolvedOgImage = ogImage ? new URL(ogImage, siteBase).toString() : undefi
     <title>{resolvedTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
-    {noIndex && <meta name="robots" content="noindex, nofollow" />}
+    {noIndex && <meta name="robots" content="noindex" />}
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={SITE_CONFIG.brandName} />
     <meta property="og:title" content={resolvedTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
-    {resolvedOgImage && <meta property="og:image" content={resolvedOgImage} />}
+    <meta property="og:image" content={resolvedOgImage} />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={resolvedTitle} />
     <meta name="twitter:description" content={description} />
-    {resolvedOgImage && <meta name="twitter:image" content={resolvedOgImage} />}
+    <meta name="twitter:image" content={resolvedOgImage} />
 
     <slot name="head" />
   </head>
