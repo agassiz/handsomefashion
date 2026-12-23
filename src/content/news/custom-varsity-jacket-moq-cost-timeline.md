@@ -39,7 +39,7 @@ If your budget is tight, one color in 50 pieces is usually a better first order 
 4. **Bulk production, usually 18–25 days** after you approve the sample.
 5. **Shipping.** Air is faster, sea costs less per piece.
 
-For a fall launch, start the sample in early summer. Most delays happen while artwork and samples are being approved, not on the sewing line.
+For a fall launch, start in mid-spring if you ship by sea, or late spring by air. Most delays happen while artwork and samples are being approved, not on the sewing line.
 
 ## Decisions To Make Before You Ask For A Quote
 

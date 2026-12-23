@@ -22,6 +22,7 @@ export const PRODUCT_CATEGORIES: ProductCategoryMeta[] = taxonomy.categories.map
 
 export const NEWS_CATEGORY_IDS = [
   'sourcing-guide',
+  'business-insights',
   'product-news',
   'company-news',
   'customer-visit',
@@ -40,6 +41,11 @@ export const NEWS_CATEGORIES: NewsCategoryMeta[] = [
     id: 'sourcing-guide',
     name: 'Sourcing Guides',
     description: 'Practical answers on minimums, fabrics, samples and pricing.',
+  },
+  {
+    id: 'business-insights',
+    name: 'Business Insights',
+    description: 'Planning, inventory and supplier management for apparel teams.',
   },
   {
     id: 'product-news',
