@@ -208,7 +208,7 @@ export const ABOUT_VIDEO_DATA = {
     'Our 10,000 m² Dongguan workshop runs four production lines and brings pattern engineering, fabric inspection, cutting, sewing, printing, wash testing and final packing under one roof. Visit us in person or by video call, see how your garments are made, and talk through your project with the people who will build it.',
   posterImage: workshopPoster,
   posterAlt: 'Handsome Fashion sewing team at work on the Dongguan production line',
-  videoSrc: '/videos/factory-tour.mp4',
+  videoUrl: 'https://youtu.be/-pb_lF5EjGE',
   cta: { label: 'Learn More', href: '/about/manufacturing/' },
 };
 

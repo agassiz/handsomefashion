@@ -1,7 +1,11 @@
 ---
 import { Image } from 'astro:assets';
 import { ABOUT_VIDEO_DATA } from '@/data/homeData';
+import { youtubeEmbedUrl, youtubeId } from '@/lib/youtube';
 import SectionHeading from './SectionHeading.astro';
+
+const videoId = youtubeId(ABOUT_VIDEO_DATA.videoUrl);
+if (!videoId) throw new Error(`首页视频不是有效的 YouTube 链接：${ABOUT_VIDEO_DATA.videoUrl}`);
 ---
 
 <section class="bg-surface py-10 lg:py-[73px]">
@@ -14,10 +18,10 @@ import SectionHeading from './SectionHeading.astro';
       </a>
     </div>
 
-    <!-- 点击后才加载视频 -->
+    <!-- 点击后才加载 YouTube 播放器 -->
     <div
       id="factory-video-facade"
-      data-video-src={ABOUT_VIDEO_DATA.videoSrc}
+      data-embed={youtubeEmbedUrl(videoId)}
       class="group relative aspect-video w-full overflow-hidden bg-black"
     >
       <Image
@@ -48,17 +52,16 @@ import SectionHeading from './SectionHeading.astro';
   const playBtn = document.getElementById('factory-video-play');
 
   playBtn?.addEventListener('click', () => {
-    const videoSrc = facade?.dataset.videoSrc;
-    if (!facade || !videoSrc) return;
+    const embed = facade?.dataset.embed;
+    if (!facade || !embed) return;
 
-    const video = document.createElement('video');
-    video.src = videoSrc;
-    video.title = 'Handsome Fashion Factory Workshop Tour';
-    video.className = 'h-full w-full';
-    video.controls = true;
-    video.autoplay = true;
-    video.playsInline = true;
+    const iframe = document.createElement('iframe');
+    iframe.src = embed;
+    iframe.title = 'Handsome Fashion Factory Workshop Tour';
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    iframe.allowFullscreen = true;
+    iframe.className = 'h-full w-full';
 
-    facade.replaceChildren(video);
+    facade.replaceChildren(iframe);
   });
 </script>
