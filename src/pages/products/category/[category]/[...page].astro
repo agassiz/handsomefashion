@@ -1,5 +1,6 @@
 ---
 import type { GetStaticPaths } from 'astro';
+import { getEntry } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import CategorySidebar from '@/components/product/CategorySidebar.astro';
 import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
@@ -29,6 +30,8 @@ const seo = CATEGORY_SEO[entry.id];
 const heading = seo?.heading ?? plainName;
 const description = seo?.description ?? entry.description;
 const intro = seo?.intro ?? [entry.description];
+const guide = seo?.guide ? await getEntry('news', seo.guide) : undefined;
+if (seo?.guide && !guide) throw new Error(`分类 ${entry.id} 引用了不存在的指南：${seo.guide}`);
 const isFirstPage = page.currentPage === 1;
 const pageLabel = isFirstPage ? '' : ` - Page ${page.currentPage}`;
 const ogImage = page.data[0] && (await shareImage(productImage(page.data[0].images[0]))).src;
@@ -48,6 +51,16 @@ const ogImage = page.data[0] && (await shareImage(productImage(page.data[0].imag
     <div>
       <h1 class="text-2xl font-bold text-ink lg:text-[27px]">{heading}{pageLabel}</h1>
       {isFirstPage && intro.map((p) => <p class="mt-2 text-sm leading-relaxed text-ink-muted">{p}</p>)}
+      {
+        isFirstPage && guide && (
+          <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+            Buying guide:{' '}
+            <a href={`/blog/${guide.id}/`} class="text-accent underline">
+              {guide.data.title}
+            </a>
+          </p>
+        )
+      }
       {
         !entry.parent && (
           <ul class="mt-4 flex flex-wrap gap-2 text-sm">
