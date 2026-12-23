@@ -39,7 +39,7 @@ export const SITE_CONFIG: SiteConfig = {
   contactPerson: { name: 'Viya Chen', role: 'General Manager', wechat: '15307695276' },
   address: "4F, No. 277 Tai'an Road (Humen Section), Humen Town, Dongguan City, Guangdong Province, China",
   postcode: '523900',
-  copyrightOwner: 'Dongguan Handsome Garment Co., Ltd.',
+  copyrightOwner: 'Dongguan Handsome Fashion Garment Co., Ltd',
   foundingYear: '2014',
   seo: {
     titleSuffix: ' | Handsome Fashion',
