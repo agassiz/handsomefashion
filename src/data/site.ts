@@ -1,8 +1,3 @@
-export interface SocialLink {
-  name: string;
-  href: string;
-}
-
 export interface SiteConfig {
   brandName: string;
   brandShort: string;
@@ -22,7 +17,6 @@ export interface SiteConfig {
   copyrightOwner: string;
   /** 公司成立年份 */
   foundingYear: string;
-  socialLinks: SocialLink[];
   seo: {
     titleSuffix: string;
     defaultTitle: string;
@@ -47,12 +41,6 @@ export const SITE_CONFIG: SiteConfig = {
   postcode: '523900',
   copyrightOwner: 'Dongguan Handsome Garment Co., Ltd.',
   foundingYear: '2014',
-  socialLinks: [
-    { name: 'Instagram', href: 'https://instagram.com/' },
-    { name: 'YouTube', href: 'https://youtube.com/' },
-    { name: 'LinkedIn', href: 'https://linkedin.com/' },
-    { name: 'TikTok', href: 'https://tiktok.com/' },
-  ],
   seo: {
     titleSuffix: ' | Handsome Fashion',
     defaultTitle: 'Handsome Fashion | Custom Streetwear & Private Label Manufacturer',

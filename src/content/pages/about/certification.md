@@ -1,32 +1,23 @@
 ---
-title: Certifications & Compliance Standards
-subtitle: Documented material safety, quality management, and ethical workshop auditing standards.
+title: Social Audit & Quality Inspection
+subtitle: Our current amfori BSCI social audit and how finished goods are inspected before shipment.
 section: about
-seoDescription: Quality management, OEKO-TEX fabric safety, BSCI ethical compliance, and export inspection standards at Handsome Fashion.
+seoDescription: Handsome Fashion's amfori BSCI social audit by SGS, valid until February 2027, and our AQL 2.5 final inspection before shipment.
 blocks:
   - type: certificates
-    title: Quality, Material & Ethical Compliance
-    subtitle: Reference frameworks maintained across our audited supply chain and partner fabric mills for international retail compliance.
+    title: Audit & Inspection
+    subtitle: What has been checked, by whom, and how you can verify it.
     items:
-      - name: ISO 9001 Quality Management System
-        issuer: Quality Governance Framework
-        code: QMS-STD-9001
-        description: Standardized operating procedures across sample approval, production documentation, and corrective action tracking.
-      - name: OEKO-TEX Standard 100 Materials
-        issuer: Partner Mill Chemical Safety
-        code: TEXTILE-SAFE-100
-        description: Core cotton yarns, reactive dyes, and water-based inks sourced from audited mills tested free of harmful substances.
-      - name: BSCI Ethical Workshop Practices
-        issuer: Social & Workplace Compliance
-        code: SOCIAL-AUDIT-BSCI
-        description: Safe ventilated workspaces, fair wage records, documented working hours, and zero underage labor policy.
-      - name: AQL 2.5 Third-Party Inspection Ready
-        issuer: Pre-Shipment Export Standard
-        code: EXP-AQL-2.5
-        description: Full support for SGS, Intertek, or client-appointed QC inspectors on-site prior to container loading.
+      - name: amfori BSCI Social Audit
+        issuer: Audited by SGS
+        code: ID 26-0376645
+        description: SGS carried out a full monitoring audit of Dongguan Handsome Fashion Garment Co., Ltd on 6 February 2026. The result is valid until 12 February 2027. BSCI is an audit of working conditions, not a product certificate. Contact us to review the result.
+      - name: AQL 2.5 Final Inspection
+        issuer: Before Shipment
+        description: Finished goods are inspected to AQL 2.5 before packing. You are also welcome to appoint your own inspector, such as SGS or Intertek, before the goods leave.
   - type: cta
-    title: Need Compliance Documentation for Retail Onboarding?
-    description: Contact our export compliance desk to request mill test reports and inspection protocols for your retail partners.
-    buttonText: Request Compliance Docs
+    title: Need Documents For Your Retail Partners?
+    description: Tell us which compliance documents your buyer asks for, and we will confirm what we can provide.
+    buttonText: Ask About Documents
     buttonHref: /contact/
 ---

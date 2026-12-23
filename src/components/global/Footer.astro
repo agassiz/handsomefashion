@@ -72,19 +72,18 @@ const currentYear = new Date().getFullYear();
   </div>
 
   <div class="site-container flex flex-wrap items-center gap-x-6 gap-y-2 pb-10 text-sm">
-    <span class="uppercase">Follow us:</span>
-    {
-      SITE_CONFIG.socialLinks.map((social) => (
-        <a
-          href={social.href}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="text-ink-subtle transition-colors hover:text-accent"
-        >
-          {social.name}
-        </a>
-      ))
-    }
+    <span class="uppercase">Chat with us:</span>
+    <a
+      href={SITE_CONFIG.whatsappHref}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="text-ink-subtle transition-colors hover:text-accent"
+    >
+      WhatsApp
+    </a>
+    <a href="/contact/" class="text-ink-subtle transition-colors hover:text-accent">
+      WeChat: {SITE_CONFIG.contactPerson.wechat}
+    </a>
   </div>
 
   <div class="bg-surface py-4 text-center text-xs leading-5 text-[#eee]">

@@ -90,9 +90,9 @@ const ABOUT_LINKS: NavLinkItem[] = [
     description: 'Cutting, sewing, wash house, and 5-stage QC lines',
   },
   {
-    label: 'Certification',
+    label: 'Audit & Inspection',
     href: '/about/certification/',
-    description: 'ISO, OEKO-TEX, BSCI, and compliance standards',
+    description: 'amfori BSCI social audit and AQL 2.5 inspection',
   },
 ];
 
