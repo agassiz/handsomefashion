@@ -168,7 +168,9 @@
         "Washed Denim",
         "Wool Blend",
         "Wool-Feel Fabric",
-        "Woven Poly-Cotton"
+        "Woven Poly-Cotton",
+        "Faux Fur",
+        "Softshell"
       ]
     },
     "craft": {
@@ -229,7 +231,9 @@
         "Orange",
         "Purple",
         "Red",
-        "Yellow"
+        "Yellow",
+        "Olive",
+        "Teal"
       ]
     }
   },
