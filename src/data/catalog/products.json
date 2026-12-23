@@ -5007,5 +5007,5024 @@
     "featured": false,
     "order": 1000,
     "generated": false
+  },
+  {
+    "slug": "olive-and-gold-chenille-varsity-jacket",
+    "sku": "HF-VB021",
+    "title": "Olive & Gold Chenille Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Wool Blend",
+      "craft": "Chenille Patch",
+      "fit": "Regular",
+      "color": "Olive"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An olive and cream varsity jacket with gold chenille letters, script embroidery and striped rib trims.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Wool / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Rib Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "olive-and-gold-chenille-varsity-jacket-mxz088xlqnzc",
+      "olive-and-gold-chenille-varsity-jacket-mxz089121m7d",
+      "olive-and-gold-chenille-varsity-jacket-mxz08egqx0yf"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": true,
+    "order": 1010,
+    "generated": false
+  },
+  {
+    "slug": "black-and-red-badge-varsity-jacket",
+    "sku": "HF-VB022",
+    "title": "Black & Red Badge Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Wool Blend",
+      "craft": "Chenille Patch",
+      "fit": "Regular",
+      "color": "Black"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A black varsity jacket with glossy red sleeves, a chenille chest letter and embroidered crest and number badges.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Wool / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Rib Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-and-red-badge-varsity-jacket-mxz08a8g101z",
+      "black-and-red-badge-varsity-jacket-mxz08civv4ey",
+      "black-and-red-badge-varsity-jacket-mxz08e2x1ht9",
+      "black-and-red-badge-varsity-jacket-mxz08gowavxx"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1020,
+    "generated": false
+  },
+  {
+    "slug": "dusty-purple-matte-bomber-jacket",
+    "sku": "HF-VB023",
+    "title": "Dusty Purple Matte Bomber Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Woven Poly-Cotton",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Purple"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A clean dusty purple zip bomber with a matte finish, ribbed collar and a subtle print at the cuff.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "dusty-purple-matte-bomber-jacket-mxz08eiw10o6",
+      "dusty-purple-matte-bomber-jacket-mxz08fmq155m",
+      "dusty-purple-matte-bomber-jacket-mxz08knl1udn",
+      "dusty-purple-matte-bomber-jacket-mxz08hsb108v"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1030,
+    "generated": false
+  },
+  {
+    "slug": "burgundy-piped-college-jacket",
+    "sku": "HF-VB024",
+    "title": "Burgundy Piped College Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Woven Poly-Cotton",
+      "craft": "Plain Dyed",
+      "fit": "Regular",
+      "color": "Burgundy"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A plain burgundy snap-front jacket with white sleeve piping, a turn-down collar and striped rib cuffs and hem.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "burgundy-piped-college-jacket-mxz08jufuk4x",
+      "burgundy-piped-college-jacket-mxz08klekpg6",
+      "burgundy-piped-college-jacket-mxz08lh5e7zf"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1040,
+    "generated": false
+  },
+  {
+    "slug": "black-and-cream-collared-varsity-jacket",
+    "sku": "HF-VB025",
+    "title": "Black & Cream Collared Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Wool-Feel Fabric",
+      "craft": "Plain Dyed",
+      "fit": "Regular",
+      "color": "Black"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A logo-free black varsity jacket with cream sleeves and a turn-down collar, ready for your own artwork.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-and-cream-collared-varsity-jacket-mxz08mqf1mg7",
+      "black-and-cream-collared-varsity-jacket-mxz08mzj5bes",
+      "black-and-cream-collared-varsity-jacket-mxz08ny1l226"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1050,
+    "generated": false
+  },
+  {
+    "slug": "camel-and-black-letter-c-varsity-jacket",
+    "sku": "HF-VB026",
+    "title": "Camel & Black Letter C Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Wool Blend",
+      "craft": "Chenille Patch",
+      "fit": "Regular",
+      "color": "Brown"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A camel wool-blend letterman jacket with black sleeves, a chenille letter and a tonal sleeve badge.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Wool / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Rib Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "camel-and-black-letter-c-varsity-jacket-mxz08ol51shj",
+      "camel-and-black-letter-c-varsity-jacket-mxz08p961yr9",
+      "camel-and-black-letter-c-varsity-jacket-mxz08rbhtzf5"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1060,
+    "generated": false
+  },
+  {
+    "slug": "coral-clover-patch-varsity-jacket",
+    "sku": "HF-VB027",
+    "title": "Coral Clover Patch Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Wool Blend",
+      "craft": "Chenille Patch",
+      "fit": "Regular",
+      "color": "Orange"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A coral and ivory varsity jacket with a turn-down collar, script chest patch and clover sleeve patches.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Wool / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "coral-clover-patch-varsity-jacket-mxz08qs3131t",
+      "coral-clover-patch-varsity-jacket-mxz08rg65sm0",
+      "coral-clover-patch-varsity-jacket-mxz08sie1a2h",
+      "coral-clover-patch-varsity-jacket-mxz08te9g3a2"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1070,
+    "generated": false
+  },
+  {
+    "slug": "black-and-ivory-faux-leather-letterman-jacket",
+    "sku": "HF-VB028",
+    "title": "Black & Ivory Faux-Leather Letterman Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "PU Leather",
+      "craft": "Chenille Patch",
+      "fit": "Regular",
+      "color": "Black"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A black faux-leather jacket with ivory sleeves, a classic collar, a chenille M and patched sleeves.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "PU (Faux Leather)"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-and-ivory-faux-leather-letterman-jacket-mxz08u4v1ndh",
+      "black-and-ivory-faux-leather-letterman-jacket-mxz08twq1a9f",
+      "black-and-ivory-faux-leather-letterman-jacket-mxz08w92125o"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1080,
+    "generated": false
+  },
+  {
+    "slug": "navy-star-compass-varsity-jacket",
+    "sku": "HF-VB029",
+    "title": "Navy Star Compass Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Wool Blend",
+      "craft": "Chenille Patch",
+      "fit": "Regular",
+      "color": "Navy"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A navy and ivory varsity jacket with a script chest patch, star embroidery and round sleeve patches.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Wool / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Rib Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "navy-star-compass-varsity-jacket-mxz08wsw9dr2",
+      "navy-star-compass-varsity-jacket-mxz08x2md5q3",
+      "navy-star-compass-varsity-jacket-mxz08xyo1uvq"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1090,
+    "generated": false
+  },
+  {
+    "slug": "black-and-red-shield-varsity-jacket",
+    "sku": "HF-VB030",
+    "title": "Black & Red Shield Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Wool Blend",
+      "craft": "Chenille Patch",
+      "fit": "Regular",
+      "color": "Black"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A black and red varsity jacket with large chest script, a shield patch and a crest across the back.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Wool / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Rib Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-and-red-shield-varsity-jacket-mxz08yb8gdxx",
+      "black-and-red-shield-varsity-jacket-mxz08zov1c7z",
+      "black-and-red-shield-varsity-jacket-mxz090wg9w1b"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1100,
+    "generated": false
+  },
+  {
+    "slug": "forest-green-laurel-letterman-jacket",
+    "sku": "HF-VB031",
+    "title": "Forest Green Laurel Letterman Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Wool Blend",
+      "craft": "Chenille Patch",
+      "fit": "Regular",
+      "color": "Forest Green"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A dark green and cream letterman jacket with a chenille C, small chest script and leaf embroidery on the sleeves.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Wool / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Rib Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "forest-green-laurel-letterman-jacket-mxz090n9vts4",
+      "forest-green-laurel-letterman-jacket-mxz0923l6xbw",
+      "forest-green-laurel-letterman-jacket-mxz093cs14dc"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1110,
+    "generated": false
+  },
+  {
+    "slug": "navy-and-sky-faux-leather-varsity-jacket",
+    "sku": "HF-VB032",
+    "title": "Navy & Sky Faux-Leather Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "PU Leather",
+      "craft": "Embroidery",
+      "fit": "Regular",
+      "color": "Navy"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A navy faux-leather varsity jacket with sky blue sleeves and an embroidered script logo.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "PU (Faux Leather)"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Rib Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "navy-and-sky-faux-leather-varsity-jacket-mxz0932fsll3",
+      "navy-and-sky-faux-leather-varsity-jacket-mxz093cb11mp",
+      "navy-and-sky-faux-leather-varsity-jacket-mxz094ww1tiu"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1120,
+    "generated": false
+  },
+  {
+    "slug": "navy-and-rose-sleeve-varsity-jacket",
+    "sku": "HF-VB033",
+    "title": "Navy & Rose Sleeve Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Wool Blend",
+      "craft": "Chenille Patch",
+      "fit": "Regular",
+      "color": "Navy"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A navy letterman jacket with dusty rose sleeves, a cream chenille letter and sleeve badges.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Wool / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Rib Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "navy-and-rose-sleeve-varsity-jacket-mxz095lr17ub",
+      "navy-and-rose-sleeve-varsity-jacket-mxz095mcubdc",
+      "navy-and-rose-sleeve-varsity-jacket-mxz096511t7r"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1130,
+    "generated": false
+  },
+  {
+    "slug": "orange-galaxy-patch-varsity-jacket",
+    "sku": "HF-VB034",
+    "title": "Orange Galaxy Patch Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Cotton Canvas",
+      "craft": "Applique",
+      "fit": "Regular",
+      "color": "Orange"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A bright orange varsity jacket with planet and star appliques, cream sleeves and blue striped ribbing.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Rib Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "orange-galaxy-patch-varsity-jacket-mxz0989k1v5s",
+      "orange-galaxy-patch-varsity-jacket-mxz097xm1eti",
+      "orange-galaxy-patch-varsity-jacket-mxz09930qkg9"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": true,
+    "order": 1140,
+    "generated": false
+  },
+  {
+    "slug": "navy-orbit-wave-varsity-jacket",
+    "sku": "HF-VB035",
+    "title": "Navy Orbit Wave Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Woven Poly-Cotton",
+      "craft": "Patchwork",
+      "fit": "Regular",
+      "color": "Navy"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A navy and cream varsity jacket with a curved wave panel, planet embroidery and a script chest logo.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Rib Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "navy-orbit-wave-varsity-jacket-mxz098x87qt5",
+      "navy-orbit-wave-varsity-jacket-mxz09apd1hbd",
+      "navy-orbit-wave-varsity-jacket-mxz09c5r1h5z"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1150,
+    "generated": false
+  },
+  {
+    "slug": "lavender-corduroy-script-varsity-jacket",
+    "sku": "HF-VB036",
+    "title": "Lavender Corduroy Script Varsity Jacket",
+    "category": "mens",
+    "subcategory": "mens-varsity",
+    "attrs": {
+      "fabric": "Corduroy",
+      "craft": "Embroidery",
+      "fit": "Relaxed",
+      "color": "Purple"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed lavender corduroy jacket with raised chest script, a turn-down collar and striped rib trims.",
+    "body": [
+      "Choose the body fabric, sleeve material, striped ribbing and snaps or zipper, then add your artwork in embroidery, chenille or applique. We confirm placement and size on a sample before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "lavender-corduroy-script-varsity-jacket-mxz09cbl1npn",
+      "lavender-corduroy-script-varsity-jacket-mxz09cir12ag",
+      "lavender-corduroy-script-varsity-jacket-mxz09dts1r08",
+      "lavender-corduroy-script-varsity-jacket-mxz09ego1lkp"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1160,
+    "generated": false
+  },
+  {
+    "slug": "spotted-faux-fur-zip-hoodie",
+    "sku": "HF-HD019",
+    "title": "Spotted Faux-Fur Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Faux Fur",
+      "craft": "All-Over Print",
+      "fit": "Relaxed",
+      "color": "Brown"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A plush faux-fur zip hoodie with a tan and white spotted pattern and brown ribbed cuffs.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "spotted-faux-fur-zip-hoodie-mxz09f341u53",
+      "spotted-faux-fur-zip-hoodie-mxz09flarfvb",
+      "spotted-faux-fur-zip-hoodie-mxz09gdc1bnm",
+      "spotted-faux-fur-zip-hoodie-mxz09ibd1gox"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1170,
+    "generated": false
+  },
+  {
+    "slug": "black-faux-fur-trim-graphic-zip-hoodie",
+    "sku": "HF-HD020",
+    "title": "Black Faux-Fur Trim Graphic Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Black"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A black fleece zip hoodie with a faux-fur trimmed hood, contrast stitching and a sharp-line chest graphic.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-faux-fur-trim-graphic-zip-hoodie-mxz09inc1yod",
+      "black-faux-fur-trim-graphic-zip-hoodie-mxz09imw1nti",
+      "black-faux-fur-trim-graphic-zip-hoodie-mxz09jgn1ucy"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1180,
+    "generated": false
+  },
+  {
+    "slug": "washed-navy-barbed-script-zip-hoodie",
+    "sku": "HF-HD021",
+    "title": "Washed Navy Barbed Script Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Embroidery",
+      "fit": "Relaxed",
+      "color": "Washed Navy"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A garment-washed navy zip hoodie with embroidered barbed-line artwork on the chest and sleeves.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "washed-navy-barbed-script-zip-hoodie-mxz09kn6k02g",
+      "washed-navy-barbed-script-zip-hoodie-mxz09lfj114n",
+      "washed-navy-barbed-script-zip-hoodie-mxz09mu81jkk"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1190,
+    "generated": false
+  },
+  {
+    "slug": "green-split-logo-zip-hoodie",
+    "sku": "HF-HD022",
+    "title": "Green Split-Logo Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "French Terry",
+      "craft": "3D Puff Print",
+      "fit": "Oversized",
+      "color": "Forest Green"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A green cotton zip hoodie with a raised logo split across the front zipper and a roomy fit.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "green-split-logo-zip-hoodie-mxz09nim16qp",
+      "green-split-logo-zip-hoodie-mxz09nn9cbt7",
+      "green-split-logo-zip-hoodie-mxz09oggn05u"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1200,
+    "generated": false
+  },
+  {
+    "slug": "brown-raised-script-pullover-hoodie",
+    "sku": "HF-HD023",
+    "title": "Brown Raised Script Pullover Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Embroidery",
+      "fit": "Oversized",
+      "color": "Brown"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A dark brown heavyweight pullover hoodie with raised script embroidery across the chest.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "brown-raised-script-pullover-hoodie-mxz09oy6hd4q",
+      "brown-raised-script-pullover-hoodie-mxz09pg31y7x",
+      "brown-raised-script-pullover-hoodie-mxz09qne1b0l"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1210,
+    "generated": false
+  },
+  {
+    "slug": "washed-rust-collage-print-hoodie",
+    "sku": "HF-HD024",
+    "title": "Washed Rust Collage Print Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Screen Print",
+      "fit": "Oversized",
+      "color": "Red"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed rust-red pullover hoodie with a faded collage print and matching ribbed trims.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "washed-rust-collage-print-hoodie-mxz09rbv1tzv",
+      "washed-rust-collage-print-hoodie-mxz09rgmotod",
+      "washed-rust-collage-print-hoodie-mxz09sf02xkg",
+      "washed-rust-collage-print-hoodie-mxz09sv46lzn"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1220,
+    "generated": false
+  },
+  {
+    "slug": "charcoal-arched-logo-zip-hoodie",
+    "sku": "HF-HD025",
+    "title": "Charcoal Arched Logo Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Acid Wash",
+      "fit": "Oversized",
+      "color": "Charcoal"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An acid-washed zip hoodie with a cracked arched logo on the chest, shown in charcoal with other washes available.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "charcoal-arched-logo-zip-hoodie-mxz09tmxpv68",
+      "charcoal-arched-logo-zip-hoodie-mxz09us9sj60",
+      "charcoal-arched-logo-zip-hoodie-mxz09v3xcwpt",
+      "charcoal-arched-logo-zip-hoodie-mxz09vyj1n3h"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1230,
+    "generated": false
+  },
+  {
+    "slug": "washed-blue-chest-print-zip-hoodie",
+    "sku": "HF-HD026",
+    "title": "Washed Blue Chest Print Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Acid Wash",
+      "fit": "Relaxed",
+      "color": "Blue"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed blue zip hoodie with a small stacked chest print and a soft fleece finish.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "washed-blue-chest-print-zip-hoodie-mxz09w86156d",
+      "washed-blue-chest-print-zip-hoodie-mxz09wv3v77f",
+      "washed-blue-chest-print-zip-hoodie-mxz09xjt1xl0",
+      "washed-blue-chest-print-zip-hoodie-mxz09yms1w91"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1240,
+    "generated": false
+  },
+  {
+    "slug": "brown-patterned-lining-washed-hoodie",
+    "sku": "HF-HD027",
+    "title": "Brown Patterned-Lining Washed Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Acid Wash",
+      "fit": "Oversized",
+      "color": "Brown"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A brown acid-wash pullover hoodie with a patterned hood lining and a tonal gothic chest print.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "brown-patterned-lining-washed-hoodie-mxz0a0s94mlx",
+      "brown-patterned-lining-washed-hoodie-mxz0a0w414r0",
+      "brown-patterned-lining-washed-hoodie-mxz0a1voq266",
+      "brown-patterned-lining-washed-hoodie-mxz0a24h6vrf"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1250,
+    "generated": false
+  },
+  {
+    "slug": "marble-wash-college-hoodie",
+    "sku": "HF-HD028",
+    "title": "Marble Wash College Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Screen Print",
+      "fit": "Oversized",
+      "color": "Multicolor"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A cream and black marble-washed pullover hoodie with red arched college lettering.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "marble-wash-college-hoodie-mxz0a3m41f8g",
+      "marble-wash-college-hoodie-mxz0a43j1exx",
+      "marble-wash-college-hoodie-mxz0a5ve1nsp",
+      "marble-wash-college-hoodie-mxz0a5xl1kmw"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": true,
+    "order": 1260,
+    "generated": false
+  },
+  {
+    "slug": "brown-gothic-branch-zip-hoodie",
+    "sku": "HF-HD029",
+    "title": "Brown Gothic Branch Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Screen Print",
+      "fit": "Oversized",
+      "color": "Brown"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed brown zip hoodie with branching gothic artwork on the front and lettering down the sleeve.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "brown-gothic-branch-zip-hoodie-mxz0a73m31w2",
+      "brown-gothic-branch-zip-hoodie-mxz0a7n6spvu",
+      "brown-gothic-branch-zip-hoodie-mxz0a8bm131h"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1270,
+    "generated": false
+  },
+  {
+    "slug": "green-multi-patch-zip-hoodie",
+    "sku": "HF-HD030",
+    "title": "Green Multi-Patch Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Chenille Patch",
+      "fit": "Oversized",
+      "color": "Forest Green"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A dark green washed zip hoodie covered with letter, star and smiley patches and script embroidery.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "green-multi-patch-zip-hoodie-mxz0a9qr9326",
+      "green-multi-patch-zip-hoodie-mxz0aaa61wqm",
+      "green-multi-patch-zip-hoodie-mxz0abmj1koa"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1280,
+    "generated": false
+  },
+  {
+    "slug": "burgundy-rope-drawcord-zip-hoodie",
+    "sku": "HF-HD031",
+    "title": "Burgundy Rope Drawcord Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Relaxed",
+      "color": "Burgundy"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A burgundy cotton fleece zip hoodie with thick rope drawcords and small chest embroidery.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "burgundy-rope-drawcord-zip-hoodie-mxz0aaxg1do7",
+      "burgundy-rope-drawcord-zip-hoodie-mxz0abqw88fw",
+      "burgundy-rope-drawcord-zip-hoodie-mxz0acgl19ya"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1290,
+    "generated": false
+  },
+  {
+    "slug": "desert-camo-chenille-zip-hoodie",
+    "sku": "HF-HD032",
+    "title": "Desert Camo Chenille Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Cotton Fleece",
+      "craft": "Chenille Patch",
+      "fit": "Boxy",
+      "color": "Camo"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed desert camo zip hoodie with a script chest patch, front pockets and ribbed trims.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "desert-camo-chenille-zip-hoodie-mxz0ad5i9p6d",
+      "desert-camo-chenille-zip-hoodie-mxz0adplm3nk",
+      "desert-camo-chenille-zip-hoodie-mxz0afwz4ulc"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1300,
+    "generated": false
+  },
+  {
+    "slug": "navy-and-red-abstract-camo-zip-hoodie",
+    "sku": "HF-HD033",
+    "title": "Navy & Red Abstract Camo Zip Hoodie",
+    "category": "mens",
+    "subcategory": "mens-hoodies",
+    "attrs": {
+      "fabric": "Woven Poly-Cotton",
+      "craft": "All-Over Print",
+      "fit": "Boxy",
+      "color": "Multicolor"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A boxy zip hoodie with a navy, red and white abstract print and small chest embroidery.",
+    "body": [
+      "Use this hoodie as a starting point and change the color, wash, fabric weight, artwork and trims. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "navy-and-red-abstract-camo-zip-hoodie-mxz0afrs1bod",
+      "navy-and-red-abstract-camo-zip-hoodie-mxz0ag5h7h00",
+      "navy-and-red-abstract-camo-zip-hoodie-mxz0ah2k13u4"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1310,
+    "generated": false
+  },
+  {
+    "slug": "aqua-angled-letter-tracksuit",
+    "sku": "HF-TS017",
+    "title": "Aqua Angled Letter Tracksuit",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Poly-Cotton Knit",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Teal"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An aqua half-zip top and loose track pants set with angled red lettering on the chest and leg.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "210 GSM"
+      },
+      {
+        "label": "Neckline",
+        "value": "Half Zip"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "aqua-angled-letter-tracksuit-mxz0ai8c1pzv",
+      "aqua-angled-letter-tracksuit-mxz0aikcjvs7",
+      "aqua-angled-letter-tracksuit-mxz0ajwz1loz",
+      "aqua-angled-letter-tracksuit-mxz0ajt61otl"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1320,
+    "generated": false
+  },
+  {
+    "slug": "grey-piped-zip-hoodie-tracksuit",
+    "sku": "HF-TS018",
+    "title": "Grey Piped Zip Hoodie Tracksuit",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Cotton Fleece",
+      "craft": "Embroidery",
+      "fit": "Relaxed",
+      "color": "Grey"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A grey cotton fleece zip hoodie and wide-leg pants set with curved black piping and adjustable hems.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "grey-piped-zip-hoodie-tracksuit-mxz0akfypsew",
+      "grey-piped-zip-hoodie-tracksuit-mxz0al1z18nf",
+      "grey-piped-zip-hoodie-tracksuit-mxz0anfc1wha"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1330,
+    "generated": false
+  },
+  {
+    "slug": "charcoal-script-hoodie-and-baggy-pants-set",
+    "sku": "HF-TS019",
+    "title": "Charcoal Script Hoodie & Baggy Pants Set",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Cotton Fleece",
+      "craft": "Garment Wash",
+      "fit": "Relaxed",
+      "color": "Charcoal"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed charcoal zip hoodie and baggy sweatpants set with script chest artwork and long drawcords.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "300 GSM"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "charcoal-script-hoodie-and-baggy-pants-set-mxz0anit1vbw",
+      "charcoal-script-hoodie-and-baggy-pants-set-mxz0ao7qc4qe",
+      "charcoal-script-hoodie-and-baggy-pants-set-mxz0aoen1e0v",
+      "charcoal-script-hoodie-and-baggy-pants-set-mxz0aqu0csgo"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1340,
+    "generated": false
+  },
+  {
+    "slug": "dusty-rose-arched-logo-sweatsuit",
+    "sku": "HF-TS020",
+    "title": "Dusty Rose Arched Logo Sweatsuit",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Cotton Fleece",
+      "craft": "Garment Wash",
+      "fit": "Boxy",
+      "color": "Dusty Pink"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed dusty rose hoodie and sweatpants set with arched chest lettering and a matching logo on the leg.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "300 GSM"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "dusty-rose-arched-logo-sweatsuit-mxz0araii9gp",
+      "dusty-rose-arched-logo-sweatsuit-mxz0ar2qjb06",
+      "dusty-rose-arched-logo-sweatsuit-mxz0arnp15xq"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": true,
+    "order": 1350,
+    "generated": false
+  },
+  {
+    "slug": "lavender-raised-logo-sweatsuit",
+    "sku": "HF-TS021",
+    "title": "Lavender Raised Logo Sweatsuit",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Cotton Fleece",
+      "craft": "3D Puff Print",
+      "fit": "Boxy",
+      "color": "Purple"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A lavender cotton fleece hoodie and jogger set with a tonal raised logo on the chest.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "300 GSM"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "lavender-raised-logo-sweatsuit-mxz0atx41rox",
+      "lavender-raised-logo-sweatsuit-mxz0auyvn1tr",
+      "lavender-raised-logo-sweatsuit-mxz0av1c1nth"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1360,
+    "generated": false
+  },
+  {
+    "slug": "beige-waffle-half-zip-jogger-set",
+    "sku": "HF-TS022",
+    "title": "Beige Waffle Half-Zip Jogger Set",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Waffle Knit",
+      "craft": "Screen Print",
+      "fit": "Regular",
+      "color": "Sand"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A beige waffle-knit half-zip pullover and jogger set with small matching logos.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "300 GSM"
+      },
+      {
+        "label": "Neckline",
+        "value": "Half Zip"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "beige-waffle-half-zip-jogger-set-mxz0aw381jsx",
+      "beige-waffle-half-zip-jogger-set-mxz0awnqf3mz",
+      "beige-waffle-half-zip-jogger-set-mxz0b06cho4s"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1370,
+    "generated": false
+  },
+  {
+    "slug": "black-smoke-graphic-tracksuit",
+    "sku": "HF-TS023",
+    "title": "Black Smoke Graphic Tracksuit",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Black"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed black hoodie and loose sweatpants set with a smoke-like graphic running from chest to leg.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-smoke-graphic-tracksuit-mxz0azuwox2d",
+      "black-smoke-graphic-tracksuit-mxz0b10edteo",
+      "black-smoke-graphic-tracksuit-mxz0b1egdnwh"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1380,
+    "generated": false
+  },
+  {
+    "slug": "sky-blue-chenille-logo-sweatsuit",
+    "sku": "HF-TS024",
+    "title": "Sky Blue Chenille Logo Sweatsuit",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Cotton Fleece",
+      "craft": "Chenille Patch",
+      "fit": "Boxy",
+      "color": "Light Blue"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A sky blue cotton fleece hoodie and pants set with a large textured chest logo and matching leg patch.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "sky-blue-chenille-logo-sweatsuit-mxz0b2um12t7",
+      "sky-blue-chenille-logo-sweatsuit-mxz0b2ux191d",
+      "sky-blue-chenille-logo-sweatsuit-mxz0b48b13cb"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1390,
+    "generated": false
+  },
+  {
+    "slug": "sage-washed-zip-hoodie-set",
+    "sku": "HF-TS025",
+    "title": "Sage Washed Zip Hoodie Set",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Acid Wash",
+      "fit": "Relaxed",
+      "color": "Sage Green"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed sage zip hoodie and wide-leg sweatpants set with a plain, minimal look.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "sage-washed-zip-hoodie-set-mxz0b4891m0g",
+      "sage-washed-zip-hoodie-set-mxz0b4wx1voy",
+      "sage-washed-zip-hoodie-set-mxz0b69o1e9u"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1400,
+    "generated": false
+  },
+  {
+    "slug": "charcoal-and-grey-panel-track-set",
+    "sku": "HF-TS026",
+    "title": "Charcoal & Grey Panel Track Set",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Patchwork",
+      "fit": "Relaxed",
+      "color": "Charcoal"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A charcoal stand-collar jacket and wide-leg pants set with light grey side panels and piping.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "280 GSM"
+      },
+      {
+        "label": "Neckline",
+        "value": "Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "charcoal-and-grey-panel-track-set-mxz0b7vdspwr",
+      "charcoal-and-grey-panel-track-set-mxz0b7zo10k2",
+      "charcoal-and-grey-panel-track-set-mxz0b9391cqb"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1410,
+    "generated": false
+  },
+  {
+    "slug": "yellow-nylon-windbreaker-track-set",
+    "sku": "HF-TS027",
+    "title": "Yellow Nylon Windbreaker Track Set",
+    "category": "mens",
+    "subcategory": "mens-sets",
+    "attrs": {
+      "fabric": "Nylon",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Yellow"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A pale yellow nylon high-neck jacket and wide-leg pants set with slim contrast piping.",
+    "body": [
+      "Top and bottom are developed together so color and fabric match across the set. Colors, graphics, piping, labels and packaging can all be adapted to your brand."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Nylon"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "yellow-nylon-windbreaker-track-set-mxz0b9aqv2er",
+      "yellow-nylon-windbreaker-track-set-mxz0ba4k1001",
+      "yellow-nylon-windbreaker-track-set-mxz0balf1ksu"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1420,
+    "generated": false
+  },
+  {
+    "slug": "burgundy-contrast-stripe-bomber-jacket",
+    "sku": "HF-LJ009",
+    "title": "Burgundy Contrast Stripe Bomber Jacket",
+    "category": "mens",
+    "subcategory": "mens-leather",
+    "attrs": {
+      "fabric": "Leather-Look Fabric",
+      "craft": "Plain Dyed",
+      "fit": "Regular",
+      "color": "Burgundy"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A burgundy zip bomber with a leather look, dark vertical stripes and a stand collar.",
+    "body": [
+      "Choose the color, lining, hardware and logo treatment for your version. We send a sample so you can check the finish and fit before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "burgundy-contrast-stripe-bomber-jacket-mxz0bbpx8gy4",
+      "burgundy-contrast-stripe-bomber-jacket-mxz0bbyb17am",
+      "burgundy-contrast-stripe-bomber-jacket-mxz0bcu3fa07",
+      "burgundy-contrast-stripe-bomber-jacket-mxz0bf0hcisg"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1430,
+    "generated": false
+  },
+  {
+    "slug": "black-oversized-hooded-faux-leather-jacket",
+    "sku": "HF-LJ010",
+    "title": "Black Oversized Hooded Faux-Leather Jacket",
+    "category": "mens",
+    "subcategory": "mens-leather",
+    "attrs": {
+      "fabric": "PU Leather",
+      "craft": "Plain Dyed",
+      "fit": "Oversized",
+      "color": "Black"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A roomy black faux-leather zip jacket with a drawstring hood and elastic cuffs and hem.",
+    "body": [
+      "Choose the color, lining, hardware and logo treatment for your version. We send a sample so you can check the finish and fit before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "PU (Faux Leather)"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-oversized-hooded-faux-leather-jacket-mxz0bev7g4lr",
+      "black-oversized-hooded-faux-leather-jacket-mxz0bexkwtcb",
+      "black-oversized-hooded-faux-leather-jacket-mxz0bf6l11ve",
+      "black-oversized-hooded-faux-leather-jacket-mxz0bi3z8cti"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1440,
+    "generated": false
+  },
+  {
+    "slug": "vintage-brown-quilted-biker-jacket",
+    "sku": "HF-LJ011",
+    "title": "Vintage Brown Quilted Biker Jacket",
+    "category": "mens",
+    "subcategory": "mens-leather",
+    "attrs": {
+      "fabric": "Leather-Look Fabric",
+      "craft": "Distressed Finish",
+      "fit": "Regular",
+      "color": "Brown"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A brown biker jacket with a distressed finish, notched lapels, metal zippers and quilted shoulders.",
+    "body": [
+      "Choose the color, lining, hardware and logo treatment for your version. We send a sample so you can check the finish and fit before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Notched Lapel"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "vintage-brown-quilted-biker-jacket-mxz0bilx1xr0",
+      "vintage-brown-quilted-biker-jacket-mxz0bj0tfbv5",
+      "vintage-brown-quilted-biker-jacket-mxz0bk01g293"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1450,
+    "generated": false
+  },
+  {
+    "slug": "brown-and-cream-curved-panel-jacket",
+    "sku": "HF-LJ012",
+    "title": "Brown & Cream Curved Panel Jacket",
+    "category": "mens",
+    "subcategory": "mens-leather",
+    "attrs": {
+      "fabric": "Leather-Look Fabric",
+      "craft": "Patchwork",
+      "fit": "Regular",
+      "color": "Brown"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A vintage brown jacket with curved cream panels, a turn-down collar and a snap front.",
+    "body": [
+      "Choose the color, lining, hardware and logo treatment for your version. We send a sample so you can check the finish and fit before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "brown-and-cream-curved-panel-jacket-mxz0bkevqryp",
+      "brown-and-cream-curved-panel-jacket-mxz0blf6xgcv",
+      "brown-and-cream-curved-panel-jacket-mxz0bmz11eot",
+      "brown-and-cream-curved-panel-jacket-mxz0bn5oupxl"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": true,
+    "order": 1460,
+    "generated": false
+  },
+  {
+    "slug": "black-embroidered-aviator-jacket",
+    "sku": "HF-LJ013",
+    "title": "Black Embroidered Aviator Jacket",
+    "category": "mens",
+    "subcategory": "mens-leather",
+    "attrs": {
+      "fabric": "Leather-Look Fabric",
+      "craft": "Embroidery",
+      "fit": "Regular",
+      "color": "Black"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A distressed black zip jacket with a point collar, tonal chest embroidery and a zipped sleeve pocket.",
+    "body": [
+      "Choose the color, lining, hardware and logo treatment for your version. We send a sample so you can check the finish and fit before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-embroidered-aviator-jacket-mxz0bnb6mb60",
+      "black-embroidered-aviator-jacket-mxz0bnv811tn",
+      "black-embroidered-aviator-jacket-mxz0bqfukhy7"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1470,
+    "generated": false
+  },
+  {
+    "slug": "dark-brown-embossed-back-bomber-jacket",
+    "sku": "HF-LJ014",
+    "title": "Dark Brown Embossed Back Bomber Jacket",
+    "category": "mens",
+    "subcategory": "mens-leather",
+    "attrs": {
+      "fabric": "Leather-Look Fabric",
+      "craft": "Embossed Logo",
+      "fit": "Regular",
+      "color": "Brown"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A dark brown snap-front bomber with a turn-down collar, embossed back artwork and an elastic hem.",
+    "body": [
+      "Choose the color, lining, hardware and logo treatment for your version. We send a sample so you can check the finish and fit before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "dark-brown-embossed-back-bomber-jacket-mxz0bq6s1kv0",
+      "dark-brown-embossed-back-bomber-jacket-mxz0bqcpmm4l",
+      "dark-brown-embossed-back-bomber-jacket-mxz0bqrxszn8"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1480,
+    "generated": false
+  },
+  {
+    "slug": "cognac-distressed-moto-jacket",
+    "sku": "HF-LJ015",
+    "title": "Cognac Distressed Moto Jacket",
+    "category": "mens",
+    "subcategory": "mens-leather",
+    "attrs": {
+      "fabric": "PU Leather",
+      "craft": "Distressed Finish",
+      "fit": "Regular",
+      "color": "Brown"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A cognac faux-leather moto jacket with a snap stand collar, metal zippers and shoulder stitching.",
+    "body": [
+      "Choose the color, lining, hardware and logo treatment for your version. We send a sample so you can check the finish and fit before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "PU (Faux Leather)"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "cognac-distressed-moto-jacket-mxz0bsgpbz7y",
+      "cognac-distressed-moto-jacket-mxz0bsxsnk1m",
+      "cognac-distressed-moto-jacket-mxz0bupf1dhq"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1490,
+    "generated": false
+  },
+  {
+    "slug": "dark-green-quilted-biker-jacket",
+    "sku": "HF-LJ016",
+    "title": "Dark Green Quilted Biker Jacket",
+    "category": "mens",
+    "subcategory": "mens-leather",
+    "attrs": {
+      "fabric": "PU Leather",
+      "craft": "Garment Wash",
+      "fit": "Regular",
+      "color": "Forest Green"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A dark green faux-leather biker jacket with a stand collar, zip pockets and quilted sleeve panels.",
+    "body": [
+      "Choose the color, lining, hardware and logo treatment for your version. We send a sample so you can check the finish and fit before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "PU (Faux Leather)"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "dark-green-quilted-biker-jacket-mxz0bu8s1fz8",
+      "dark-green-quilted-biker-jacket-mxz0bv301x8m",
+      "dark-green-quilted-biker-jacket-mxz0bvmx1poj"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1500,
+    "generated": false
+  },
+  {
+    "slug": "white-waffle-back-print-sweatshirt",
+    "sku": "HF-SS008",
+    "title": "White Waffle Back Print Sweatshirt",
+    "category": "mens",
+    "subcategory": "mens-sweatshirts",
+    "attrs": {
+      "fabric": "Waffle Knit",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Off White"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An off-white waffle-knit crewneck with a small chest print and a large vintage-style back print.",
+    "body": [
+      "Change the color, wash, neckline or graphic to suit your drop. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "white-waffle-back-print-sweatshirt-mxz0bwbs1qal",
+      "white-waffle-back-print-sweatshirt-mxz0bwu9d2hb",
+      "white-waffle-back-print-sweatshirt-mxz0bxl6cm8d"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1510,
+    "generated": false
+  },
+  {
+    "slug": "lime-racing-half-zip-performance-top",
+    "sku": "HF-SS009",
+    "title": "Lime Racing Half-Zip Performance Top",
+    "category": "mens",
+    "subcategory": "mens-sweatshirts",
+    "attrs": {
+      "fabric": "Polyester-Spandex Knit",
+      "craft": "Full Sublimation",
+      "fit": "Regular",
+      "color": "Multicolor"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A lightweight half-zip training top with lime, black and white racing panels and contrast piping.",
+    "body": [
+      "Change the color, wash, neckline or graphic to suit your drop. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Nylon"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Half Zip"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "lime-racing-half-zip-performance-top-mxz0by611ls6",
+      "lime-racing-half-zip-performance-top-mxz0byti7ytc",
+      "lime-racing-half-zip-performance-top-mxz0bzyw18fe"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1520,
+    "generated": false
+  },
+  {
+    "slug": "teal-quarter-zip-fleece-sweatshirt",
+    "sku": "HF-SS010",
+    "title": "Teal Quarter-Zip Fleece Sweatshirt",
+    "category": "mens",
+    "subcategory": "mens-sweatshirts",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Plain Dyed",
+      "fit": "Relaxed",
+      "color": "Teal"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A plain deep teal quarter-zip sweatshirt with a stand collar, raglan sleeves and ribbed trims.",
+    "body": [
+      "Change the color, wash, neckline or graphic to suit your drop. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Quarter Zip"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "teal-quarter-zip-fleece-sweatshirt-mxz0c03s1x46",
+      "teal-quarter-zip-fleece-sweatshirt-mxz0c06w1aki",
+      "teal-quarter-zip-fleece-sweatshirt-mxz0c0zfbanv"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1530,
+    "generated": false
+  },
+  {
+    "slug": "olive-leaf-sherpa-quarter-zip",
+    "sku": "HF-SS011",
+    "title": "Olive Leaf Sherpa Quarter-Zip",
+    "category": "mens",
+    "subcategory": "mens-sweatshirts",
+    "attrs": {
+      "fabric": "Sherpa Fleece",
+      "craft": "All-Over Print",
+      "fit": "Relaxed",
+      "color": "Olive"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A heavyweight sherpa quarter-zip with an olive and brown leaf-style pattern and elbow panels.",
+    "body": [
+      "Change the color, wash, neckline or graphic to suit your drop. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Quarter Zip"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "olive-leaf-sherpa-quarter-zip-mxz0c2cm11ll",
+      "olive-leaf-sherpa-quarter-zip-mxz0c2osbp9h",
+      "olive-leaf-sherpa-quarter-zip-mxz0c46y14eu"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": true,
+    "order": 1540,
+    "generated": false
+  },
+  {
+    "slug": "washed-stripe-logo-crewneck-sweatshirt",
+    "sku": "HF-SS012",
+    "title": "Washed Stripe Logo Crewneck Sweatshirt",
+    "category": "mens",
+    "subcategory": "mens-sweatshirts",
+    "attrs": {
+      "fabric": "Cotton-Blend Jersey",
+      "craft": "Screen Print",
+      "fit": "Oversized",
+      "color": "Multicolor"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An oversized charcoal and beige striped crewneck with a distressed chest print and washed finish.",
+    "body": [
+      "Change the color, wash, neckline or graphic to suit your drop. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "washed-stripe-logo-crewneck-sweatshirt-mxz0c3r2f9h2",
+      "washed-stripe-logo-crewneck-sweatshirt-mxz0c4i61tfl",
+      "washed-stripe-logo-crewneck-sweatshirt-mxz0c5f2we98"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1550,
+    "generated": false
+  },
+  {
+    "slug": "brown-waffle-open-collar-sweatshirt",
+    "sku": "HF-SS013",
+    "title": "Brown Waffle Open-Collar Sweatshirt",
+    "category": "mens",
+    "subcategory": "mens-sweatshirts",
+    "attrs": {
+      "fabric": "Waffle Knit",
+      "craft": "Acid Wash",
+      "fit": "Relaxed",
+      "color": "Brown"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed brown waffle-knit polo sweatshirt with an open collar and contrast seam stitching.",
+    "body": [
+      "Change the color, wash, neckline or graphic to suit your drop. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Polo Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "brown-waffle-open-collar-sweatshirt-mxz0c5w4uu3p",
+      "brown-waffle-open-collar-sweatshirt-mxz0c6g8qklo",
+      "brown-waffle-open-collar-sweatshirt-mxz0c8i1voyy"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1560,
+    "generated": false
+  },
+  {
+    "slug": "olive-waffle-quarter-zip-sweatshirt",
+    "sku": "HF-SS014",
+    "title": "Olive Waffle Quarter-Zip Sweatshirt",
+    "category": "mens",
+    "subcategory": "mens-sweatshirts",
+    "attrs": {
+      "fabric": "Waffle Knit",
+      "craft": "Embroidery",
+      "fit": "Regular",
+      "color": "Olive"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An olive waffle-knit quarter-zip with a stand collar and small chest embroidery.",
+    "body": [
+      "Change the color, wash, neckline or graphic to suit your drop. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Quarter Zip"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "olive-waffle-quarter-zip-sweatshirt-mxz0c841j2hv",
+      "olive-waffle-quarter-zip-sweatshirt-mxz0c9qh1hpw",
+      "olive-waffle-quarter-zip-sweatshirt-mxz0caqm1kxr"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1570,
+    "generated": false
+  },
+  {
+    "slug": "cream-logo-polo-sweatshirt",
+    "sku": "HF-SS015",
+    "title": "Cream Logo Polo Sweatshirt",
+    "category": "mens",
+    "subcategory": "mens-sweatshirts",
+    "attrs": {
+      "fabric": "Cotton-Blend Jersey",
+      "craft": "Screen Print",
+      "fit": "Oversized",
+      "color": "Off White"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A cream polo sweatshirt with a yoke seam, ribbed cuffs and an arched chest print.",
+    "body": [
+      "Change the color, wash, neckline or graphic to suit your drop. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Polo Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "cream-logo-polo-sweatshirt-mxz0capnspoy",
+      "cream-logo-polo-sweatshirt-mxz0catq16hx",
+      "cream-logo-polo-sweatshirt-mxz0cbpgqwdz"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1580,
+    "generated": false
+  },
+  {
+    "slug": "black-crackle-print-sweatshirt",
+    "sku": "HF-SS016",
+    "title": "Black Crackle Print Sweatshirt",
+    "category": "mens",
+    "subcategory": "mens-sweatshirts",
+    "attrs": {
+      "fabric": "Cotton-Blend Terry",
+      "craft": "All-Over Print",
+      "fit": "Relaxed",
+      "color": "Black"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A black crewneck sweatshirt with a fine crackle-line print and a small chest logo.",
+    "body": [
+      "Change the color, wash, neckline or graphic to suit your drop. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-crackle-print-sweatshirt-mxz0ccjr1u5q",
+      "black-crackle-print-sweatshirt-mxz0ccxmwzdl",
+      "black-crackle-print-sweatshirt-mxz0ce28gfy2"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1590,
+    "generated": false
+  },
+  {
+    "slug": "burgundy-tonal-print-polo-sweatshirt",
+    "sku": "HF-SS017",
+    "title": "Burgundy Tonal Print Polo Sweatshirt",
+    "category": "mens",
+    "subcategory": "mens-sweatshirts",
+    "attrs": {
+      "fabric": "Cotton Fleece",
+      "craft": "All-Over Print",
+      "fit": "Oversized",
+      "color": "Burgundy"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A burgundy fleece polo sweatshirt with a tonal all-over print and a solid collar, cuffs and hem.",
+    "body": [
+      "Change the color, wash, neckline or graphic to suit your drop. We can add your neck label, hangtag and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Polo Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "burgundy-tonal-print-polo-sweatshirt-mxz0ce9nvi64",
+      "burgundy-tonal-print-polo-sweatshirt-mxz0ceqb1e5w",
+      "burgundy-tonal-print-polo-sweatshirt-mxz0cfxfg1b0"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1600,
+    "generated": false
+  },
+  {
+    "slug": "charcoal-and-olive-layered-graphic-tee",
+    "sku": "HF-TP010",
+    "title": "Charcoal & Olive Layered Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Charcoal"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed charcoal tee with layered olive long sleeves and a distressed abstract print.",
+    "body": [
+      "Choose your own color, fabric weight, print or embroidery, and finish it with your neck label and hangtag."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "charcoal-and-olive-layered-graphic-tee-mxz0cgoq13ki",
+      "charcoal-and-olive-layered-graphic-tee-mxz0cgx76y1y",
+      "charcoal-and-olive-layered-graphic-tee-mxz0ciuq14at"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1610,
+    "generated": false
+  },
+  {
+    "slug": "cream-waffle-star-graphic-long-sleeve-tee",
+    "sku": "HF-TP011",
+    "title": "Cream Waffle Star Graphic Long Sleeve Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "Waffle Knit",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Off White"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A cream waffle-knit long sleeve tee with racing-style star artwork on the chest and sleeves.",
+    "body": [
+      "Choose your own color, fabric weight, print or embroidery, and finish it with your neck label and hangtag."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "cream-waffle-star-graphic-long-sleeve-tee-mxz0cj351ei7",
+      "cream-waffle-star-graphic-long-sleeve-tee-mxz0cju91d4j",
+      "cream-waffle-star-graphic-long-sleeve-tee-mxz0cl7v1qe0",
+      "cream-waffle-star-graphic-long-sleeve-tee-mxz0cmgk1kjs"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1620,
+    "generated": false
+  },
+  {
+    "slug": "olive-tonal-graphic-tee",
+    "sku": "HF-TP012",
+    "title": "Olive Tonal Graphic Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Oversized",
+      "color": "Olive"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An olive heavyweight cotton tee with a tonal outline chest graphic and drop shoulders.",
+    "body": [
+      "Choose your own color, fabric weight, print or embroidery, and finish it with your neck label and hangtag."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "olive-tonal-graphic-tee-mxz0clyt175f",
+      "olive-tonal-graphic-tee-mxz0cm6d1cvs",
+      "olive-tonal-graphic-tee-mxz0cn8l1e28"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1630,
+    "generated": false
+  },
+  {
+    "slug": "gold-and-navy-number-07-sports-tee",
+    "sku": "HF-TP013",
+    "title": "Gold & Navy Number 07 Sports Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Oversized",
+      "color": "Yellow"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A gold and navy jersey-style cotton tee with printed numbers, striped sleeves and lightning side graphics.",
+    "body": [
+      "Choose your own color, fabric weight, print or embroidery, and finish it with your neck label and hangtag."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "gold-and-navy-number-07-sports-tee-mxz0co2n1109",
+      "gold-and-navy-number-07-sports-tee-mxz0co5u1kiv",
+      "gold-and-navy-number-07-sports-tee-mxz0cpg51m8i"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": true,
+    "order": 1640,
+    "generated": false
+  },
+  {
+    "slug": "black-flame-sleeve-long-sleeve-polo",
+    "sku": "HF-TP014",
+    "title": "Black Flame Sleeve Long Sleeve Polo",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "Cotton Jersey",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Black"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed black long sleeve polo with a vintage chest print, flame sleeve graphics and contrast piping.",
+    "body": [
+      "Choose your own color, fabric weight, print or embroidery, and finish it with your neck label and hangtag."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Polo Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "Custom Sizing Available"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-flame-sleeve-long-sleeve-polo-mxz0cp9615m0",
+      "black-flame-sleeve-long-sleeve-polo-mxz0cqucyrf2",
+      "black-flame-sleeve-long-sleeve-polo-mxz0crjb1oie",
+      "black-flame-sleeve-long-sleeve-polo-mxz0crvq1kjv"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1650,
+    "generated": false
+  },
+  {
+    "slug": "pink-and-blue-mesh-training-jersey",
+    "sku": "HF-TP015",
+    "title": "Pink & Blue Mesh Training Jersey",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "Polyester-Spandex Knit",
+      "craft": "Full Sublimation",
+      "fit": "Regular",
+      "color": "Multicolor"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A long sleeve training jersey with pink and blue side panels, mesh inserts and a sublimated chest logo.",
+    "body": [
+      "Choose your own color, fabric weight, print or embroidery, and finish it with your neck label and hangtag."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Mock Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "pink-and-blue-mesh-training-jersey-mxz0ct22119r",
+      "pink-and-blue-mesh-training-jersey-mxz0csex1g8j",
+      "pink-and-blue-mesh-training-jersey-mxz0ctlslodi",
+      "pink-and-blue-mesh-training-jersey-mxz0cu0m1fy2"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1660,
+    "generated": false
+  },
+  {
+    "slug": "grey-and-green-raglan-long-sleeve-tee",
+    "sku": "HF-TP016",
+    "title": "Grey & Green Raglan Long Sleeve Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "Cotton Jersey",
+      "craft": "Embroidery",
+      "fit": "Relaxed",
+      "color": "Grey"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A grey cotton jersey raglan tee with forest green sleeves and a small embroidered chest logo.",
+    "body": [
+      "Choose your own color, fabric weight, print or embroidery, and finish it with your neck label and hangtag."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "grey-and-green-raglan-long-sleeve-tee-mxz0cu4a1y7z",
+      "grey-and-green-raglan-long-sleeve-tee-mxz0cuaf1lci",
+      "grey-and-green-raglan-long-sleeve-tee-mxz0cvtw1wlg"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1670,
+    "generated": false
+  },
+  {
+    "slug": "cream-and-green-waffle-raglan-tee",
+    "sku": "HF-TP017",
+    "title": "Cream & Green Waffle Raglan Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "Waffle Knit",
+      "craft": "Embroidery",
+      "fit": "Relaxed",
+      "color": "Off White"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A cream waffle-knit raglan with green sleeves, white side stripes and small chest embroidery.",
+    "body": [
+      "Choose your own color, fabric weight, print or embroidery, and finish it with your neck label and hangtag."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "cream-and-green-waffle-raglan-tee-mxz0cvsp1rw5",
+      "cream-and-green-waffle-raglan-tee-mxz0cvsw1634",
+      "cream-and-green-waffle-raglan-tee-mxz0cvzu17x4"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1680,
+    "generated": false
+  },
+  {
+    "slug": "black-and-cream-star-raglan-tee",
+    "sku": "HF-TP018",
+    "title": "Black & Cream Star Raglan Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "Waffle Knit",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Black"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A black waffle-knit raglan tee with cream sleeves and a sketched star print.",
+    "body": [
+      "Choose your own color, fabric weight, print or embroidery, and finish it with your neck label and hangtag."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-and-cream-star-raglan-tee-mxz0cwlb1v5d",
+      "black-and-cream-star-raglan-tee-mxz0cwut14lj",
+      "black-and-cream-star-raglan-tee-mxz0cy4k1sgv"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1690,
+    "generated": false
+  },
+  {
+    "slug": "washed-charcoal-star-print-tee",
+    "sku": "HF-TP019",
+    "title": "Washed Charcoal Star Print Tee",
+    "category": "mens",
+    "subcategory": "mens-tees",
+    "attrs": {
+      "fabric": "Cotton Jersey",
+      "craft": "Acid Wash",
+      "fit": "Oversized",
+      "color": "Charcoal"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An oversized acid-wash cotton tee with a distressed star graphic and drop shoulders.",
+    "body": [
+      "Choose your own color, fabric weight, print or embroidery, and finish it with your neck label and hangtag."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "washed-charcoal-star-print-tee-mxz0cyf3sb69",
+      "washed-charcoal-star-print-tee-mxz0cyri1wyx",
+      "washed-charcoal-star-print-tee-mxz0cz1j814s",
+      "washed-charcoal-star-print-tee-mxz0czya72oh"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1700,
+    "generated": false
+  },
+  {
+    "slug": "tan-suede-feel-snap-jacket",
+    "sku": "HF-OW011",
+    "title": "Tan Suede-Feel Snap Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Suede-Finish Fabric",
+      "craft": "Embroidery",
+      "fit": "Relaxed",
+      "color": "Brown"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A tan suede-feel jacket with a pointed collar, a snap front and tonal chest embroidery.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "tan-suede-feel-snap-jacket-mxz0d0931uo3",
+      "tan-suede-feel-snap-jacket-mxz0d0i9sunb",
+      "tan-suede-feel-snap-jacket-mxz0d11wc70y",
+      "tan-suede-feel-snap-jacket-mxz0d1kj1o3v"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1710,
+    "generated": false
+  },
+  {
+    "slug": "slate-blue-hooded-softshell-jacket",
+    "sku": "HF-OW012",
+    "title": "Slate Blue Hooded Softshell Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Softshell",
+      "craft": "Screen Print",
+      "fit": "Regular",
+      "color": "Blue"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A slate blue hooded softshell jacket with a checked lining and zipped chest and side pockets.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "slate-blue-hooded-softshell-jacket-mxz0d1uiirta",
+      "slate-blue-hooded-softshell-jacket-mxz0d24k1fgt",
+      "slate-blue-hooded-softshell-jacket-mxz0d2n11ikt",
+      "slate-blue-hooded-softshell-jacket-mxz0d3981wty"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1720,
+    "generated": false
+  },
+  {
+    "slug": "dark-brown-corduroy-zip-jacket",
+    "sku": "HF-OW013",
+    "title": "Dark Brown Corduroy Zip Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Corduroy",
+      "craft": "Plain Dyed",
+      "fit": "Boxy",
+      "color": "Brown"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A dark brown corduroy zip jacket with a point collar, patch pocket and small woven label.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "dark-brown-corduroy-zip-jacket-mxz0d3k9igt0",
+      "dark-brown-corduroy-zip-jacket-mxz0d44f1wbu",
+      "dark-brown-corduroy-zip-jacket-mxz0d4db1o85",
+      "dark-brown-corduroy-zip-jacket-mxz0d4t113j5"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1730,
+    "generated": false
+  },
+  {
+    "slug": "green-fleece-jacket-with-woven-yoke",
+    "sku": "HF-OW014",
+    "title": "Green Fleece Jacket with Woven Yoke",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Sherpa Fleece",
+      "craft": "Patchwork",
+      "fit": "Regular",
+      "color": "Forest Green"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A dark green textured fleece jacket with a woven yoke, stand collar and zipped pockets.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "green-fleece-jacket-with-woven-yoke-mxz0d59i6lvo",
+      "green-fleece-jacket-with-woven-yoke-mxz0d5q0e3bs",
+      "green-fleece-jacket-with-woven-yoke-mxz0d6hrel52",
+      "green-fleece-jacket-with-woven-yoke-mxz0d6vb1ipw"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1740,
+    "generated": false
+  },
+  {
+    "slug": "black-hooded-corduroy-jacket",
+    "sku": "HF-OW015",
+    "title": "Black Hooded Corduroy Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Corduroy",
+      "craft": "Garment Wash",
+      "fit": "Relaxed",
+      "color": "Black"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed black corduroy jacket with a hood, angled zip pockets and an elastic hem.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-hooded-corduroy-jacket-mxz0d7o553ud",
+      "black-hooded-corduroy-jacket-mxz0d7uvb4mf",
+      "black-hooded-corduroy-jacket-mxz0d8ml87bd"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1750,
+    "generated": false
+  },
+  {
+    "slug": "olive-and-black-hooded-softshell-jacket",
+    "sku": "HF-OW016",
+    "title": "Olive & Black Hooded Softshell Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Softshell",
+      "craft": "Patchwork",
+      "fit": "Regular",
+      "color": "Olive"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An olive hooded softshell jacket with black side panels, a zipped chest pocket and adjustable cuffs.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Hood",
+        "value": "Yes"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "olive-and-black-hooded-softshell-jacket-mxz0d8u11gv4",
+      "olive-and-black-hooded-softshell-jacket-mxz0d9fpxdzp",
+      "olive-and-black-hooded-softshell-jacket-mxz0d9rp10mb"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1760,
+    "generated": false
+  },
+  {
+    "slug": "brown-spot-pattern-collared-jacket",
+    "sku": "HF-OW017",
+    "title": "Brown Spot Pattern Collared Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Wool-Feel Fabric",
+      "craft": "All-Over Print",
+      "fit": "Regular",
+      "color": "Brown"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A brown brushed jacket with an irregular cream spot pattern, a contrast collar and patch pockets.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Wool / Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "brown-spot-pattern-collared-jacket-mxz0dafx81ly",
+      "brown-spot-pattern-collared-jacket-mxz0darpfq52",
+      "brown-spot-pattern-collared-jacket-mxz0db9hfolq",
+      "brown-spot-pattern-collared-jacket-mxz0dc9q1jxw"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1770,
+    "generated": false
+  },
+  {
+    "slug": "rust-flame-suede-feel-jacket",
+    "sku": "HF-OW018",
+    "title": "Rust Flame Suede-Feel Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Suede-Finish Fabric",
+      "craft": "Applique",
+      "fit": "Regular",
+      "color": "Brown"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A rust-brown suede-feel zip jacket with a point collar and tonal flame details.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "rust-flame-suede-feel-jacket-mxz0dcqq1s46",
+      "rust-flame-suede-feel-jacket-mxz0dd3uvlrq",
+      "rust-flame-suede-feel-jacket-mxz0deaz10tj"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1780,
+    "generated": false
+  },
+  {
+    "slug": "washed-blue-back-print-utility-jacket",
+    "sku": "HF-OW019",
+    "title": "Washed Blue Back Print Utility Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Washed Cotton Twill",
+      "craft": "Screen Print",
+      "fit": "Regular",
+      "color": "Light Blue"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed light blue twill zip jacket with a navy contrast collar and a large industrial back print.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "washed-blue-back-print-utility-jacket-mxz0deixwizv",
+      "washed-blue-back-print-utility-jacket-mxz0dex3c3qw",
+      "washed-blue-back-print-utility-jacket-mxz0dfkc1mmx"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1790,
+    "generated": false
+  },
+  {
+    "slug": "brown-paint-splatter-work-jacket",
+    "sku": "HF-OW020",
+    "title": "Brown Paint-Splatter Work Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Cotton Canvas",
+      "craft": "Distressed Finish",
+      "fit": "Regular",
+      "color": "Brown"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A brown canvas work jacket with a corduroy collar, chest patch and light paint-splatter finish.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "brown-paint-splatter-work-jacket-mxz0dg0ten0h",
+      "brown-paint-splatter-work-jacket-mxz0dgj417ad",
+      "brown-paint-splatter-work-jacket-mxz0dhsx1042"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1800,
+    "generated": false
+  },
+  {
+    "slug": "washed-plum-patchwork-denim-jacket",
+    "sku": "HF-OW021",
+    "title": "Washed Plum Patchwork Denim Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Washed Denim",
+      "craft": "Applique",
+      "fit": "Boxy",
+      "color": "Burgundy"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed plum denim zip jacket with appliqued picture patches, script lettering and number details.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "washed-plum-patchwork-denim-jacket-mxz0diof1mxa",
+      "washed-plum-patchwork-denim-jacket-mxz0dizh1dlr",
+      "washed-plum-patchwork-denim-jacket-mxz0djipp631",
+      "washed-plum-patchwork-denim-jacket-mxz0dks71car"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1810,
+    "generated": false
+  },
+  {
+    "slug": "blue-denim-jacket-with-tan-collar",
+    "sku": "HF-OW022",
+    "title": "Blue Denim Jacket with Tan Collar",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Washed Denim",
+      "craft": "Acid Wash",
+      "fit": "Relaxed",
+      "color": "Blue"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed blue denim zip jacket with a tan contrast collar and slanted welt pockets.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "blue-denim-jacket-with-tan-collar-mxz0dkz0i2za",
+      "blue-denim-jacket-with-tan-collar-mxz0dl7pv2sd",
+      "blue-denim-jacket-with-tan-collar-mxz0dmbj12ge"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1820,
+    "generated": false
+  },
+  {
+    "slug": "olive-washed-denim-trucker-jacket",
+    "sku": "HF-OW023",
+    "title": "Olive Washed Denim Trucker Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Washed Denim",
+      "craft": "Garment Wash",
+      "fit": "Regular",
+      "color": "Olive"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An olive washed denim trucker jacket with a button front and two chest flap pockets.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "olive-washed-denim-trucker-jacket-mxz0dmr71xl8",
+      "olive-washed-denim-trucker-jacket-mxz0dmzd1etf",
+      "olive-washed-denim-trucker-jacket-mxz0do1l193r"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1830,
+    "generated": false
+  },
+  {
+    "slug": "charcoal-shooting-star-applique-jacket",
+    "sku": "HF-OW024",
+    "title": "Charcoal Shooting Star Applique Jacket",
+    "category": "mens",
+    "subcategory": "mens-outerwear",
+    "attrs": {
+      "fabric": "Washed Cotton Twill",
+      "craft": "Applique",
+      "fit": "Boxy",
+      "color": "Charcoal"
+    },
+    "moq": "20 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed charcoal zip jacket with a point collar and large tan shooting star appliques.",
+    "body": [
+      "Fabric, color, lining, hardware and artwork can be adapted to your design. We send a sample so you can check fit and finish before bulk production."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Turn-Down Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "charcoal-shooting-star-applique-jacket-mxz0dore16zj",
+      "charcoal-shooting-star-applique-jacket-mxz0dpgl8hu1",
+      "charcoal-shooting-star-applique-jacket-mxz0dqbcuioc",
+      "charcoal-shooting-star-applique-jacket-mxz0dqkj1xy4"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": true,
+    "order": 1840,
+    "generated": false
+  },
+  {
+    "slug": "taupe-side-zip-flared-sweatpants",
+    "sku": "HF-PT007",
+    "title": "Taupe Side-Zip Flared Sweatpants",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Garment Wash",
+      "fit": "Relaxed",
+      "color": "Grey"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Taupe flared sweatpants with zipped side slits at the hem, shaped knees and a drawstring waist.",
+    "body": [
+      "Change the leg shape, color, wash, artwork and drawcord to match your collection, and add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "taupe-side-zip-flared-sweatpants-mxz0dqxa10h3",
+      "taupe-side-zip-flared-sweatpants-mxz0drj9kuv1",
+      "taupe-side-zip-flared-sweatpants-mxz0ds6gmfin",
+      "taupe-side-zip-flared-sweatpants-mxz0dt0q11kc"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1850,
+    "generated": false
+  },
+  {
+    "slug": "sand-raised-logo-wide-leg-pants",
+    "sku": "HF-PT008",
+    "title": "Sand Raised Logo Wide-Leg Pants",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Embroidery",
+      "fit": "Relaxed",
+      "color": "Sand"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Sand wide-leg fleece pants with tonal raised lettering down one leg and a drawstring waist.",
+    "body": [
+      "Change the leg shape, color, wash, artwork and drawcord to match your collection, and add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "sand-raised-logo-wide-leg-pants-mxz0dt976c4h",
+      "sand-raised-logo-wide-leg-pants-mxz0dtl01bsg",
+      "sand-raised-logo-wide-leg-pants-mxz0dua5dc4p",
+      "sand-raised-logo-wide-leg-pants-mxz0duoormeq"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1860,
+    "generated": false
+  },
+  {
+    "slug": "cream-side-logo-wide-leg-sweatpants",
+    "sku": "HF-PT009",
+    "title": "Cream Side Logo Wide-Leg Sweatpants",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Off White"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Cream wide-leg sweatpants with a tonal printed logo running down the side.",
+    "body": [
+      "Change the leg shape, color, wash, artwork and drawcord to match your collection, and add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "cream-side-logo-wide-leg-sweatpants-mxz0duq6tqr9",
+      "cream-side-logo-wide-leg-sweatpants-mxz0dv6f6c4a",
+      "cream-side-logo-wide-leg-sweatpants-mxz0dw5l1jak"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1870,
+    "generated": false
+  },
+  {
+    "slug": "black-and-burgundy-glossy-track-pants",
+    "sku": "HF-PT010",
+    "title": "Black & Burgundy Glossy Track Pants",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "fabric": "Nylon",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Black"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Glossy black wide-leg track pants with burgundy side inserts, contrast piping and a side logo print.",
+    "body": [
+      "Change the leg shape, color, wash, artwork and drawcord to match your collection, and add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Nylon"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-and-burgundy-glossy-track-pants-mxz0dwdaly21",
+      "black-and-burgundy-glossy-track-pants-mxz0dx0zrb11",
+      "black-and-burgundy-glossy-track-pants-mxz0dxc217hn"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1880,
+    "generated": false
+  },
+  {
+    "slug": "washed-grey-spike-applique-sweatpants",
+    "sku": "HF-PT011",
+    "title": "Washed Grey Spike Applique Sweatpants",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Applique",
+      "fit": "Relaxed",
+      "color": "Grey"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Washed light grey wide-leg sweatpants with black spike-shaped applique panels on both legs.",
+    "body": [
+      "Change the leg shape, color, wash, artwork and drawcord to match your collection, and add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "washed-grey-spike-applique-sweatpants-mxz0dxy3gado",
+      "washed-grey-spike-applique-sweatpants-mxz0dyaf3bny",
+      "washed-grey-spike-applique-sweatpants-mxz0dys417e4",
+      "washed-grey-spike-applique-sweatpants-mxz0dz3p18fn"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": true,
+    "order": 1890,
+    "generated": false
+  },
+  {
+    "slug": "black-distressed-print-flared-sweatpants",
+    "sku": "HF-PT012",
+    "title": "Black Distressed Print Flared Sweatpants",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Black"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Washed black flared sweatpants with distressed lettering printed down the front of both legs.",
+    "body": [
+      "Change the leg shape, color, wash, artwork and drawcord to match your collection, and add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "black-distressed-print-flared-sweatpants-mxz0dznyt0cf",
+      "black-distressed-print-flared-sweatpants-mxz0dzxx2or8",
+      "black-distressed-print-flared-sweatpants-mxz0e0qx61da"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1900,
+    "generated": false
+  },
+  {
+    "slug": "blue-nylon-wide-leg-pants",
+    "sku": "HF-PT013",
+    "title": "Blue Nylon Wide-Leg Pants",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "fabric": "Nylon",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Blue"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Lightweight blue nylon pants with a wide leg, elastic waist and a small printed logo on the thigh.",
+    "body": [
+      "Change the leg shape, color, wash, artwork and drawcord to match your collection, and add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Nylon"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "blue-nylon-wide-leg-pants-mxz0e12w1fpx",
+      "blue-nylon-wide-leg-pants-mxz0e1kd129m",
+      "blue-nylon-wide-leg-pants-mxz0e2503p5c"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1910,
+    "generated": false
+  },
+  {
+    "slug": "grey-frayed-hem-distressed-sweatpants",
+    "sku": "HF-PT014",
+    "title": "Grey Frayed-Hem Distressed Sweatpants",
+    "category": "mens",
+    "subcategory": "mens-pants",
+    "attrs": {
+      "fabric": "Cotton-Blend Fleece",
+      "craft": "Distressed Finish",
+      "fit": "Relaxed",
+      "color": "Grey"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Acid-washed grey baggy sweatpants with ripped details, a rope drawcord and frayed hems.",
+    "body": [
+      "Change the leg shape, color, wash, artwork and drawcord to match your collection, and add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "S - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "grey-frayed-hem-distressed-sweatpants-mxz0e2du1u42",
+      "grey-frayed-hem-distressed-sweatpants-mxz0e3701i0e",
+      "grey-frayed-hem-distressed-sweatpants-mxz0e3vk9j89"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1920,
+    "generated": false
+  },
+  {
+    "slug": "purple-half-zip-and-shorts-track-set",
+    "sku": "HF-SH007",
+    "title": "Purple Half-Zip & Shorts Track Set",
+    "category": "mens",
+    "subcategory": "mens-shorts",
+    "attrs": {
+      "fabric": "Poly-Cotton Knit",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Purple"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A purple collared half-zip top and shorts set with grey sleeve and side stripes.",
+    "body": [
+      "Colors, length, artwork and trims can be changed to match your collection, and we can add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "340 GSM"
+      },
+      {
+        "label": "Neckline",
+        "value": "Half Zip"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "purple-half-zip-and-shorts-track-set-mxz0e46v1f54",
+      "purple-half-zip-and-shorts-track-set-mxz0e4dxhovz",
+      "purple-half-zip-and-shorts-track-set-mxz0e4x51w6l",
+      "purple-half-zip-and-shorts-track-set-mxz0e5xjdj3d"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1930,
+    "generated": false
+  },
+  {
+    "slug": "plum-split-neck-sweatshirt-and-shorts-set",
+    "sku": "HF-SH008",
+    "title": "Plum Split-Neck Sweatshirt & Shorts Set",
+    "category": "mens",
+    "subcategory": "mens-shorts",
+    "attrs": {
+      "fabric": "French Terry",
+      "craft": "Acid Wash",
+      "fit": "Regular",
+      "color": "Burgundy"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A washed plum French terry split-neck sweatshirt and drawstring shorts set with tonal chest embroidery.",
+    "body": [
+      "Colors, length, artwork and trims can be changed to match your collection, and we can add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Split Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "plum-split-neck-sweatshirt-and-shorts-set-mxz0e6792bbr",
+      "plum-split-neck-sweatshirt-and-shorts-set-mxz0e6qz1ah3",
+      "plum-split-neck-sweatshirt-and-shorts-set-mxz0e78i1ha7",
+      "plum-split-neck-sweatshirt-and-shorts-set-mxz0e7ms1dct"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1940,
+    "generated": false
+  },
+  {
+    "slug": "beige-and-olive-jacket-and-shorts-set",
+    "sku": "HF-SH009",
+    "title": "Beige & Olive Jacket & Shorts Set",
+    "category": "mens",
+    "subcategory": "mens-shorts",
+    "attrs": {
+      "fabric": "Poly-Cotton Knit",
+      "craft": "Patchwork",
+      "fit": "Relaxed",
+      "color": "Sand"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A beige stand-collar zip jacket and shorts set with olive raglan sleeves, side panels and piping.",
+    "body": [
+      "Colors, length, artwork and trims can be changed to match your collection, and we can add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Stand Collar"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "beige-and-olive-jacket-and-shorts-set-mxz0e82b1po3",
+      "beige-and-olive-jacket-and-shorts-set-mxz0e8hwz7om",
+      "beige-and-olive-jacket-and-shorts-set-mxz0e8zz1guk"
+    ],
+    "tags": [
+      "new"
+    ],
+    "featured": true,
+    "order": 1950,
+    "generated": false
+  },
+  {
+    "slug": "sage-minimal-tee-and-shorts-set",
+    "sku": "HF-SH010",
+    "title": "Sage Minimal Tee & Shorts Set",
+    "category": "mens",
+    "subcategory": "mens-shorts",
+    "attrs": {
+      "fabric": "Cotton-Blend Jersey",
+      "craft": "Plain Dyed",
+      "fit": "Oversized",
+      "color": "Sage Green"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "A plain sage T-shirt and drawstring shorts set with an oversized fit and a small woven label.",
+    "body": [
+      "Colors, length, artwork and trims can be changed to match your collection, and we can add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Spandex / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "sage-minimal-tee-and-shorts-set-mxz0e9e21btn",
+      "sage-minimal-tee-and-shorts-set-mxz0e9r91log",
+      "sage-minimal-tee-and-shorts-set-mxz0eaq6rquk"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1960,
+    "generated": false
+  },
+  {
+    "slug": "orange-and-brown-raglan-tee-and-shorts-set",
+    "sku": "HF-SH011",
+    "title": "Orange & Brown Raglan Tee & Shorts Set",
+    "category": "mens",
+    "subcategory": "mens-shorts",
+    "attrs": {
+      "fabric": "Poly-Cotton Knit",
+      "craft": "Patchwork",
+      "fit": "Relaxed",
+      "color": "Orange"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "An orange raglan T-shirt and shorts set with brown sleeves, side panels and thin piping.",
+    "body": [
+      "Colors, length, artwork and trims can be changed to match your collection, and we can add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Polyester / Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Neckline",
+        "value": "Crew Neck"
+      },
+      {
+        "label": "Size Range",
+        "value": "XS - 3XL (Custom Grading Available)"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "orange-and-brown-raglan-tee-and-shorts-set-mxz0eb461ex3",
+      "orange-and-brown-raglan-tee-and-shorts-set-mxz0ebhq1qps",
+      "orange-and-brown-raglan-tee-and-shorts-set-mxz0ec3s18iz"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1970,
+    "generated": false
+  },
+  {
+    "slug": "purple-zebra-and-green-leopard-mesh-shorts",
+    "sku": "HF-SH012",
+    "title": "Purple Zebra & Green Leopard Mesh Shorts",
+    "category": "mens",
+    "subcategory": "mens-shorts",
+    "attrs": {
+      "fabric": "Polyester Mesh",
+      "craft": "Full Sublimation",
+      "fit": "Relaxed",
+      "color": "Multicolor"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Mesh basketball shorts with a purple zebra print, green leopard side panels and contrast binding.",
+    "body": [
+      "Colors, length, artwork and trims can be changed to match your collection, and we can add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Polyester"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "Custom Sizing Available"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "purple-zebra-and-green-leopard-mesh-shorts-mxz0ech21rjq",
+      "purple-zebra-and-green-leopard-mesh-shorts-mxz0ecq1seuj",
+      "purple-zebra-and-green-leopard-mesh-shorts-mxz0edkefnfm"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1980,
+    "generated": false
+  },
+  {
+    "slug": "charcoal-side-snap-star-sweat-shorts",
+    "sku": "HF-SH013",
+    "title": "Charcoal Side-Snap Star Sweat Shorts",
+    "category": "mens",
+    "subcategory": "mens-shorts",
+    "attrs": {
+      "fabric": "Cotton Fleece",
+      "craft": "Acid Wash",
+      "fit": "Relaxed",
+      "color": "Charcoal"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Baggy acid-wash cotton shorts with side snap buttons, star graphics and small metal details.",
+    "body": [
+      "Colors, length, artwork and trims can be changed to match your collection, and we can add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "Custom Sizing Available"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "charcoal-side-snap-star-sweat-shorts-mxz0edzbw2u8",
+      "charcoal-side-snap-star-sweat-shorts-mxz0eectegup",
+      "charcoal-side-snap-star-sweat-shorts-mxz0ef2a2tuv"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 1990,
+    "generated": false
+  },
+  {
+    "slug": "heather-grey-side-snap-sweat-shorts",
+    "sku": "HF-SH014",
+    "title": "Heather Grey Side-Snap Sweat Shorts",
+    "category": "mens",
+    "subcategory": "mens-shorts",
+    "attrs": {
+      "fabric": "Cotton Fleece",
+      "craft": "Screen Print",
+      "fit": "Relaxed",
+      "color": "Grey"
+    },
+    "moq": "50 pcs",
+    "leadTime": "18-25 days",
+    "summary": "Long heather grey cotton shorts with side snap buttons and a black star graphic on the leg.",
+    "body": [
+      "Colors, length, artwork and trims can be changed to match your collection, and we can add your own labels and packaging."
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "100% Cotton"
+      },
+      {
+        "label": "Fabric Weight",
+        "value": "Customizable"
+      },
+      {
+        "label": "Waist",
+        "value": "Elastic Drawstring Waist"
+      },
+      {
+        "label": "Size Range",
+        "value": "Custom Sizing Available"
+      },
+      {
+        "label": "Customization",
+        "value": "Logo, Color, Fabric, Labels, Packaging"
+      }
+    ],
+    "images": [
+      "heather-grey-side-snap-sweat-shorts-mxz0efch1x90",
+      "heather-grey-side-snap-sweat-shorts-mxz0efxm2a5b",
+      "heather-grey-side-snap-sweat-shorts-mxz0eggc1uix"
+    ],
+    "tags": [],
+    "featured": false,
+    "order": 2000,
+    "generated": false
   }
 ]
