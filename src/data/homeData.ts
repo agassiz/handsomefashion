@@ -80,7 +80,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     eyebrow: 'Handsome Fashion',
     title: 'Custom Streetwear, Made In Our Own Factory',
-    description: 'Private label production in Dongguan, from 20 pieces per style and color.',
+    description: 'Private label production in Dongguan, from 50 pieces per style and color.',
     cta: { label: 'Custom Now', href: '/contact/' },
     image: heroTracksuit,
     imageAlt: 'Front and back views of a model in an orange and black tracksuit with gold piping and an embroidered logo',
@@ -161,7 +161,7 @@ export const FEATURED_COLLECTION = {
   paragraphs: [
     'Jackets are a core part of our range: wool-body varsity styles with leather sleeves, washed bombers with corduroy collars, and faux leather pieces with a worn-in finish.',
     'Chenille patches, applique lettering, striped ribbing and custom snaps can be mixed on one jacket, so each drop carries its own identity.',
-    'Every style can be adapted with your colors, logo, lining and labels, starting from 20 pieces per style and color.',
+    'Every style can be adapted with your colors, logo, lining and labels, starting from 50 pieces per style and color.',
   ],
   cta: { label: 'View More Jackets', href: `${SITE_CONFIG.alibabaStoreHref}productgrouplist-968909009/Bomber_Varsity_Jacket.html` },
   image: jacketsBanner,

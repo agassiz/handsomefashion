@@ -10,9 +10,9 @@ draft: false
 
 Ordering from a factory for the first time is simpler when you know what to prepare.
 
-### Start With 20 Pieces
+### Start With 50 Pieces
 
-Our starting minimum is 20 pieces per style and color. You can combine several styles in one order to test a collection. Some fabrics and styles need a higher minimum, and we confirm this before you commit.
+Our starting minimum is 50 pieces per style and color. You can combine several styles in one order to test a collection. Some fabrics and styles need a higher minimum, and we confirm this before you commit.
 
 ### Allow Time For Sampling And Production
 

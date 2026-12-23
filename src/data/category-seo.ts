@@ -12,20 +12,20 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
     heading: "Custom Men's Streetwear",
     title: "Custom Men's Streetwear Manufacturer",
     description:
-      'Custom menswear made in Dongguan, China: varsity jackets, hoodies, tracksuits, tees and pants. MOQ from 20 pcs, bulk production in 18-25 days.',
+      'Custom menswear made in Dongguan, China: varsity jackets, hoodies, tracksuits, tees and pants. MOQ 50 pcs per style, bulk production in 18-25 days.',
     intro: [
       'Browse men\'s styles our team can adapt for your brand, from varsity jackets and heavyweight hoodies to tracksuits, tees and pants. Each style can be changed in fabric, color, artwork, labels and packaging.',
-      'Most jackets start at 20 pieces per style. Hoodies, sweatshirts, sets, tees and pants start at 50 pieces.',
+      'The minimum order is 50 pieces per style, with bulk production in 18-25 days.',
     ],
   },
   'mens-varsity': {
     heading: 'Custom Varsity & Bomber Jackets',
-    title: 'Custom Varsity Jackets Manufacturer - MOQ 20',
+    title: 'Custom Varsity Jackets Manufacturer - MOQ 50',
     description:
-      'Custom varsity, letterman and bomber jackets in wool blend, faux leather or nylon, with chenille patches and embroidery. MOQ 20 pcs per style.',
+      'Custom varsity, letterman and bomber jackets in wool blend, faux leather or nylon, with chenille patches and embroidery. MOQ 50 pcs per style.',
     intro: [
       'Build a varsity, letterman or bomber jacket around your own artwork. Choose a wool-blend, faux leather, nylon, corduroy or canvas body, then set the sleeve color, striped ribbing and snaps or zipper.',
-      'Chenille patches, embroidery and applique are the most common decorations in this range. The minimum order is 20 pieces per style, with bulk production in 18-25 days.',
+      'Chenille patches, embroidery and applique are the most common decorations in this range. The minimum order is 50 pieces per style, with bulk production in 18-25 days.',
     ],
   },
   'mens-hoodies': {
@@ -70,22 +70,22 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
   },
   'mens-leather': {
     heading: 'Custom Faux Leather & Suede-Look Jackets',
-    title: 'Custom Faux Leather Jackets Manufacturer - MOQ 20',
+    title: 'Custom Faux Leather Jackets Manufacturer - MOQ 50',
     description:
-      'Custom biker, racer and bomber jackets in faux leather and suede-look fabric, with distressed finishes, embroidery or embossing. MOQ 20 pcs.',
+      'Custom biker, racer and bomber jackets in faux leather and suede-look fabric, with distressed finishes, embroidery or embossing. MOQ 50 pcs.',
     intro: [
       'Biker, racer, bomber and collared jackets in PU faux leather, leather-look and suede-look fabrics. Choose a smooth surface or a distressed finish.',
-      'Add embroidery, an embossed logo, a print or contrast panels, plus your own hardware and lining. The minimum order is 20 pieces per style, with bulk production in 18-25 days.',
+      'Add embroidery, an embossed logo, a print or contrast panels, plus your own hardware and lining. The minimum order is 50 pieces per style, with bulk production in 18-25 days.',
     ],
   },
   'mens-outerwear': {
     heading: 'Custom Outerwear, Work & Denim Jackets',
     title: 'Custom Jackets Manufacturer - Work, Denim & Nylon',
     description:
-      'Custom work jackets, denim jackets, windbreakers and sherpa fleece in twill, canvas, corduroy and nylon. Your logo and trims. MOQ 20 pcs.',
+      'Custom work jackets, denim jackets, windbreakers and sherpa fleece in twill, canvas, corduroy and nylon. Your logo and trims. MOQ 50 pcs.',
     intro: [
       'Work jackets, denim jackets, windbreakers, track jackets and sherpa fleece. Fabrics include nylon, cotton twill, washed denim, canvas, corduroy and sherpa.',
-      'Change the collar, pockets, lining and hardware, then add embroidery, print, patchwork or a garment wash. Most styles start at 20 pieces, with bulk production in 18-25 days.',
+      'Change the collar, pockets, lining and hardware, then add embroidery, print, patchwork or a garment wash. The minimum order is 50 pieces per style, with bulk production in 18-25 days.',
     ],
   },
   'mens-sets': {

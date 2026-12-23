@@ -26,7 +26,7 @@ blocks:
   - type: zigzag
     eyebrow: CUSTOM DYEING
     title: Pantone Lab-Dips & Exclusive Colorways
-    body: Avoid generic stock dye limits. We mill and dye custom shades starting from 20 pieces per colorway on core blocks, delivering physical lab-dip cards under D65 lightboxes for your approval prior to bulk dyeing.
+    body: Avoid generic stock dye limits. We mill and dye custom shades starting from 50 pieces per colorway on core blocks, delivering physical lab-dip cards under D65 lightboxes for your approval prior to bulk dyeing.
     bullets:
       - Reactive, pigment, and mineral-dye vat processes
       - Matching rib cuffs and waistbands dyed in the same bath
