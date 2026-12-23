@@ -10,8 +10,8 @@ draft: false
 
 Some decisions are hard to make from a screen. Fabric weight, the exact shade of a color and the way a garment hangs are much easier to judge when everyone is standing around the same table.
 
-<video controls muted playsinline preload="none" width="1280" height="720" poster="/videos/sample-review.jpg" aria-label="Clients and our team going through garment samples and color cards">
-  <source src="/videos/sample-review.mp4" type="video/mp4" />
+<video controls playsinline preload="none" width="1280" height="720" poster="/videos/sample-review.jpg" aria-label="Clients and our team going through garment samples and color cards">
+  <source src="/videos/sample-review-music.mp4" type="video/mp4" />
 </video>
 
 ### Start With The Rail
