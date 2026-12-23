@@ -24,6 +24,11 @@ async function seededDb(): Promise<FakeD1> {
   return db;
 }
 
+const storeImage = (db: FakeD1, key: string) =>
+  db.prepare(`INSERT INTO image_data (image_key, part, base64) VALUES (?1, 0, '/9j/')`).bind(key).run();
+const storedParts = async (db: FakeD1, key: string) =>
+  (await db.prepare('SELECT COUNT(*) AS n FROM image_data WHERE image_key = ?1').bind(key).first<{ n: number }>())?.n;
+
 interface Recorded {
   blobs: { content: string; encoding: string }[];
   trees: { base: string; entries: { path: string; sha: string | null }[] }[];
@@ -49,6 +54,9 @@ function fakeGitHub(options: { failUpdateRefTimes?: number; failOn?: 'listTree' 
     },
     async readBlobText(sha: string) {
       return pageTexts[Number(sha.replace('page-', ''))];
+    },
+    async readFile(path: string): Promise<Uint8Array> {
+      throw new Error(`测试未提供文件：${path}`);
     },
     async createBlob(content: string, encoding: 'utf-8' | 'base64') {
       rec.blobs.push({ content, encoding });
@@ -130,6 +138,33 @@ test('新产品带新图：图片从 D1 分段拼回 base64 提交，首次发�
   assert.equal(p?.first_published_at, NOW.toISOString());
   const img = await db.prepare(`SELECT in_repo FROM images WHERE key = 'new-tee-1'`).first<{ in_repo: number }>();
   assert.equal(img?.in_repo, 1);
+  // 内容已进仓库，D1 不再保留副本
+  assert.equal(await storedParts(db, 'new-tee-1'), 0);
+});
+
+test('发布后只清理上架产品的图片内容：草稿图保留，提交失败时一张都不清理', async () => {
+  const db = await seededDb();
+  const [live, draft] = [products[0].images[0], 'draft-only'];
+  await db.exec(`INSERT INTO images (key, content_type, in_repo, uploaded_at) VALUES ('${draft}', 'image/jpeg', 0, '2026-12-12');`);
+  await storeImage(db, live);
+  await storeImage(db, draft);
+
+  await assert.rejects(runPublish({ db: asD1(db), github: fakeGitHub({ failOn: 'listTree' }).client, now: () => NOW }));
+  assert.equal(await storedParts(db, live), 1);
+
+  const result = await runPublish({ db: asD1(db), github: fakeGitHub().client, now: () => NOW });
+  assert.ok(result.ok);
+  assert.equal(await storedParts(db, live), 0);
+  assert.equal(await storedParts(db, draft), 1);
+});
+
+test('下架产品的图只剩仓库一份时，不从仓库删除', async () => {
+  const db = await seededDb();
+  await db.prepare(`UPDATE products SET status = 'unpublished' WHERE slug = ?1`).bind(products[0].slug).run();
+  const { client, rec } = fakeGitHub();
+  const result = await runPublish({ db: asD1(db), github: client, now: () => NOW });
+  assert.ok(result.ok);
+  assert.deepEqual(rec.trees[0].entries.filter((e) => e.sha === null), []);
 });
 
 test('下架后不再使用的图被删除，但内页引用的图与仍被共享的图保留', async () => {
@@ -142,6 +177,7 @@ test('下架后不再使用的图被删除，但内页引用的图与仍被共�
   for (const slug of toUnpublish) {
     await db.prepare(`UPDATE products SET status = 'unpublished' WHERE slug = ?1`).bind(slug).run();
   }
+  for (const file of imageFiles) await storeImage(db, file.replace(/\.[a-z]+$/, '')); // D1 留有副本的图才允许从仓库删除
   const stillUsed = new Set(products.filter((p) => !toUnpublish.has(p.slug)).flatMap((p) => p.images));
 
   const { client, rec } = fakeGitHub();

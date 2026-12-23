@@ -3,11 +3,11 @@ import { exportCatalog } from './catalog-export.ts';
 import { requireConfig, type AdminEnv } from './admin-http.ts';
 import { loadCatalogState, loadImages } from './catalog-store.ts';
 import { validateForPublish, type Issue } from './catalog-validate.ts';
-import { loadImageBase64 } from './admin-images.ts';
+import { loadImageBase64, loadStoredImageKeys } from './admin-images.ts';
 import {
   CATALOG_DIR,
   commitCatalog,
-  extensionFor,
+  imagePath,
   pageImageRefs,
   planImages,
   createGitHubClient,
@@ -71,19 +71,22 @@ export async function runPublish(deps: PublishDeps): Promise<PublishResult> {
   try {
     const head = await github.headCommit();
     const tree = await github.listTree(head.treeSha);
+    // 发布过的图在 D1 里没有副本，仓库是唯一一份：产品下架后也不能从仓库删除
+    const stored = await loadStoredImageKeys(db);
+    const repoOnly = new Set(images.map((i) => i.key).filter((key) => !stored.has(key)));
     // 先不考虑内页引用算一次；只有存在待删图片时才去读内页 Markdown（每篇一次 GitHub 请求）
-    let plan = planImages(files.products, images, tree, new Set());
+    let plan = planImages(files.products, images, tree, repoOnly);
     if (plan.remove.length > 0) {
       const pageFiles = tree.filter((e) => e.type === 'blob' && e.path.startsWith('src/content/pages/') && e.path.endsWith('.md'));
       const pageTexts = await Promise.all(pageFiles.map((e) => github.readBlobText(e.sha)));
-      plan = planImages(files.products, images, tree, pageImageRefs(pageTexts));
+      plan = planImages(files.products, images, tree, new Set([...repoOnly, ...pageImageRefs(pageTexts)]));
     }
 
     const newImages = [];
     for (const image of plan.add) {
       const base64 = await loadImageBase64(db, image.key);
       if (base64 === null) throw new Error(`数据库中没有图片内容：${image.key}`);
-      newImages.push({ path: `${CATALOG_DIR}/${image.key}.${extensionFor(image.content_type)}`, base64 });
+      newImages.push({ path: imagePath(image), base64 });
     }
 
     const summary: PublishSummary = {
@@ -104,6 +107,8 @@ export async function runPublish(deps: PublishDeps): Promise<PublishResult> {
     );
 
     const removedKeys = plan.remove.map((p) => p.slice(CATALOG_DIR.length + 1).replace(/\.[a-z]+$/i, ''));
+    // 提交成功后，上架产品的图都已在仓库里
+    const publishedKeys = JSON.stringify([...new Set(files.products.flatMap((p) => p.images))]);
     await db.batch([
       db
         .prepare(`UPDATE publishes SET status = 'building', commit_sha = ?1, summary = ?2 WHERE id = ?3`)
@@ -112,7 +117,9 @@ export async function runPublish(deps: PublishDeps): Promise<PublishResult> {
       db.prepare(`UPDATE products SET first_published_at = ?1 WHERE status = 'published' AND first_published_at IS NULL`).bind(nowIso),
       db.prepare('UPDATE categories SET first_published_at = ?1 WHERE first_published_at IS NULL').bind(nowIso),
       db.prepare('UPDATE collections SET first_published_at = ?1 WHERE first_published_at IS NULL').bind(nowIso),
-      ...plan.add.map((i) => db.prepare('UPDATE images SET in_repo = 1 WHERE key = ?1').bind(i.key)),
+      db.prepare('UPDATE images SET in_repo = 1 WHERE key IN (SELECT value FROM json_each(?1))').bind(publishedKeys),
+      // 不再重复占用 D1 空间（免费版单库 500MB）：此后后台预览从仓库读取
+      db.prepare('DELETE FROM image_data WHERE image_key IN (SELECT value FROM json_each(?1))').bind(publishedKeys),
       ...removedKeys.map((key) => db.prepare('UPDATE images SET in_repo = 0 WHERE key = ?1').bind(key)),
       db.prepare(`INSERT INTO meta (key, value) VALUES ('last_published_at', ?1)
                   ON CONFLICT(key) DO UPDATE SET value = excluded.value`).bind(nowIso),

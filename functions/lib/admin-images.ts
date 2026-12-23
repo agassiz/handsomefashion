@@ -1,7 +1,8 @@
 // 后台图片：上传后以 base64 分段存进 D1（image_data 表）并登记到图片池；预览与发布时按段拼回。
+// D1 只临时保存未发布的图：发布成功后内容只保留在 GitHub 仓库，预览改从仓库读取。
 // 浏览器端已把图片缩到长边 ≤2000px，这里仍在服务端校验类型、文件头与大小。
 import { ApiError } from './admin-http.ts';
-import { base64ToBytes, bytesToBase64 } from './github-publish.ts';
+import { base64ToBytes, bytesToBase64, GitHubError, imagePath } from './github-publish.ts';
 import type { ImageRow } from './catalog-model.ts';
 
 export const IMAGE_MAX_BYTES = 5 * 1024 * 1024;
@@ -22,6 +23,12 @@ export async function loadImageBase64(db: D1Database, key: string): Promise<stri
     .bind(key)
     .all<{ base64: string }>();
   return results.length === 0 ? null : results.map((r) => r.base64).join('');
+}
+
+/** D1 里存有内容的图片 key */
+export async function loadStoredImageKeys(db: D1Database): Promise<Set<string>> {
+  const { results } = await db.prepare('SELECT DISTINCT image_key FROM image_data').all<{ image_key: string }>();
+  return new Set(results.map((r) => r.image_key));
 }
 
 const SIGNATURES: { type: string; test: (b: Uint8Array) => boolean }[] = [
@@ -71,17 +78,31 @@ export async function uploadImage(
   return { key };
 }
 
-export async function readImage(db: D1Database, key: string): Promise<Response> {
+/** readFile 只在 D1 没有内容时调用，按仓库路径读取文件 */
+export async function readImage(
+  db: D1Database,
+  key: string,
+  readFile: (path: string) => Promise<Uint8Array>,
+): Promise<Response> {
   const row = await db.prepare('SELECT * FROM images WHERE key = ?1').bind(key).first<ImageRow>();
   if (!row) throw new ApiError(404, 'image_missing', key);
   const base64 = await loadImageBase64(db, key);
-  if (base64 === null) throw new ApiError(404, 'image_missing', key);
-  return new Response(base64ToBytes(base64), {
+  const bytes = base64 === null ? await readRepoImage(row, readFile) : base64ToBytes(base64);
+  return new Response(bytes, {
     headers: {
       'Content-Type': row.content_type,
       // 图片内容不变（key 唯一），后台内可放心缓存
-      'Cache-Control': 'private, max-age=86400, immutable',
+      'Cache-Control': 'private, max-age=2592000, immutable',
       'X-Content-Type-Options': 'nosniff',
     },
   });
+}
+
+async function readRepoImage(row: ImageRow, readFile: (path: string) => Promise<Uint8Array>): Promise<Uint8Array> {
+  try {
+    return await readFile(imagePath(row));
+  } catch (error) {
+    if (error instanceof GitHubError && error.status === 404) throw new ApiError(404, 'image_missing', row.key);
+    throw error;
+  }
 }

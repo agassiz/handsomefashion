@@ -19,6 +19,7 @@ import {
   createCategory,
 } from '../functions/lib/catalog-mutations.ts';
 import { IMAGE_PART_CHARS, readImage, uploadImage } from '../functions/lib/admin-images.ts';
+import { GitHubError } from '../functions/lib/github-publish.ts';
 import { asD1, createDb } from './helpers/d1-sqlite.ts';
 
 const root = new URL('../', import.meta.url);
@@ -269,10 +270,30 @@ test('图片上传：校验文件头与声明类型，内容分段写入 D1，�
   const parts = await db.prepare('SELECT count(*) AS n FROM image_data WHERE image_key = ?1').bind(key).first<number>('n');
   assert.equal(parts, 2);
 
-  const res = await readImage(db, key);
+  const noRepo = async (path: string): Promise<Uint8Array> => assert.fail(`不应读取仓库：${path}`);
+  const res = await readImage(db, key, noRepo);
   assert.equal(res.headers.get('content-type'), 'image/jpeg');
   assert.deepEqual(new Uint8Array(await res.arrayBuffer()), jpeg);
-  await expectApiError(readImage(db, 'no-such-image'), 'image_missing');
+  await expectApiError(readImage(db, 'no-such-image', noRepo), 'image_missing');
+});
+
+test('图片预览：D1 没有内容时从仓库读取，仓库也没有则报缺失，其他错误照常抛出', async () => {
+  const db = await seeded();
+  const key = products[0].images[0];
+  const bytes = new Uint8Array([0xff, 0xd8, 0xff, 9]);
+  const paths: string[] = [];
+  const res = await readImage(db, key, async (path) => {
+    paths.push(path);
+    return bytes;
+  });
+  assert.deepEqual(new Uint8Array(await res.arrayBuffer()), bytes);
+  assert.ok(imageFiles.includes(paths[0].replace('src/assets/images/catalog/', '')), paths[0]);
+
+  const failWith = (status: number) => async () => {
+    throw new GitHubError('x', status);
+  };
+  await expectApiError(readImage(db, key, failWith(404)), 'image_missing');
+  await assert.rejects(readImage(db, key, failWith(401)), (e: unknown) => e instanceof GitHubError && e.status === 401);
 });
 
 test('产品视频：只接受 YouTube 链接，留空则不保存 video 字段', () => {

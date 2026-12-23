@@ -30,16 +30,17 @@ export interface TreeEntry {
 }
 
 export function createGitHubClient(config: GitHubConfig, fetchImpl: typeof fetch = fetch) {
+  const headers = {
+    Authorization: `Bearer ${config.token}`,
+    Accept: 'application/vnd.github+json',
+    'X-GitHub-Api-Version': '2022-11-28',
+    'User-Agent': 'handsomefashion-admin',
+  };
+
   async function call<T>(method: string, path: string, body?: unknown): Promise<T> {
     const res = await fetchImpl(`https://api.github.com/repos/${config.repo}${path}`, {
       method,
-      headers: {
-        Authorization: `Bearer ${config.token}`,
-        Accept: 'application/vnd.github+json',
-        'X-GitHub-Api-Version': '2022-11-28',
-        'User-Agent': 'handsomefashion-admin',
-        ...(body === undefined ? {} : { 'Content-Type': 'application/json' }),
-      },
+      headers: { ...headers, ...(body === undefined ? {} : { 'Content-Type': 'application/json' }) },
       body: body === undefined ? undefined : JSON.stringify(body),
     });
     if (!res.ok) {
@@ -64,6 +65,14 @@ export function createGitHubClient(config: GitHubConfig, fetchImpl: typeof fetch
       const blob = await call<{ content: string; encoding: string }>('GET', `/git/blobs/${sha}`);
       if (blob.encoding !== 'base64') throw new GitHubError(`未知的 blob 编码：${blob.encoding}`, 500);
       return new TextDecoder().decode(base64ToBytes(blob.content.replace(/\n/g, '')));
+    },
+    /** 读取分支上的文件原始内容（后台预览已发布图片用） */
+    async readFile(path: string): Promise<Uint8Array> {
+      const res = await fetchImpl(`https://api.github.com/repos/${config.repo}/contents/${path}?ref=${config.branch}`, {
+        headers: { ...headers, Accept: 'application/vnd.github.raw+json' },
+      });
+      if (!res.ok) throw new GitHubError(`GitHub GET /contents/${path} 失败（${res.status}）`, res.status);
+      return new Uint8Array(await res.arrayBuffer());
     },
     async createBlob(content: string, encoding: 'utf-8' | 'base64') {
       return (await call<{ sha: string }>('POST', '/git/blobs', { content, encoding })).sha;
@@ -125,6 +134,10 @@ export function extensionFor(contentType: string): string {
   throw new Error(`不支持的图片类型：${contentType}`);
 }
 
+/** 图片在仓库中的路径 */
+export const imagePath = (image: Pick<ImageRow, 'key' | 'content_type'>) =>
+  `${CATALOG_DIR}/${image.key}.${extensionFor(image.content_type)}`;
+
 /** 内页 Markdown 引用的商品图 key（这些图即使没有产品使用也不能删） */
 export function pageImageRefs(markdown: string[]): Set<string> {
   const keys = new Set<string>();
@@ -137,7 +150,7 @@ export function pageImageRefs(markdown: string[]): Set<string> {
 export interface ImagePlan {
   /** 上架产品引用、但仓库里还没有的图（从 D1 image_data 读取后提交） */
   add: ImageRow[];
-  /** 仓库里既没被上架产品引用、也没被内页引用的图 */
+  /** 仓库里既没被上架产品引用、也不在 protectedKeys（内页引用、只存在仓库的图）里的图 */
   remove: string[];
 }
 
