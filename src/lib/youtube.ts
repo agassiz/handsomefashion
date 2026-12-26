@@ -24,5 +24,8 @@ export function youtubeId(url: string): string | null {
   return id && ID.test(id) ? id : null;
 }
 
-/** 隐私增强模式的嵌入地址（访客点击播放前不加载 YouTube Cookie） */
-export const youtubeEmbedUrl = (id: string) => `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+/**
+ * 标准嵌入地址，仅在访客点击播放后加载。
+ * 不用 youtube-nocookie.com：它读不到访客的 YouTube 登录状态，部分网络下会一直要求登录验证而无法播放。
+ */
+export const youtubeEmbedUrl = (id: string) => `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;

@@ -109,7 +109,7 @@ const idleClass = 'border-border opacity-75 hover:border-ink-subtle hover:opacit
     const thumbs = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-gallery-thumb]'));
     const posterHtml = videoBox?.innerHTML ?? '';
 
-    // 点击封面才加载 YouTube 播放器（隐私增强模式）
+    // 点击封面才加载 YouTube 播放器
     function bindPlay(): void {
       videoBox?.querySelector('[data-video-play]')?.addEventListener('click', () => {
         if (!videoBox) return;
