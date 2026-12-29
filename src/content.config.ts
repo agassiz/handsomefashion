@@ -136,11 +136,13 @@ const news = defineCollection({
       title: z.string().min(1),
       category: z.enum(NEWS_CATEGORY_IDS),
       publishDate: z.coerce.date(),
+      /** 只在事实内容（起订量、交期、数据等）有改动时填写；改错字、加链接不算 */
+      updatedDate: z.coerce.date().optional(),
       coverImage: image(),
       summary: z.string().min(1),
       author: z.string().default('Handsome Fashion Team'),
       draft: z.boolean().default(false),
-    }),
+    }).refine((d) => !d.updatedDate || d.updatedDate >= d.publishDate, 'updatedDate 不能早于 publishDate'),
 });
 
 export const collections = {

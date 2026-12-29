@@ -127,7 +127,7 @@ export function collectionLd(
 }
 
 export function articleLd(
-  a: { title: string; summary: string; path: string; image: string; published: Date },
+  a: { title: string; summary: string; path: string; image: string; published: Date; updated?: Date },
   site: URL,
 ): JsonLd {
   return {
@@ -137,6 +137,7 @@ export function articleLd(
     description: a.summary,
     image: abs(a.image, site),
     datePublished: a.published.toISOString(),
+    ...(a.updated && { dateModified: a.updated.toISOString() }),
     mainEntityOfPage: abs(a.path, site),
     author: organizationRef(site),
     publisher: organizationRef(site),

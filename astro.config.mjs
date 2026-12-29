@@ -27,7 +27,8 @@ const postDates = new Map(
   readdirSync(new URL(NEWS_DIR, import.meta.url))
     .filter((name) => name.endsWith('.md'))
     .map((name) => {
-      const date = read(NEWS_DIR + name).match(/^publishDate:\s*(\S+)/m);
+      const post = read(NEWS_DIR + name);
+      const date = post.match(/^updatedDate:\s*(\S+)/m) ?? post.match(/^publishDate:\s*(\S+)/m);
       if (!date) throw new Error(`博客缺少 publishDate：${name}`);
       return [`/blog/${name.slice(0, -3)}/`, new Date(date[1]).toISOString()];
     }),

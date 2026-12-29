@@ -42,6 +42,7 @@ import { HERO_SLIDES } from '@/data/homeData';
             sizes="(min-width: 1024px) 46vw, 92vw"
             class="aspect-square w-full object-contain lg:max-h-[calc(100svh-170px)]"
             loading={index === 0 ? 'eager' : 'lazy'}
+            fetchpriority={index === 0 ? 'high' : 'low'}
           />
         </div>
       ))

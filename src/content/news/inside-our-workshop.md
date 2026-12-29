@@ -2,6 +2,7 @@
 title: "Inside Our Workshop: From Fabric To Packing"
 category: company-news
 publishDate: 2026-09-30
+updatedDate: 2026-12-22
 coverImage: ../../assets/images/blog/news-workshop.jpg
 summary: "Follow an order through our Dongguan workshop, from fabric inspection to labels and packing."
 author: Handsome Fashion

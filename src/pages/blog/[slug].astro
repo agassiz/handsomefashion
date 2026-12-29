@@ -19,6 +19,7 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 const categoryMeta = getNewsCategoryById(post.data.category);
 const formattedDate = post.data.publishDate.toISOString().slice(0, 10);
+const { updatedDate } = post.data;
 
 const shareImage = await getImage({ src: post.data.coverImage, width: 1200, format: 'jpeg', quality: 80 });
 
@@ -41,6 +42,7 @@ const otherPosts = (
         path: `/blog/${post.id}/`,
         image: shareImage.src,
         published: post.data.publishDate,
+        updated: post.data.updatedDate,
       },
       Astro.site!,
     )}
@@ -56,6 +58,7 @@ const otherPosts = (
         )
       }
       <time datetime={post.data.publishDate.toISOString()}>{formattedDate}</time>
+      {updatedDate && <span>Updated <time datetime={updatedDate.toISOString()}>{updatedDate.toISOString().slice(0, 10)}</time></span>}
       <span>&bull;</span>
       <span>{post.data.author}</span>
     </div>
@@ -73,6 +76,7 @@ const otherPosts = (
         alt={post.data.title}
         class="aspect-16/9 w-full object-cover object-top"
         loading="eager"
+        fetchpriority="high"
       />
     </div>
 

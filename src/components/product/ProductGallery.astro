@@ -34,7 +34,7 @@ const idleClass = 'border-border opacity-75 hover:border-ink-subtle hover:opacit
             aria-label={`Play video of ${title}`}
             class="group relative block h-full w-full cursor-pointer"
           >
-            <img {...primary.attributes} src={primary.src} srcset={primary.srcSet.attribute} sizes={mainSizes} alt={`${title} video`} class="h-full w-full object-cover object-top" />
+            <img {...{ ...primary.attributes, fetchpriority: 'high' }} src={primary.src} srcset={primary.srcSet.attribute} sizes={mainSizes} alt={`${title} video`} class="h-full w-full object-cover object-top" />
             <span class="absolute inset-0 flex items-center justify-center">
               <span class="flex h-16 w-16 items-center justify-center rounded-full bg-black/70 text-white transition-colors group-hover:bg-accent">
                 <svg viewBox="0 0 24 24" class="ml-1 h-7 w-7" fill="currentColor" aria-hidden="true">
@@ -47,7 +47,7 @@ const idleClass = 'border-border opacity-75 hover:border-ink-subtle hover:opacit
       )
     }
     <img
-      {...primary.attributes}
+      {...{ ...primary.attributes, fetchpriority: videoId ? 'low' : 'high' }}
       src={primary.src}
       srcset={primary.srcSet.attribute}
       sizes={mainSizes}

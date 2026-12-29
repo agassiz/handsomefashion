@@ -1,7 +1,7 @@
 // 结构化数据：面包屑层级、产品字段，以及内容里的标签不会破坏页面。
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { breadcrumbLd, collectionLd, productLd, serializeLd } from '../src/lib/structured-data.ts';
+import { articleLd, breadcrumbLd, collectionLd, productLd, serializeLd } from '../src/lib/structured-data.ts';
 
 const SITE = new URL('https://www.example.com');
 
@@ -21,6 +21,12 @@ test('产品：图片与网址为绝对地址，没有材质时不输出，也�
   assert.equal(ld.url, 'https://www.example.com/products/tee/');
   assert.deepEqual(ld.image, ['https://www.example.com/a.jpg']);
   for (const key of ['material', 'offers', 'review', 'aggregateRating']) assert.ok(!(key in ld), key);
+});
+
+test('文章：有更新日期才输出 dateModified', () => {
+  const base = { title: 'T', summary: 's', path: '/blog/t/', image: '/t.jpg', published: new Date('2026-12-02') };
+  assert.ok(!('dateModified' in articleLd(base, SITE)));
+  assert.equal(articleLd({ ...base, updated: new Date('2026-12-23') }, SITE).dateModified, '2026-12-23T00:00:00.000Z');
 });
 
 test('列表页：产品序号从 1 开始，网址为绝对地址', () => {

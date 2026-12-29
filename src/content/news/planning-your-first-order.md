@@ -2,6 +2,7 @@
 title: "Planning Your First Order"
 category: company-news
 publishDate: 2026-12-02
+updatedDate: 2026-12-23
 coverImage: ../../assets/images/blog/news-first-order.jpg
 summary: "Minimums, sampling and production time, plus the details that help us quote your first style quickly."
 author: Handsome Fashion
