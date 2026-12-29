@@ -10,16 +10,6 @@ export interface CategorySeo {
 }
 
 export const CATEGORY_SEO: Record<string, CategorySeo> = {
-  mens: {
-    heading: "Custom Men's Streetwear",
-    title: "Custom Men's Streetwear Manufacturer",
-    description:
-      'Custom menswear made in Dongguan, China: varsity jackets, hoodies, tracksuits, tees and pants. MOQ 50 pcs per style, bulk production in 18-25 days.',
-    intro: [
-      'Browse men\'s styles our team can adapt for your brand, from varsity jackets and heavyweight hoodies to tracksuits, tees and pants. Each style can be changed in fabric, color, artwork, labels and packaging.',
-      'The minimum order is 50 pieces per style, with bulk production in 18-25 days.',
-    ],
-  },
   'mens-varsity': {
     heading: 'Custom Varsity & Bomber Jackets',
     title: 'Custom Varsity Jackets Manufacturer - MOQ 50',

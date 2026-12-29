@@ -5,10 +5,10 @@ import CategorySidebar from '@/components/product/CategorySidebar.astro';
 import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
 import ProductCard from '@/components/product/ProductCard.astro';
 import Pagination from '@/components/product/Pagination.astro';
-import { PAGE_SIZE, cardProps, productsInCollection, taxonomy } from '@/lib/catalog';
+import { PAGE_SIZE, cardProps, liveCollections, productsInCollection } from '@/lib/catalog';
 
 export const getStaticPaths = (({ paginate }) =>
-  taxonomy.collections.flatMap((collection) =>
+  liveCollections.flatMap((collection) =>
     paginate(productsInCollection(collection.id), { pageSize: PAGE_SIZE, params: { id: collection.id }, props: { collection } }),
   )) satisfies GetStaticPaths;
 
@@ -18,7 +18,6 @@ const { page, collection } = Astro.props;
 <BaseLayout
   title={`${collection.name} Collection${page.currentPage > 1 ? ` – Page ${page.currentPage}` : ''}`}
   description={collection.description}
-  noIndex={page.total === 0}
 >
   <Breadcrumb crumbs={[{ label: 'Products', href: '/products/' }, { label: `${collection.name} Collection` }]} />
 

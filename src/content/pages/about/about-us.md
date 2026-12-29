@@ -17,6 +17,14 @@ blocks:
     imageAlt: Handsome Fashion factory overview
     reverse: false
   - type: richText
+    title: Company Facts
+    paragraphs:
+      - Dongguan Handsome Fashion Garment Co., Ltd is a clothing manufacturer in Humen Town, Dongguan, China. The manufacturing business began in 2014.
+      - We make men's streetwear for brands, wholesalers and retailers, including varsity and bomber jackets, faux leather jackets, hoodies, sweatshirts, tracksuits, T-shirts, pants and shorts.
+      - The minimum order is 50 pieces per style and color. Samples usually take 3-7 days, and bulk production takes 18-25 days. Shipping time is separate.
+      - Every product is made to order as OEM, ODM or private label. You can change the fabric, color, artwork, labels and packaging.
+      - SGS carried out our amfori BSCI social audit on 6 February 2026, and the result is valid until 12 February 2027. Finished goods are inspected to AQL 2.5 before packing.
+  - type: richText
     title: Our Operating Principles
     paragraphs:
       - Every garment drop carries a brand's reputation. Rather than outsourcing critical wash and print steps to unverified third parties, we keep pattern engineering, screen printing, embroidery, and final AQL inspection under direct operational control.

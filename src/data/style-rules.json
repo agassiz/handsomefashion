@@ -1,0 +1,13 @@
+{
+  "minProducts": 12,
+  "styles": [
+    { "id": "chenille-varsity-jackets", "subcategory": "mens-varsity", "attr": "craft", "value": "Chenille Patch" },
+    { "id": "faux-leather-varsity-jackets", "subcategory": "mens-varsity", "attr": "fabric", "value": "PU Leather" },
+    { "id": "screen-print-hoodies", "subcategory": "mens-hoodies", "attr": "craft", "value": "Screen Print" },
+    { "id": "applique-hoodies", "subcategory": "mens-hoodies", "attr": "craft", "value": "Applique" },
+    { "id": "acid-wash-hoodies", "subcategory": "mens-hoodies", "attr": "craft", "value": "Acid Wash" },
+    { "id": "distressed-faux-leather-jackets", "subcategory": "mens-leather", "attr": "craft", "value": "Distressed Finish" },
+    { "id": "printed-tracksuits-sweat-sets", "subcategory": "mens-sets", "attr": "craft", "value": "Screen Print" },
+    { "id": "graphic-tees", "subcategory": "mens-tees", "attr": "craft", "value": "Screen Print" }
+  ]
+}

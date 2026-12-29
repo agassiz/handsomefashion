@@ -2,6 +2,8 @@
 import { Image } from 'astro:assets';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
+import JsonLd from '@/components/global/JsonLd.astro';
+import { organizationLd } from '@/lib/structured-data';
 import InquiryForm from '@/components/forms/InquiryForm.astro';
 import ContactCard from '@/components/blocks/ContactCard.astro';
 import { SITE_CONFIG } from '@/data/site';
@@ -54,6 +56,7 @@ const strengths = [
   title="Contact & Custom Inquiry"
   description="Submit your custom streetwear brief, tech pack, or private-label manufacturing inquiry to Handsome Fashion."
 >
+  <JsonLd slot="head" data={organizationLd(Astro.site!)} />
   <Breadcrumb crumbs={[{ label: 'Contact' }]} />
 
   <section class="site-container py-7 lg:px-12">

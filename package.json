@@ -12,6 +12,7 @@
     "check:functions": "tsc -p functions/tsconfig.json --noEmit",
     "test:api": "node --experimental-strip-types --test tests/inquiry.test.ts",
     "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "indexnow": "node --experimental-strip-types scripts/indexnow.ts",
     "astro": "astro"
   },
   "dependencies": {

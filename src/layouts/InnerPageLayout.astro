@@ -11,9 +11,10 @@ export interface Props {
   section: 'design' | 'service' | 'about';
   description?: string;
   heroImage?: ImageMetadata;
+  noIndex?: boolean;
 }
 
-const { title, subtitle, section, description, heroImage } = Astro.props;
+const { title, subtitle, section, description, heroImage, noIndex } = Astro.props;
 
 const sectionTitleMap: Record<Props['section'], string> = {
   design: 'Design',
@@ -26,7 +27,7 @@ const siblingLinks = SECTION_LINKS[section];
 const currentPath = Astro.url.pathname;
 ---
 
-<BaseLayout title={title} description={description ?? subtitle}>
+<BaseLayout title={title} description={description ?? subtitle} noIndex={noIndex}>
   <PageHero
     title={title}
     subtitle={subtitle}

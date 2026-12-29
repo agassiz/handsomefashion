@@ -15,7 +15,7 @@ const item = 'border border-border px-3 py-1.5 text-sm text-ink-muted transition
 {
   page.lastPage > 1 && (
     <nav class="mt-10 flex flex-wrap items-center justify-center gap-2" aria-label="Pagination">
-      {page.url.prev && <a href={page.url.prev} rel="prev" class={item}>Prev</a>}
+      {page.url.prev && <a href={href(page.currentPage - 1)} rel="prev" class={item}>Prev</a>}
       {nums.map((n) =>
         n === null ? (
           <span class="px-1 text-sm text-ink-subtle" aria-hidden="true">…</span>
@@ -25,7 +25,7 @@ const item = 'border border-border px-3 py-1.5 text-sm text-ink-muted transition
           <a href={href(n)} class={item}>{n}</a>
         ),
       )}
-      {page.url.next && <a href={page.url.next} rel="next" class={item}>Next</a>}
+      {page.url.next && <a href={href(page.currentPage + 1)} rel="next" class={item}>Next</a>}
     </nav>
   )
 }

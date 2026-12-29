@@ -30,7 +30,7 @@ One signal is a reason to start looking. Two or more are a reason to start sampl
 
 ## Three Ways To Split The Work
 
-**By product.** Hoodies with one factory, jackets with the other. This is the simplest option, because each builds expertise and nothing has to match across suppliers. It does not give you a backup for the same product.
+**By product.** [Hoodies](/products/category/mens-hoodies/) with one factory, [jackets](/products/category/mens-outerwear/) with the other. This is the simplest option, because each builds expertise and nothing has to match across suppliers. It does not give you a backup for the same product.
 
 **By volume.** The same style in both places, for example 80% and 20%. This gives real cover, but fit, color and handfeel must match. That takes work.
 

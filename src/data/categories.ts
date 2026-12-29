@@ -1,24 +1,22 @@
 import taxonomy from './catalog/taxonomy.json';
-
-export const PRODUCT_CATEGORY_IDS = taxonomy.categories.map((c) => c.id);
-export type ProductCategoryId = string;
+import { CATEGORY_SEO } from './category-seo';
 
 export interface ProductCategoryMeta {
-  id: ProductCategoryId;
+  id: string;
   name: string;
-  shortName: string;
   description: string;
+  count: number;
   href: string;
 }
 
-/** 商品大类：唯一来源是 src/data/catalog/taxonomy.json（由产品管理后台发布生成）。 */
-export const PRODUCT_CATEGORIES: ProductCategoryMeta[] = taxonomy.categories.map((c) => ({
-  id: c.id,
-  name: c.name,
-  shortName: c.shortName,
-  description: c.description,
-  href: `/products/category/${c.id}/`,
-}));
+/**
+ * 前台的产品分类：只有一层，取后台目录里有产品的子类。
+ * 大类（男装）和没有产品的分类不展示，也不生成页面；旧网址在 astro.config.mjs 里跳转。
+ */
+export const PRODUCT_CATEGORIES: ProductCategoryMeta[] = taxonomy.categories
+  .flatMap((parent) => parent.children.map((c) => ({ ...c, description: CATEGORY_SEO[c.id]?.description ?? parent.description })))
+  .filter((c) => c.count > 0)
+  .map((c) => ({ ...c, href: `/products/category/${c.id}/` }));
 
 export const NEWS_CATEGORY_IDS = [
   'sourcing-guide',

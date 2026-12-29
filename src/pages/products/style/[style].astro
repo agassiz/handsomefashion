@@ -1,0 +1,96 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CategorySidebar from '@/components/product/CategorySidebar.astro';
+import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
+import FaqAccordion from '@/components/blocks/FaqAccordion.astro';
+import JsonLd from '@/components/global/JsonLd.astro';
+import ProductCard from '@/components/product/ProductCard.astro';
+import { getProductCategoryById } from '@/data/categories';
+import { SITE_CONFIG } from '@/data/site';
+import { cardProps, productImage } from '@/lib/catalog';
+import { shareImage } from '@/lib/product-images';
+import { collectionLd, faqLd } from '@/lib/structured-data';
+import { getGuide, stylePages } from '@/lib/style-pages';
+
+/** 专题页只展示精选，完整列表在分类页 */
+const MAX_PRODUCTS = 24;
+
+export function getStaticPaths() {
+  // 一款产品都没有时不生成页面
+  return stylePages.filter((s) => s.products.length > 0).map((style) => ({ params: { style: style.id }, props: { style } }));
+}
+
+const { style } = Astro.props;
+const category = getProductCategoryById(style.subcategory)!;
+const products = style.products.slice(0, MAX_PRODUCTS);
+const guides = await Promise.all(style.guides.map(getGuide));
+const ogImage = (await shareImage(productImage(products[0].images[0]))).src;
+---
+
+<BaseLayout title={style.title} description={style.description} ogImage={ogImage} noIndex={!style.indexable}>
+  <Fragment slot="head">
+    <JsonLd data={collectionLd({ name: style.heading, description: style.description, path: style.href, products }, Astro.site!)} />
+    <JsonLd data={faqLd(style.faq)} />
+  </Fragment>
+  <Breadcrumb crumbs={[{ label: 'Products', href: '/products/' }, { label: category.name, href: category.href }, { label: style.label }]} />
+
+  <section class="site-container grid gap-8 py-8 lg:grid-cols-[300px_1fr] lg:gap-[30px] lg:py-10">
+    <div class="order-2 lg:order-1">
+      <CategorySidebar current={style.subcategory} />
+    </div>
+
+    <div class="order-1 min-w-0 lg:order-2">
+      <h1 class="text-2xl font-bold text-ink lg:text-[27px]">{style.heading}</h1>
+      {style.intro.map((p) => <p class="mt-3 text-[15px] leading-7 text-ink-muted">{p}</p>)}
+
+      <dl class="mt-5 grid grid-cols-1 gap-3 text-sm sm:grid-cols-3">
+        {
+          [
+            ['Minimum order', '50 pieces per style and color'],
+            ['Samples', SITE_CONFIG.sampleTime],
+            ['Bulk production', '18-25 days'],
+          ].map(([label, value]) => (
+            <div class="border border-border bg-surface px-4 py-3">
+              <dt class="text-ink-subtle">{label}</dt>
+              <dd class="mt-0.5 font-semibold text-ink">{value}</dd>
+            </div>
+          ))
+        }
+      </dl>
+
+      <div class="mt-8 grid grid-cols-2 gap-x-5 gap-y-8 xl:grid-cols-4">
+        {products.map((product, i) => <ProductCard {...cardProps(product)} eager={i < 4} />)}
+      </div>
+      <p class="mt-6 text-sm text-ink-muted">
+        Showing {products.length} of {style.products.length} styles.{' '}
+        <a href={category.href} class="text-accent underline">See all {category.name.toLowerCase()}</a>
+      </p>
+
+      <h2 class="mt-12 text-2xl font-bold text-ink">What To Decide Before Sampling</h2>
+      <div class="mt-4 grid gap-5 md:grid-cols-3">
+        {
+          style.choices.map((c) => (
+            <div>
+              <h3 class="font-semibold text-ink">{c.title}</h3>
+              <p class="mt-1.5 text-sm leading-6 text-ink-muted">{c.text}</p>
+            </div>
+          ))
+        }
+      </div>
+
+      <div class="mt-12">
+        <FaqAccordion title="Common Questions" items={style.faq} />
+      </div>
+
+      <h2 class="mt-12 text-2xl font-bold text-ink">Related Guides</h2>
+      <ul class="mt-3 space-y-2 text-sm">
+        {guides.map((g) => <li><a href={`/blog/${g.id}/`} class="text-accent underline">{g.data.title}</a></li>)}
+      </ul>
+
+      <div class="mt-10 flex flex-wrap items-center justify-between gap-4 bg-surface-hover p-6">
+        <p class="text-ink">Have a design or a reference photo? Send it with your quantity and we will quote it.</p>
+        <a href="/contact/" class="rounded-[3px] bg-accent px-6 py-3 text-white transition-colors hover:bg-accent-hover">Get A Quote</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

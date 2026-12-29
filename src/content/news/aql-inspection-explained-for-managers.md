@@ -47,7 +47,7 @@ Two inspectors using the same AQL can reach opposite results if nobody defined t
 - **Major:** a customer would return it. Examples are a hole, a broken zipper, a wrong size label or a crooked logo.
 - **Minor:** visible if you look for it, but unlikely to cause a return. A loose thread is a typical example.
 
-Decide the grey areas for your own product. On a distressed hoodie a raw edge is the design. On a clean jacket it is a major fault. Washed goods need photos of the lightest and darkest acceptable shade.
+Decide the grey areas for your own product. On a distressed hoodie a raw edge is the design. On a clean jacket it is a major fault. [Washed goods](/products/style/acid-wash-hoodies/) need photos of the lightest and darkest acceptable shade.
 
 ## Final Inspection Is The Last Chance, Not The First
 

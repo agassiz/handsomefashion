@@ -17,6 +17,10 @@ export interface SiteConfig {
   copyrightOwner: string;
   /** 公司成立年份 */
   foundingYear: string;
+  /** 打样周期 */
+  sampleTime: string;
+  /** 社会责任审核，与 about/certification 页一致；每年复审后更新 */
+  audit: string;
   seo: {
     titleSuffix: string;
     defaultTitle: string;
@@ -41,6 +45,8 @@ export const SITE_CONFIG: SiteConfig = {
   postcode: '523900',
   copyrightOwner: 'Dongguan Handsome Fashion Garment Co., Ltd',
   foundingYear: '2014',
+  sampleTime: '3-7 days',
+  audit: 'amfori BSCI social audit by SGS on 6 February 2026, valid until 12 February 2027',
   seo: {
     titleSuffix: ' | Handsome Fashion',
     defaultTitle: 'Handsome Fashion | Custom Streetwear & Private Label Manufacturer',

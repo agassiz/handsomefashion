@@ -19,4 +19,4 @@ A trade show puts samples from many factories within walking distance. These che
 
 Take photos with the style numbers visible. They make follow-up much faster.
 
-If you have already seen a style you like, send the photo through our [Contact](/contact/) page.
+Browse our [catalog](/products/) before the show. If you have already seen a style you like, send the photo through our [Contact](/contact/) page.

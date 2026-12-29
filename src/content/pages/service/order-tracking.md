@@ -2,6 +2,7 @@
 title: Production Order Tracking
 subtitle: Submit your PO or order reference to receive a live workshop status update from your assigned merchandiser.
 section: service
+noIndex: true
 seoDescription: Check the real-time cutting, wash, sewing, QC, or freight status of your Handsome Fashion production order.
 blocks:
   - type: tracking

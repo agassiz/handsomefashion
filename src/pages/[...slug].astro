@@ -8,7 +8,7 @@ import FaqAccordion from '@/components/blocks/FaqAccordion.astro';
 import ResourceDownload from '@/components/blocks/ResourceDownload.astro';
 import OrderTrackingForm from '@/components/blocks/OrderTrackingForm.astro';
 import JsonLd from '@/components/global/JsonLd.astro';
-import { faqLd } from '@/lib/structured-data';
+import { faqLd, organizationLd } from '@/lib/structured-data';
 import CtaBanner from '@/components/blocks/CtaBanner.astro';
 
 export async function getStaticPaths() {
@@ -31,7 +31,9 @@ const hasMarkdownBody = Boolean(page.body && page.body.trim().length > 0);
   section={page.data.section}
   description={page.data.seoDescription}
   heroImage={page.data.heroImage}
+  noIndex={page.data.noIndex}
 >
+  {page.id === 'about/about-us' && <JsonLd data={organizationLd(Astro.site!)} />}
   {faqItems.length > 0 && <JsonLd data={faqLd(faqItems)} />}
   {
     page.data.blocks.map((block) => {

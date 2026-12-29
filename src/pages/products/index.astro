@@ -4,71 +4,44 @@ import CategorySidebar from '@/components/product/CategorySidebar.astro';
 import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
 import ProductCard from '@/components/product/ProductCard.astro';
 import { PRODUCT_CATEGORIES } from '@/data/categories';
-import { PAGE_SIZE, allProducts, cardProps, productsInOrder, taxonomy } from '@/lib/catalog';
+import { PAGE_SIZE, cardProps, productsInOrder, taxonomy } from '@/lib/catalog';
 
 const filterDefs = taxonomy.filters.map((key) => ({ key, ...taxonomy.attributes[key] }));
-const subOptions = taxonomy.categories.flatMap((c) => c.children.map((s) => ({ id: s.id, name: `${c.shortName} · ${s.name}` })));
 const selectClass =
   'w-full border border-border bg-surface px-2 py-2 text-sm text-ink focus:border-accent focus:outline-none';
 ---
 
 <BaseLayout
-  title="Custom Streetwear Catalog"
-  description="Browse custom varsity jackets, hoodies, tracksuits, tees, pants and outerwear from our Dongguan factory. MOQ 50 pcs per style, OEM/ODM and private label."
+  title="Custom Men's Streetwear Catalog"
+  description="Browse custom men's varsity jackets, hoodies, tracksuits, tees, pants and outerwear from our Dongguan factory. MOQ 50 pcs per style, OEM/ODM and private label."
 >
   <Breadcrumb crumbs={[{ label: 'Products' }]} />
 
   <section class="site-container grid gap-8 py-8 lg:grid-cols-[300px_1fr] lg:gap-[30px] lg:py-10">
-    <CategorySidebar />
+    <div class="order-2 lg:order-1">
+      <CategorySidebar />
+    </div>
 
-    <div>
-      <h1 class="text-2xl font-bold text-ink lg:text-[27px]">Custom Streetwear Products</h1>
+    <div class="order-1 min-w-0 lg:order-2">
+      <h1 class="text-2xl font-bold text-ink lg:text-[27px]">Custom Men's Streetwear</h1>
       <p class="mt-2 text-sm leading-relaxed text-ink-muted">
         Explore proven cut-and-sew blocks ready for your custom Pantone colors, wash finishes, graphics, and private-label trims.
       </p>
-      <div class="mt-4 flex flex-col justify-between gap-3 bg-surface-hover px-3 py-2.5 lg:flex-row lg:items-center">
-        <div class="flex flex-wrap items-center gap-x-5 gap-y-2" role="group" aria-label="Filter products by category">
-          <button
-            type="button"
-            data-product-filter="all"
-            aria-pressed="true"
-            class="cursor-pointer text-sm text-ink-muted transition-colors hover:text-accent aria-pressed:font-semibold aria-pressed:text-accent"
-          >
-            All ({allProducts.length})
-          </button>
-          {
-            PRODUCT_CATEGORIES.map((cat) => {
-              const count = allProducts.filter((p) => p.category === cat.id).length;
-              return (
-                <button
-                  type="button"
-                  data-product-filter={cat.id}
-                  aria-pressed="false"
-                  class="cursor-pointer text-sm text-ink-muted transition-colors hover:text-accent aria-pressed:font-semibold aria-pressed:text-accent"
-                >
-                  {cat.shortName} ({count})
-                </button>
-              );
-            })
-          }
-        </div>
-
-        <div class="w-full lg:w-72">
-          <label class="sr-only" for="product-search-input">Search products</label>
-          <input
-            id="product-search-input"
-            type="search"
-            placeholder="Search SKU, fabric, or style..."
-            class="w-full border border-border bg-surface px-3 py-2 text-sm text-ink placeholder:text-ink-subtle focus:border-accent focus:outline-none"
-          />
-        </div>
+      <div class="mt-4">
+        <label class="sr-only" for="product-search-input">Search products</label>
+        <input
+          id="product-search-input"
+          type="search"
+          placeholder="Search SKU, fabric, or style..."
+          class="w-full border border-border bg-surface px-3 py-2 text-sm text-ink placeholder:text-ink-subtle focus:border-accent focus:outline-none"
+        />
       </div>
       <div class="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-5">
         <div>
-          <label class="sr-only" for="filter-sub">Sub-category</label>
+          <label class="sr-only" for="filter-sub">Category</label>
           <select id="filter-sub" data-filter-select="sub" class={selectClass}>
-            <option value="">All sub-categories</option>
-            {subOptions.map((o) => <option value={o.id}>{o.name}</option>)}
+            <option value="">All categories</option>
+            {PRODUCT_CATEGORIES.map((c) => <option value={c.id}>{c.name} ({c.count})</option>)}
           </select>
         </div>
         {
@@ -146,7 +119,6 @@ const selectClass =
     return el as T;
   }
 
-  const filterBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-product-filter]'));
   const selects = Array.from(document.querySelectorAll<HTMLSelectElement>('[data-filter-select]'));
   const searchInput = byId<HTMLInputElement>('product-search-input');
   const grid = byId('product-grid');
@@ -156,7 +128,6 @@ const selectClass =
   const pager = byId('products-pager');
   const pageSize = Number(pager.dataset.pageSize);
 
-  let activeCategory = 'all';
   let currentPage = 1;
 
   // 首页 12 款直接在 HTML 里；其余产品等访客翻页、筛选或搜索时才读取
@@ -175,7 +146,6 @@ const selectClass =
   }
 
   function matches(item: CatalogIndexItem, query: string): boolean {
-    if (activeCategory !== 'all' && item.category !== activeCategory) return false;
     if (query && !`${item.title} ${item.sku} ${Object.values(item.attrs).join(' ')}`.toLowerCase().includes(query)) return false;
     return selects.every((sel) => {
       if (!sel.value) return true;
@@ -264,17 +234,6 @@ const selectClass =
     renderPager(totalPages);
   }
 
-  function setCategory(nextCategory: string): void {
-    activeCategory = nextCategory;
-    currentPage = 1;
-    filterBtns.forEach((btn) => {
-      btn.setAttribute('aria-pressed', btn.dataset.productFilter === nextCategory ? 'true' : 'false');
-    });
-    void update();
-  }
-
-  filterBtns.forEach((btn) => btn.addEventListener('click', () => setCategory(btn.dataset.productFilter!)));
-
   const restart = () => {
     currentPage = 1;
     void update();
@@ -286,7 +245,7 @@ const selectClass =
   byId('products-reset-btn').addEventListener('click', () => {
     searchInput.value = '';
     selects.forEach((sel) => (sel.value = ''));
-    setCategory('all');
+    restart();
   });
 
   renderPager(Math.ceil(Number(pager.dataset.total) / pageSize));

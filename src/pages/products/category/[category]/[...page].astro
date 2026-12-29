@@ -1,54 +1,48 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { getEntry } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import CategorySidebar from '@/components/product/CategorySidebar.astro';
 import Breadcrumb from '@/components/blocks/Breadcrumb.astro';
+import JsonLd from '@/components/global/JsonLd.astro';
 import ProductCard from '@/components/product/ProductCard.astro';
 import Pagination from '@/components/product/Pagination.astro';
+import { PRODUCT_CATEGORIES } from '@/data/categories';
 import { CATEGORY_SEO } from '@/data/category-seo';
 import { shareImage } from '@/lib/product-images';
-import { PAGE_SIZE, cardProps, categoryEntries, categoryHref, productImage, productsInCategory, taxonomy } from '@/lib/catalog';
+import { PAGE_SIZE, cardProps, productImage, productsInCategory } from '@/lib/catalog';
+import { collectionLd } from '@/lib/structured-data';
+import { getGuide, stylesInCategory } from '@/lib/style-pages';
 
 export const getStaticPaths = (({ paginate }) =>
-  categoryEntries().flatMap((entry) =>
+  PRODUCT_CATEGORIES.flatMap((entry) =>
     paginate(productsInCategory(entry.id), { pageSize: PAGE_SIZE, params: { category: entry.id }, props: { entry } }),
   )) satisfies GetStaticPaths;
 
 const { page, entry } = Astro.props;
-const topId = entry.parent?.id ?? entry.id;
-const children = taxonomy.categories.find((c) => c.id === topId)?.children ?? [];
-const crumbs = [
-  { label: 'Products', href: '/products/' },
-  ...(entry.parent ? [{ label: entry.parent.name, href: categoryHref(entry.parent.id) }] : []),
-  { label: entry.name },
-];
-// 子类名已包含大类简称时不重复（如 Jersey + Baseball Jerseys）
-const plainName =
-  entry.parent && !entry.name.includes(entry.parent.shortName) ? `${entry.parent.shortName} ${entry.name}` : entry.name;
 const seo = CATEGORY_SEO[entry.id];
-const heading = seo?.heading ?? plainName;
-const description = seo?.description ?? entry.description;
+const heading = seo?.heading ?? entry.name;
 const intro = seo?.intro ?? [entry.description];
-const guide = seo?.guide ? await getEntry('news', seo.guide) : undefined;
-if (seo?.guide && !guide) throw new Error(`分类 ${entry.id} 引用了不存在的指南：${seo.guide}`);
+const guide = seo?.guide ? await getGuide(seo.guide) : undefined;
+const styles = stylesInCategory(entry.id);
 const isFirstPage = page.currentPage === 1;
 const pageLabel = isFirstPage ? '' : ` - Page ${page.currentPage}`;
-const ogImage = page.data[0] && (await shareImage(productImage(page.data[0].images[0]))).src;
+const description = isFirstPage ? entry.description : `Page ${page.currentPage} of ${page.lastPage}. ${entry.description}`;
+const ogImage = (await shareImage(productImage(page.data[0].images[0]))).src;
 ---
 
-<BaseLayout
-  title={`${isFirstPage ? (seo?.title ?? plainName) : heading}${pageLabel}`}
-  description={isFirstPage ? description : `Page ${page.currentPage} of ${page.lastPage}. ${description}`}
-  ogImage={ogImage}
-  noIndex={page.total === 0}
->
-  <Breadcrumb crumbs={crumbs} />
+<BaseLayout title={`${isFirstPage ? (seo?.title ?? entry.name) : heading}${pageLabel}`} description={description} ogImage={ogImage}>
+  <JsonLd
+    slot="head"
+    data={collectionLd({ name: `${heading}${pageLabel}`, description, path: Astro.url.pathname, products: page.data }, Astro.site!)}
+  />
+  <Breadcrumb crumbs={[{ label: 'Products', href: '/products/' }, { label: entry.name }]} />
 
   <section class="site-container grid gap-8 py-8 lg:grid-cols-[300px_1fr] lg:gap-[30px] lg:py-10">
-    <CategorySidebar current={topId} currentSub={entry.parent ? entry.id : undefined} />
+    <div class="order-2 lg:order-1">
+      <CategorySidebar current={entry.id} />
+    </div>
 
-    <div>
+    <div class="order-1 min-w-0 lg:order-2">
       <h1 class="text-2xl font-bold text-ink lg:text-[27px]">{heading}{pageLabel}</h1>
       {isFirstPage && intro.map((p) => <p class="mt-2 text-sm leading-relaxed text-ink-muted">{p}</p>)}
       {
@@ -62,12 +56,12 @@ const ogImage = page.data[0] && (await shareImage(productImage(page.data[0].imag
         )
       }
       {
-        !entry.parent && (
+        styles.length > 0 && (
           <ul class="mt-4 flex flex-wrap gap-2 text-sm">
-            {children.map((c) => (
+            {styles.map((s) => (
               <li>
-                <a href={categoryHref(c.id)} class="border border-border bg-surface px-3 py-1.5 text-ink-muted transition-colors hover:border-accent hover:text-accent">
-                  {c.name} ({c.count})
+                <a href={s.href} class="block border border-border bg-surface px-3 py-1.5 text-ink-muted transition-colors hover:border-accent hover:text-accent">
+                  {s.label} ({s.products.length})
                 </a>
               </li>
             ))}
@@ -78,7 +72,7 @@ const ogImage = page.data[0] && (await shareImage(productImage(page.data[0].imag
       <div class="grid grid-cols-2 gap-x-5 gap-y-8 xl:grid-cols-4">
         {page.data.map((product, i) => <ProductCard {...cardProps(product)} eager={i < 4} />)}
       </div>
-      <Pagination page={page} base={categoryHref(entry.id)} />
+      <Pagination page={page} base={entry.href} />
     </div>
   </section>
 </BaseLayout>

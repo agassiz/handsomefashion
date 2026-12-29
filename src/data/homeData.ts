@@ -124,14 +124,14 @@ export const CASE_OVERVIEW = {
     {
       headline: 'Washed Hoodie',
       lines: ['Heavyweight', 'Fleece & Rhinestones'],
-      href: '/products/category/mens/',
+      href: '/products/style/acid-wash-hoodies/',
       image: case2,
       imageAlt: 'Model in a washed blue hoodie with applique lettering and rhinestone sleeves',
     },
     {
       headline: 'Tie-Dye Tee',
       lines: ['Cropped Fit', 'Distressed Hem'],
-      href: '/products/category/mens/',
+      href: '/products/category/mens-tees/',
       image: case3,
       imageAlt: 'Model in a light blue tie-dye cropped T-shirt with a distressed hem',
     },
@@ -209,6 +209,10 @@ export const ABOUT_VIDEO_DATA = {
   posterImage: workshopPoster,
   posterAlt: 'Handsome Fashion sewing team at work on the Dongguan production line',
   videoUrl: 'https://youtu.be/-pb_lF5EjGE',
+  /** 以下三项与 YouTube 页面一致，换视频时一起更新 */
+  videoName: 'Dongguan Handsome Fashion Garment Factory',
+  videoUploadDate: '2026-12-22T09:20:31-08:00',
+  videoDuration: 'PT1M27S',
   cta: { label: 'Learn More', href: '/about/manufacturing/' },
 };
 

@@ -16,4 +16,4 @@ We meet buyers in person at the MAGIC apparel trade show. At our booth, they can
 - Your target price and quantity per color
 - The delivery date you are working toward
 
-Can't make it to a show? Send the same details through our [Contact](/contact/) page and we will reply with fabric options and a quote.
+Can't make it to a show? Look through our [catalog](/products/) and send the same details through our [Contact](/contact/) page and we will reply with fabric options and a quote.

@@ -109,6 +109,8 @@ const pages = defineCollection({
       section: z.enum(['design', 'service', 'about']),
       heroImage: image().optional(),
       seoDescription: z.string().min(1),
+      /** 没有搜索价值的功能页设为 true；astro.config.mjs 会同时把它移出 sitemap */
+      noIndex: z.boolean().default(false),
       blocks: z
         .array(
           z.discriminatedUnion('type', [

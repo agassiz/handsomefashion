@@ -11,10 +11,12 @@ import SupplierChecklist from '@/components/product/SupplierChecklist.astro';
 import JsonLd from '@/components/global/JsonLd.astro';
 import { productLd } from '@/lib/structured-data';
 import InquiryForm from '@/components/forms/InquiryForm.astro';
-import { getProductCategoryById, type ProductCategoryId } from '@/data/categories';
+import { getProductCategoryById } from '@/data/categories';
+import { CATEGORY_SEO } from '@/data/category-seo';
 import { SITE_CONFIG } from '@/data/site';
 import { cardImage, detailImage, shareImage } from '@/lib/product-images';
-import { allProducts, cardProps, categoryHref, productImage, relatedProducts, taxonomy } from '@/lib/catalog';
+import { getGuide, stylesOfProduct } from '@/lib/style-pages';
+import { allProducts, cardProps, productImage, relatedProducts, taxonomy } from '@/lib/catalog';
 
 export function getStaticPaths() {
   return allProducts.map((product) => ({
@@ -24,8 +26,11 @@ export function getStaticPaths() {
 }
 
 const { product } = Astro.props;
-const categoryMeta = getProductCategoryById(product.category);
-const sub = taxonomy.categories.find((c) => c.id === product.category)?.children.find((c) => c.id === product.subcategory);
+const category = getProductCategoryById(product.subcategory);
+if (!category) throw new Error(`商品 ${product.slug} 的分类没有对应页面：${product.subcategory}`);
+const guideId = CATEGORY_SEO[product.subcategory]?.guide;
+const guide = guideId ? await getGuide(guideId) : undefined;
+const styles = stylesOfProduct(product.slug);
 const collection = taxonomy.collections.find((c) => c.id === product.collection);
 const galleryImages = product.images.map(productImage);
 const detailImages = await Promise.all(galleryImages.map((img) => detailImage(img)));
@@ -37,11 +42,7 @@ const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 // 规格表：通用字段 + 产品属性 + 产品自带规格，与参考页的右侧参数表一致
 const specRows: { label: string; value: string; href?: string }[] = [
-  ...(sub
-    ? [{ label: 'Categories', value: sub.name, href: categoryHref(sub.id) }]
-    : categoryMeta
-      ? [{ label: 'Categories', value: categoryMeta.name, href: categoryMeta.href }]
-      : []),
+  { label: 'Categories', value: category.name, href: category.href },
   { label: 'Brand', value: `${SITE_CONFIG.brandName} Custom Streetwear Manufacturer` },
   { label: 'Product Specifications', value: product.sku },
   { label: 'Country of origin', value: 'Made In China' },
@@ -57,7 +58,7 @@ const ld = productLd(
     sku: product.sku,
     title: product.title,
     summary: product.summary,
-    categoryName: sub?.name ?? categoryMeta?.name ?? product.category,
+    categoryName: category.name,
     color: product.attrs.color,
     material: product.specs.find((s) => s.label === 'Material')?.value,
     properties: [
@@ -77,8 +78,7 @@ const ld = productLd(
   <Breadcrumb
     crumbs={[
       { label: 'Products', href: '/products/' },
-      ...(categoryMeta ? [{ label: categoryMeta.name, href: categoryMeta.href }] : []),
-      ...(sub ? [{ label: sub.name, href: categoryHref(sub.id) }] : []),
+      { label: category.name, href: category.href },
       { label: product.title },
     ]}
   />
@@ -86,7 +86,7 @@ const ld = productLd(
   <section class="site-container grid gap-8 py-8 lg:grid-cols-[300px_1fr] lg:gap-[30px] lg:py-10">
     <!-- 左侧栏：分类 + 卖点卡片 + 相关产品（窄屏排到正文后面） -->
     <div class="order-2 space-y-8 lg:order-1">
-      <CategorySidebar current={product.category as ProductCategoryId} currentSub={product.subcategory} />
+      <CategorySidebar current={product.subcategory} />
       <SupplierPromo />
       {
         related.length > 0 && (
@@ -162,6 +162,26 @@ const ld = productLd(
           collection && (
             <p>
               Part of the <a href={`/collections/${collection.id}/`} class="text-accent underline">{collection.name}</a> collection.
+            </p>
+          )
+        }
+        {
+          styles.length > 0 && (
+            <p>
+              See more:{' '}
+              {styles.map((s, i) => (
+                <Fragment>
+                  {i > 0 && ', '}
+                  <a href={s.href} class="text-accent underline">{s.heading}</a>
+                </Fragment>
+              ))}
+            </p>
+          )
+        }
+        {
+          guide && (
+            <p>
+              Buying guide: <a href={`/blog/${guide.id}/`} class="text-accent underline">{guide.data.title}</a>
             </p>
           )
         }

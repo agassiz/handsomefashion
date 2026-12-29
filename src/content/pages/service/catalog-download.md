@@ -2,6 +2,7 @@
 title: Catalog & Resource Downloads
 subtitle: Request seasonal lookbooks, heavyweight fabric specification sheets, and blank silhouette measurement charts.
 section: service
+noIndex: true
 seoDescription: Request Handsome Fashion streetwear catalogs, GSM fabric cards, trim lookbooks, and standard measurement spec sheets.
 blocks:
   - type: download

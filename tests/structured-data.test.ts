@@ -1,7 +1,7 @@
 // 结构化数据：面包屑层级、产品字段，以及内容里的标签不会破坏页面。
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { breadcrumbLd, productLd, serializeLd } from '../src/lib/structured-data.ts';
+import { breadcrumbLd, collectionLd, productLd, serializeLd } from '../src/lib/structured-data.ts';
 
 const SITE = new URL('https://www.example.com');
 
@@ -21,6 +21,14 @@ test('产品：图片与网址为绝对地址，没有材质时不输出，也�
   assert.equal(ld.url, 'https://www.example.com/products/tee/');
   assert.deepEqual(ld.image, ['https://www.example.com/a.jpg']);
   for (const key of ['material', 'offers', 'review', 'aggregateRating']) assert.ok(!(key in ld), key);
+});
+
+test('列表页：产品序号从 1 开始，网址为绝对地址', () => {
+  const ld = collectionLd({ name: 'Hoodies', description: 'd', path: '/products/category/mens-hoodies/', products: [{ slug: 'a', title: 'A' }, { slug: 'b', title: 'B' }] }, SITE);
+  assert.equal(ld.url, 'https://www.example.com/products/category/mens-hoodies/');
+  const list = ld.mainEntity as { numberOfItems: number; itemListElement: unknown[] };
+  assert.equal(list.numberOfItems, 2);
+  assert.deepEqual(list.itemListElement[1], { '@type': 'ListItem', position: 2, name: 'B', url: 'https://www.example.com/products/b/' });
 });
 
 test('序列化：内容里的 </script> 被转义，解析后内容不变', () => {

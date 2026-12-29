@@ -2,12 +2,28 @@
 import { Image } from 'astro:assets';
 import { ABOUT_VIDEO_DATA } from '@/data/homeData';
 import { youtubeEmbedUrl, youtubeId } from '@/lib/youtube';
+import JsonLd from '@/components/global/JsonLd.astro';
+import { shareImage } from '@/lib/product-images';
+import { videoLd } from '@/lib/structured-data';
 import SectionHeading from './SectionHeading.astro';
 
 const videoId = youtubeId(ABOUT_VIDEO_DATA.videoUrl);
 if (!videoId) throw new Error(`首页视频不是有效的 YouTube 链接：${ABOUT_VIDEO_DATA.videoUrl}`);
+const thumbnail = await shareImage(ABOUT_VIDEO_DATA.posterImage);
+const ld = videoLd(
+  {
+    name: ABOUT_VIDEO_DATA.videoName,
+    description: ABOUT_VIDEO_DATA.description,
+    embedUrl: `https://www.youtube.com/embed/${videoId}`,
+    thumbnail: thumbnail.src,
+    uploadDate: ABOUT_VIDEO_DATA.videoUploadDate,
+    duration: ABOUT_VIDEO_DATA.videoDuration,
+  },
+  Astro.site!,
+);
 ---
 
+<JsonLd data={ld} />
 <section class="bg-surface py-10 lg:py-[73px]">
   <div class="site-container grid items-center gap-6 lg:grid-cols-[571fr_703fr] lg:gap-12">
     <div>

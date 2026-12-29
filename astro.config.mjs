@@ -6,18 +6,20 @@ import tailwindcss from '@tailwindcss/vite';
 
 const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
 
-// 与页面上的 noindex 保持一致：没有产品的分类和合集、心愿单、后台都不进 sitemap
 const products = JSON.parse(read('./src/data/catalog/products.json'));
 const taxonomy = JSON.parse(read('./src/data/catalog/taxonomy.json'));
-const usedIds = new Set(products.flatMap((p) => [p.category, p.subcategory, p.collection]));
-const excluded = new Set([
-  '/wishlist/',
-  ...taxonomy.categories
-    .flatMap((c) => [c.id, ...c.children.map((s) => s.id)])
-    .filter((id) => !usedIds.has(id))
-    .map((id) => `/products/category/${id}/`),
-  ...taxonomy.collections.filter((c) => !usedIds.has(c.id)).map((c) => `/collections/${c.id}/`),
-]);
+const usedIds = new Set(products.flatMap((p) => [p.subcategory, p.collection]));
+
+// 与页面上的 noindex 保持一致：心愿单、标了 noIndex 的内页、产品不足的专题页都不进 sitemap
+const PAGES_DIR = './src/content/pages/';
+const noIndexPages = readdirSync(new URL(PAGES_DIR, import.meta.url), { recursive: true })
+  .filter((name) => name.endsWith('.md') && /^noIndex:\s*true\s*$/m.test(read(PAGES_DIR + name)))
+  .map((name) => `/${name.slice(0, -3)}/`);
+const styleRules = JSON.parse(read('./src/data/style-rules.json'));
+const thinStyles = styleRules.styles
+  .filter((s) => products.filter((p) => p.subcategory === s.subcategory && p.attrs[s.attr] === s.value).length < styleRules.minProducts)
+  .map((s) => `/products/style/${s.id}/`);
+const excluded = new Set(['/wishlist/', ...noIndexPages, ...thinStyles]);
 
 // 只有博客有可靠的日期；产品数据里没有更新时间，不写虚假的 lastmod
 const NEWS_DIR = './src/content/news/';
@@ -41,6 +43,11 @@ const retiredRedirects = [
     .map(([slug, sub]) => [`/products/${slug}`, usedIds.has(sub) ? `/products/category/${sub}/` : '/products/']),
   ...retired.posts.filter((id) => !postDates.has(`/blog/${id}/`)).map((id) => [`/blog/${id}`, '/blog/']),
 ];
+// 前台只有一层分类：大类、空分类和空合集没有页面，旧网址（含翻页）跳到产品列表
+const emptyListings = [
+  ...taxonomy.categories.flatMap((c) => [c.id, ...c.children.map((s) => s.id).filter((id) => !usedIds.has(id))]).map((id) => `/products/category/${id}`),
+  ...taxonomy.collections.filter((c) => !usedIds.has(c.id)).map((c) => `/collections/${c.id}`),
+];
 const redirectsFile = {
   name: 'retired-redirects',
   hooks: {
@@ -48,7 +55,10 @@ const redirectsFile = {
     'astro:build:done': ({ dir }) =>
       appendFileSync(
         new URL('_redirects', dir),
-        retiredRedirects.flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`]).join('\n') + '\n',
+        [
+          ...retiredRedirects.flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`]),
+          ...emptyListings.flatMap((from) => [`${from} /products/ 301`, `${from}/* /products/ 301`]),
+        ].join('\n') + '\n',
       ),
   },
 };

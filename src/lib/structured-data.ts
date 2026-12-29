@@ -102,6 +102,30 @@ export function productLd(p: ProductLdInput, site: URL): JsonLd {
   };
 }
 
+/** 分类页、专题页：列出本页展示的产品 */
+export function collectionLd(
+  c: { name: string; description: string; path: string; products: { slug: string; title: string }[] },
+  site: URL,
+): JsonLd {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: c.name,
+    description: c.description,
+    url: abs(c.path, site),
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: c.products.length,
+      itemListElement: c.products.map((p, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: p.title,
+        url: abs(`/products/${p.slug}/`, site),
+      })),
+    },
+  };
+}
+
 export function articleLd(
   a: { title: string; summary: string; path: string; image: string; published: Date },
   site: URL,
@@ -115,6 +139,23 @@ export function articleLd(
     datePublished: a.published.toISOString(),
     mainEntityOfPage: abs(a.path, site),
     author: organizationRef(site),
+    publisher: organizationRef(site),
+  };
+}
+
+export function videoLd(
+  v: { name: string; description: string; embedUrl: string; thumbnail: string; uploadDate: string; duration: string },
+  site: URL,
+): JsonLd {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: v.name,
+    description: v.description,
+    thumbnailUrl: abs(v.thumbnail, site),
+    uploadDate: v.uploadDate,
+    duration: v.duration,
+    embedUrl: v.embedUrl,
     publisher: organizationRef(site),
   };
 }

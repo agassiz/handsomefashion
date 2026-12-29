@@ -50,7 +50,7 @@ You do not need to choose stitch density, needle type or exact seam allowance. A
 
 You can still start. Send:
 
-1. A reference garment, or clear photos of the front, back and details.
+1. A reference garment, clear photos of the front, back and details, or a style from our [catalog](/products/).
 2. Your size chart, or the measurements of a garment that fits well.
 3. Your artwork files and the approximate size of each graphic.
 4. Quantity per color and your delivery date.

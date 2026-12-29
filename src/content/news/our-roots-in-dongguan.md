@@ -18,6 +18,6 @@ Our manufacturing business began in 2014. In June 2024 we reorganized to bring p
 
 ### Who We Work With
 
-We manufacture private label clothing for independent brands, wholesalers and retailers in the US, UK, EU and Australia. We can produce to your tech pack or develop a sample from a reference photo.
+We manufacture private label [men's streetwear](/products/) for independent brands, wholesalers and retailers in the US, UK, EU and Australia. We can produce to your tech pack or develop a sample from a reference photo.
 
 See how an order moves through the factory on our [Manufacturing](/about/manufacturing/) page.

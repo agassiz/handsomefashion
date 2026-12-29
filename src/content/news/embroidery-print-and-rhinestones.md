@@ -16,11 +16,11 @@ Stitched detail with visible texture. It suits chest lettering, shoulder motifs 
 
 ### Chenille And Applique
 
-Raised, textured lettering with a varsity feel. It works best for bold shapes and short words.
+Raised, textured lettering with a varsity feel. It works best for bold shapes and short words. See it on our [applique hoodies](/products/style/applique-hoodies/) and [chenille varsity jackets](/products/style/chenille-varsity-jackets/).
 
 ### Printing
 
-The best choice for full-color artwork, large back graphics and cracked vintage effects. We print both on rolls of fabric and on cut garment panels, so a graphic can also wrap across a seam.
+The best choice for full-color artwork, large back graphics and cracked vintage effects. We print both on rolls of fabric and on cut garment panels, so a graphic can also wrap across a seam. Our [screen print hoodies](/products/style/screen-print-hoodies/) show different sizes and positions.
 
 ### Rhinestones
 

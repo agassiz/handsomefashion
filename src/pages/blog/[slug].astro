@@ -22,11 +22,13 @@ const formattedDate = post.data.publishDate.toISOString().slice(0, 10);
 
 const shareImage = await getImage({ src: post.data.coverImage, width: 1200, format: 'jpeg', quality: 80 });
 
+// 推荐文章：同分类优先，不够时用其他分类的最新文章补足
+const sameCategory = (p: typeof post) => Number(p.data.category === post.data.category);
 const otherPosts = (
   await getCollection('news', ({ data, id }) => !data.draft && id !== post.id)
 )
-  .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf())
-  .slice(0, 2);
+  .sort((a, b) => sameCategory(b) - sameCategory(a) || b.data.publishDate.valueOf() - a.data.publishDate.valueOf())
+  .slice(0, 4);
 ---
 
 <BaseLayout title={post.data.title} description={post.data.summary} ogImage={shareImage.src} ogType="article">

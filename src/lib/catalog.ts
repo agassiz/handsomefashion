@@ -89,14 +89,8 @@ export const productsInCollection = (id: string) => sorted.filter((p) => p.colle
 export const featuredProducts = (n = 8) => sorted.filter((p) => p.featured).slice(0, n);
 export const productsWithTag = (tag: string, n = 8) => sorted.filter((p) => p.tags.includes(tag)).slice(0, n);
 
-/** 分类页路由用：父类和子类都有自己的列表页。 */
-export function categoryEntries() {
-  return taxonomy.categories.flatMap((c) => [
-    { id: c.id, name: c.name, description: c.description, parent: undefined as Category | undefined },
-    ...c.children.map((s) => ({ id: s.id, name: s.name, description: c.description, parent: c })),
-  ]);
-}
-export const categoryHref = (id: string) => `/products/category/${id}/`;
+/** 有产品的合集；空合集不展示，也不生成页面 */
+export const liveCollections = taxonomy.collections.filter((c) => allProducts.some((p) => p.collection === c.id));
 
 /** 同类推荐：固定算法（同子类里属性重合最多的），每次构建结果一致。 */
 export function relatedProducts(p: Product, n = 4): Product[] {

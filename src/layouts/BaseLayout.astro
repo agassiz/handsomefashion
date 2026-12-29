@@ -30,9 +30,10 @@ const {
   theme = 'light',
 } = Astro.props;
 
-const resolvedTitle = title
-  ? `${title}${SITE_CONFIG.seo.titleSuffix}`
-  : SITE_CONFIG.seo.defaultTitle;
+// 加上品牌名会超出搜索结果显示长度时，只保留页面标题
+const MAX_TITLE_LENGTH = 65;
+const brandedTitle = title ? `${title}${SITE_CONFIG.seo.titleSuffix}` : SITE_CONFIG.seo.defaultTitle;
+const resolvedTitle = title && brandedTitle.length > MAX_TITLE_LENGTH ? title : brandedTitle;
 
 const siteBase = Astro.site ?? new URL(Astro.url.origin);
 const canonicalUrl = new URL(canonicalPath ?? Astro.url.pathname, siteBase).toString();

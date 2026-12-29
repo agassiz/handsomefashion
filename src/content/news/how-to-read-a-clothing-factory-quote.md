@@ -58,7 +58,7 @@ To compare fairly, send every factory the same [tech pack](/blog/what-to-include
 
 ## Ways To Bring The Price Down
 
-1. Use fewer colors in the print.
+1. Use fewer colors in the print. This matters most on [screen print hoodies](/products/style/screen-print-hoodies/) and [graphic tees](/products/style/graphic-tees/).
 2. Put artwork in fewer positions.
 3. Choose a stock fabric color instead of a custom dye.
 4. Order more of one color instead of a few of many.

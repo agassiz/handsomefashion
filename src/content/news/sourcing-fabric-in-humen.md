@@ -16,7 +16,7 @@ Humen Fumin Fabric Market is ten minutes from us, and our sourcing lead visits d
 
 ### How We Recommend A Fabric
 
-We start from your reference garment and target price, then suggest fabrics by weight, texture and drape.
+We start from your reference garment and target price, then suggest fabrics by weight, texture and drape. For a [varsity jacket](/products/category/mens-varsity/) that may mean comparing several wool blends.
 
 ### How You Can Help
 

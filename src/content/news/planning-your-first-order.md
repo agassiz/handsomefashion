@@ -20,7 +20,7 @@ Samples typically take 3–7 days, and bulk production usually takes 18–25 day
 
 ### What To Send Us
 
-- A tech pack, style number or reference photo
+- A tech pack, a style number from our [catalog](/products/) or a reference photo
 - Quantity per color and your target price
 - Artwork files and where each graphic should go
 - Your delivery date, if you have one

@@ -20,7 +20,7 @@ draft: false
 | Pre-production (PP) sample | Everything is final | Yes |
 | Size set | All sizes grade correctly | Yes |
 
-A simple hoodie may only need a proto and a PP sample. A new pattern with several techniques can need every stage.
+A simple [hoodie](/products/category/mens-hoodies/) may only need a proto and a PP sample. A new pattern with several techniques can need every stage.
 
 ## What To Check When It Arrives
 

@@ -1,72 +1,51 @@
 ---
-import { PRODUCT_CATEGORIES, type ProductCategoryId } from '@/data/categories';
-import { categoryHref, taxonomy } from '@/lib/catalog';
+import { PRODUCT_CATEGORIES } from '@/data/categories';
+import { allProducts, liveCollections } from '@/lib/catalog';
+import { linkedStyles } from '@/lib/style-pages';
 
 export interface Props {
-  current?: ProductCategoryId;
-  currentSub?: string;
+  /** 当前页所属的产品分类 */
+  current?: string;
 }
 
-const { current, currentSub } = Astro.props;
-const subs = taxonomy.categories.find((c) => c.id === current)?.children ?? [];
-const links = [
-  { label: 'All Products', href: '/products/', active: !current },
-  ...PRODUCT_CATEGORIES.map((category) => ({
-    label: category.name,
-    href: category.href,
-    active: category.id === current,
-  })),
-];
+const { current } = Astro.props;
+const path = Astro.url.pathname;
+const groups = [
+  {
+    title: 'Categories',
+    links: [
+      { label: `All Products (${allProducts.length})`, href: '/products/', active: path === '/products/' },
+      ...PRODUCT_CATEGORIES.map((c) => ({ label: `${c.name} (${c.count})`, href: c.href, active: c.id === current })),
+    ],
+  },
+  { title: 'Popular Styles', links: linkedStyles.map((s) => ({ label: s.label, href: s.href, active: path === s.href })) },
+  {
+    title: 'Collections',
+    links: liveCollections.map((c) => ({ label: c.name, href: `/collections/${c.id}/`, active: path.startsWith(`/collections/${c.id}/`) })),
+  },
+].filter((g) => g.links.length > 0);
 ---
 
-<aside>
-  <h2 class="text-2xl font-bold text-ink lg:text-[27px]">Categories</h2>
-  <ul class="mt-4 grid grid-cols-2 gap-x-3 bg-surface-hover/40 lg:block">
-    {
-      links.map((link) => (
-        <li class="border-b border-border">
-          <a
-            href={link.href}
-            aria-current={link.active ? 'page' : undefined}
-            class="flex items-center gap-1.5 px-2 py-2.5 text-sm text-ink-muted transition-colors hover:text-accent aria-[current=page]:font-semibold aria-[current=page]:text-accent"
-          >
-            <span aria-hidden="true">&rsaquo;</span>
-            {link.label}
-          </a>
-          {link.active && subs.length > 0 && (
-            <ul class="pb-2 pl-6">
-              {subs.map((sub) => (
-                <li>
-                  <a
-                    href={categoryHref(sub.id)}
-                    aria-current={sub.id === currentSub ? 'page' : undefined}
-                    class="block py-1 text-xs text-ink-subtle transition-colors hover:text-accent aria-[current=page]:font-semibold aria-[current=page]:text-accent"
-                  >
-                    {sub.name} ({sub.count})
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )}
-        </li>
-      ))
-    }
-  </ul>
-
-  <h2 class="mt-8 text-2xl font-bold text-ink lg:text-[27px]">Collections</h2>
-  <ul class="mt-4 grid grid-cols-2 gap-x-3 bg-surface-hover/40 lg:block">
-    {
-      taxonomy.collections.map((collection) => (
-        <li class="border-b border-border">
-          <a
-            href={`/collections/${collection.id}/`}
-            class="flex items-center gap-1.5 px-2 py-2.5 text-sm text-ink-muted transition-colors hover:text-accent"
-          >
-            <span aria-hidden="true">&rsaquo;</span>
-            {collection.name}
-          </a>
-        </li>
-      ))
-    }
-  </ul>
+<aside class="space-y-8">
+  {
+    groups.map((group) => (
+      <div>
+        <h2 class="text-2xl font-bold text-ink lg:text-[27px]">{group.title}</h2>
+        <ul class="mt-4 grid grid-cols-2 gap-x-3 bg-surface-hover/40 lg:block">
+          {group.links.map((link) => (
+            <li class="border-b border-border">
+              <a
+                href={link.href}
+                aria-current={link.active ? 'page' : undefined}
+                class="flex items-center gap-1.5 px-2 py-2.5 text-sm text-ink-muted transition-colors hover:text-accent aria-[current=page]:font-semibold aria-[current=page]:text-accent"
+              >
+                <span aria-hidden="true">&rsaquo;</span>
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))
+  }
 </aside>

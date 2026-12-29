@@ -16,7 +16,7 @@ Some decisions are hard to make from a screen. Fabric weight, the exact shade of
 
 ### Start With The Rail
 
-We begin with finished garments instead of a presentation. Clients pull out the pieces they like, and a pattern soon appears: a certain fit, a weight of fabric, a type of decoration. That tells us more than a long brief.
+We begin with finished garments instead of a presentation. Clients pull out the [pieces they like](/products/), and a pattern soon appears: a certain fit, a weight of fabric, a type of decoration. That tells us more than a long brief.
 
 ### Compare Colors On Real Fabric
 
