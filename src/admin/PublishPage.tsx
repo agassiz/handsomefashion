@@ -1,4 +1,4 @@
-// 发布：提交到 GitHub 后每 10 秒查询一次构建状态，直到成功或失败；显示发布记录和导出备份。
+// 发布：提交到 GitHub 后每 10 秒查询一次构建状态，直到成功或失败；打开页面时补查之前没查完的记录；显示发布记录和导出备份。
 import { useEffect, useState } from 'preact/hooks';
 import { api, type PublishRecord, type Snapshot } from './api';
 import { translateError, useI18n, type MessageKey } from './i18n';
@@ -19,6 +19,7 @@ export function PublishPage(props: { data: Snapshot; onChanged: () => Promise<vo
   );
   const [state, setState] = useState<{ state: PublishRecord['status']; url: string | null } | null>(null);
   const [pollError, setPollError] = useState<unknown>(null);
+  const [historyError, setHistoryError] = useState<unknown>(null);
   const action = useAction();
 
   useEffect(() => {
@@ -48,6 +49,20 @@ export function PublishPage(props: { data: Snapshot; onChanged: () => Promise<vo
       clearTimeout(timer);
     };
   }, [activeId]);
+
+  // 发布后关掉页面或接着发布，较早的记录会停在“构建中”；最新一条由上面的轮询处理
+  useEffect(() => {
+    const unfinished = publish.history.slice(1).filter((h) => h.status === 'building');
+    if (unfinished.length === 0) return;
+    void (async () => {
+      try {
+        for (const h of unfinished) await api.publishStatus(h.id);
+        await props.onChanged();
+      } catch (e) {
+        setHistoryError(e);
+      }
+    })();
+  }, []);
 
   async function onPublish() {
     const result = await action.run(() => api.publish());
@@ -99,6 +114,7 @@ export function PublishPage(props: { data: Snapshot; onChanged: () => Promise<vo
             {t('exportAll')}
           </a>
         </div>
+        <ErrorBox error={historyError} />
         {publish.history.length === 0 ? (
           <p class="text-sm text-neutral-500">{t('none')}</p>
         ) : (

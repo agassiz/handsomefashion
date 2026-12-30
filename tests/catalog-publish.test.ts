@@ -269,17 +269,44 @@ test('构建状态汇总与写回', async () => {
 test('构建状态超过 30 分钟仍未出结果时记为失败，不再阻挡发布按钮', async () => {
   const db = await seededDb();
   await db.exec(`INSERT INTO publishes (status, commit_sha, created_at) VALUES ('building', 'abc', '2026-12-12T07:00:00.000Z')`);
-  let called = false;
   const github = fakeGitHub().client;
-  github.commitChecks = async () => {
-    called = true;
-    return { runs: [], statuses: [] };
-  };
+  github.commitChecks = async () => ({ runs: [], statuses: [] });
   const status = await refreshPublishStatus(asD1(db), github, 1, NOW);
   assert.deepEqual(status, { state: 'failure', url: null });
-  assert.equal(called, false);
   const row = await db.prepare('SELECT status, error FROM publishes WHERE id = 1').first<{ status: string; error: string }>();
   assert.deepEqual({ ...row }, { status: 'failure', error: 'build_status_timeout' });
+});
+
+test('超过 30 分钟才查询时，以 GitHub 上的实际构建结果为准', async () => {
+  const cloudflare = (status: string, conclusion: string | null) => ({
+    runs: [{ name: 'Cloudflare Pages', status, conclusion, html_url: null, details_url: 'u' }],
+    statuses: [],
+  });
+  const refresh = async (checks: Record<string, ReturnType<typeof cloudflare> | 'error'>) => {
+    const db = await seededDb();
+    await db.exec(`INSERT INTO publishes (status, commit_sha, created_at) VALUES ('building', 'abc', '2026-12-12T07:00:00.000Z')`);
+    const github = fakeGitHub().client;
+    github.commitChecks = async (sha: string) => {
+      const result = checks[sha];
+      if (result === 'error') throw new GitHubError('GitHub GET /check-runs 失败（401）', 401);
+      return result;
+    };
+    await refreshPublishStatus(asD1(db), github, 1, NOW);
+    return { ...(await db.prepare('SELECT status, error FROM publishes WHERE id = 1').first<{ status: string; error: string | null }>()) };
+  };
+
+  // 发布时页面被关掉，之后才回来查询
+  assert.deepEqual(await refresh({ abc: cloudflare('completed', 'success') }), { status: 'success', error: null });
+  assert.deepEqual(await refresh({ abc: cloudflare('completed', 'failure') }), { status: 'failure', error: null });
+  // 该提交的构建被后来的提交取代、状态停在进行中：分支最新提交已构建成功，内容已上线
+  assert.deepEqual(await refresh({ abc: cloudflare('in_progress', null), 'head-1': cloudflare('completed', 'success') }), {
+    status: 'success',
+    error: null,
+  });
+  // 最新提交失败不能说明这次发布的结果；令牌读不到状态时也不能一直阻挡发布按钮
+  const timeout = { status: 'failure', error: 'build_status_timeout' };
+  assert.deepEqual(await refresh({ abc: cloudflare('in_progress', null), 'head-1': cloudflare('completed', 'failure') }), timeout);
+  assert.deepEqual(await refresh({ abc: 'error' }), timeout);
 });
 
 test('没有待删图片时不读取内页 Markdown（节省外部请求）', async () => {

@@ -11,6 +11,7 @@ import {
   pageImageRefs,
   planImages,
   createGitHubClient,
+  GitHubError,
   summarizeChecks,
   type BuildState,
   type GitHubClient,
@@ -136,6 +137,24 @@ export async function runPublish(deps: PublishDeps): Promise<PublishResult> {
   }
 }
 
+/**
+ * 超时后再查一次实际结果：发布时页面可能早已关闭，构建其实已经完成。
+ * 提交的构建被后来的提交取代时，状态会一直停在进行中；分支最新提交包含这次发布，它构建成功即表示内容已上线。
+ * GitHub 读不到时按“没有结果”处理，由调用方记为超时，不阻挡下一次发布。
+ */
+async function lateBuildResult(github: GitHubClient, commitSha: string): Promise<{ state: BuildState; url: string | null }> {
+  try {
+    const own = summarizeChecks(await github.commitChecks(commitSha));
+    if (own.state !== 'building') return own;
+    const head = await github.headCommit();
+    const latest = summarizeChecks(await github.commitChecks(head.commitSha));
+    if (latest.state === 'success') return latest;
+  } catch (error) {
+    if (!(error instanceof GitHubError)) throw error;
+  }
+  return { state: 'building', url: null };
+}
+
 /** 查询构建结果；完成后写回发布记录，之后不再访问 GitHub */
 export async function refreshPublishStatus(
   db: D1Database,
@@ -153,7 +172,11 @@ export async function refreshPublishStatus(
     return { state: row.status === 'success' ? 'success' : 'failure', url: null };
   }
 
-  if (now.getTime() - new Date(row.created_at).getTime() > BUILD_TIMEOUT_MS) {
+  const timedOut = now.getTime() - new Date(row.created_at).getTime() > BUILD_TIMEOUT_MS;
+  const result = timedOut
+    ? await lateBuildResult(github, row.commit_sha)
+    : summarizeChecks(await github.commitChecks(row.commit_sha));
+  if (timedOut && result.state === 'building') {
     await db
       .prepare(`UPDATE publishes SET status = 'failure', error = ?1, finished_at = ?2 WHERE id = ?3`)
       .bind(BUILD_TIMEOUT_ERROR, now.toISOString(), publishId)
@@ -161,7 +184,6 @@ export async function refreshPublishStatus(
     return { state: 'failure', url: null };
   }
 
-  const result = summarizeChecks(await github.commitChecks(row.commit_sha));
   if (result.state !== 'building') {
     await db
       .prepare('UPDATE publishes SET status = ?1, finished_at = ?2 WHERE id = ?3')
