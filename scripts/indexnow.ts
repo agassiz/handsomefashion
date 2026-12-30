@@ -2,7 +2,7 @@
 // 校验文件 public/<key>.txt 按协议要求公开，不是密钥。
 import { readFileSync, readdirSync } from 'node:fs';
 
-const HOST = 'www.handsomefashion.cn';
+const HOST = 'www.handsomefashionfactory.com';
 const publicDir = new URL('../public/', import.meta.url);
 const keyFile = readdirSync(publicDir).find((name) => /^[0-9a-f]{32}\.txt$/.test(name));
 if (!keyFile) throw new Error('public 目录缺少 IndexNow 校验文件');

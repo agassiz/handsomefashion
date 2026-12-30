@@ -65,7 +65,7 @@ const redirectsFile = {
 };
 
 export default defineConfig({
-  site: process.env.SITE_URL || 'https://www.handsomefashion.cn',
+  site: process.env.SITE_URL || 'https://www.handsomefashionfactory.com',
   output: 'static',
   // Preact 只用于 /admin 后台；后台不进 sitemap
   integrations: [
