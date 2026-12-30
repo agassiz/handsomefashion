@@ -16,4 +16,4 @@ Our hoodie range covers pullover and zip-up styles in heavyweight cotton fleece,
 - **Artwork**: applique lettering, embroidery, graphic prints and rhinestone sleeves
 - **Finish**: distressed hems, custom zipper pulls, neck labels and hangtags
 
-Browse our [acid wash hoodies](/products/style/acid-wash-hoodies/) and [all hoodies](/products/category/mens-hoodies/), see current styles in our [Alibaba store](https://dghandsomefashion.en.alibaba.com/productgrouplist-969543060/Hoodies.html), or send us your artwork through the [Contact](/contact/) page.
+Browse our [acid wash hoodies](/products/style/acid-wash-hoodies/) and [all hoodies](/products/category/mens-hoodies/), or send us your artwork through the [Contact](/contact/) page.

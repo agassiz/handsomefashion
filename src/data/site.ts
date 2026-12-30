@@ -8,7 +8,7 @@ export interface SiteConfig {
   phone: string;
   whatsapp: string;
   whatsappHref: string;
-  /** 阿里巴巴国际站店铺 */
+  /** 阿里巴巴国际站店铺：页面上不放链接，只写进结构化数据，供搜索引擎识别同一家公司 */
   alibabaStoreHref: string;
   /** 联系页右栏的联系人卡片 */
   contactPerson: { name: string; role: string; wechat: string };

@@ -30,4 +30,4 @@ Snap color and finish can match the ribbing, the sleeves or your logo.
 
 [Chenille lettering](/products/style/chenille-varsity-jackets/), embroidered outlines and sleeve patches each need their own position and size. Mark them on a sketch or a reference photo.
 
-Browse our [varsity and bomber jackets](/products/category/mens-varsity/), see current jackets in our [Alibaba store](https://dghandsomefashion.en.alibaba.com/productgrouplist-968909009/Bomber_Varsity_Jacket.html), or [send us your design](/contact/).
+Browse our [varsity and bomber jackets](/products/category/mens-varsity/) or [send us your design](/contact/).

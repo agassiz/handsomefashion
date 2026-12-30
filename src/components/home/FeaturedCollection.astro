@@ -28,12 +28,7 @@ import SectionHeading from './SectionHeading.astro';
     <div class="section-copy mt-6 space-y-5 lg:space-y-6">
       {FEATURED_COLLECTION.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
     </div>
-    <a
-      href={FEATURED_COLLECTION.cta.href}
-      target="_blank"
-      rel="noopener noreferrer"
-      class="section-link mt-6 lg:mt-9"
-    >
+    <a href={FEATURED_COLLECTION.cta.href} class="section-link mt-6 lg:mt-9">
       {FEATURED_COLLECTION.cta.label}
     </a>
   </div>
@@ -43,7 +38,7 @@ import SectionHeading from './SectionHeading.astro';
   <div class="site-container grid grid-cols-2 gap-x-3 gap-y-5 lg:grid-cols-4 lg:gap-[26px]">
     {
       FEATURED_COLLECTION.items.map((item) => (
-        <a href={item.href} target="_blank" rel="noopener noreferrer" class="group block text-white">
+        <a href={item.href} class="group block text-white">
           <span class="block overflow-hidden">
             <Image
               src={item.image}

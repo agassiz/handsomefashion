@@ -1,5 +1,4 @@
 import type { ImageMetadata } from 'astro';
-import { SITE_CONFIG } from './site';
 
 import heroVarsityJackets from '@/assets/images/hero/home-varsity-jackets.jpg';
 import heroHoodieSets from '@/assets/images/hero/home-hoodie-sets.jpg';
@@ -47,7 +46,7 @@ export interface CaseOverviewItem {
   imageAlt: string;
 }
 
-export interface FeaturedStoreItem {
+export interface FeaturedItem {
   title: string;
   href: string;
   image: ImageMetadata;
@@ -163,34 +162,34 @@ export const FEATURED_COLLECTION = {
     'Chenille patches, applique lettering, striped ribbing and custom snaps can be mixed on one jacket, so each drop carries its own identity.',
     'Every style can be adapted with your colors, logo, lining and labels, starting from 50 pieces per style and color.',
   ],
-  cta: { label: 'View More Jackets', href: `${SITE_CONFIG.alibabaStoreHref}productgrouplist-968909009/Bomber_Varsity_Jacket.html` },
+  cta: { label: 'View More Jackets', href: '/products/category/mens-varsity/' },
   image: jacketsBanner,
   imageAlt: 'Three models in black, navy and cream varsity jackets against a concrete wall',
   bannerTitle: 'Varsity & Bomber Jackets',
   bannerCaption: 'Custom logo, color, fabric and private label.',
-  /** 阿里巴巴国际站在售款，点击跳转到店铺商品页 */
+  /** 图片是代表款，点击进入对应的产品分类 */
   items: [
     {
       title: 'Black & Ivory Varsity Jacket',
-      href: 'https://www.alibaba.com/product-detail/Private-Label-Varsity-Jacket-Men-Black_1601869507175.html',
+      href: '/products/category/mens-varsity/',
       image: jacketVarsity,
     },
     {
       title: 'Olive Corduroy Collar Bomber',
-      href: 'https://www.alibaba.com/product-detail/Private-Label-Bomber-Jacket-Mens-Olive_1601866756837.html',
+      href: '/products/category/mens-varsity/',
       image: jacketOlive,
     },
     {
       title: 'Washed Light Blue Bomber',
-      href: 'https://www.alibaba.com/product-detail/Bomber-Jacket-Manufacturer-Mens-Retro-Light_1601866881078.html',
+      href: '/products/category/mens-varsity/',
       image: jacketBlue,
     },
     {
       title: 'Dark Brown Faux Leather Bomber',
-      href: 'https://www.alibaba.com/product-detail/Custom-Bomber-Jacket-Men-Dark-Brown_1601871101717.html',
+      href: '/products/category/mens-leather/',
       image: jacketBrown,
     },
-  ] satisfies FeaturedStoreItem[],
+  ] satisfies FeaturedItem[],
 };
 
 export const MISSION = {
