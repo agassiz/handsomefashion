@@ -12,7 +12,7 @@ The same artwork can look completely different depending on how it is applied. H
 
 ### Embroidery
 
-Stitched detail with visible texture. It suits chest lettering, shoulder motifs and artwork that follows a neckline, like the feather design shown above.
+Stitched detail with visible texture. It suits chest lettering, shoulder motifs and artwork that follows a neckline, like the feather design shown above. Browse our [embroidered hoodies](/products/style/embroidered-hoodies/) for more placements.
 
 ### Chenille And Applique
 
@@ -24,7 +24,7 @@ The best choice for full-color artwork, large back graphics and cracked vintage 
 
 ### Rhinestones
 
-Scatter stones across the body or concentrate them on the hood and sleeves. Tell us the stone color, spacing and the panels you want to cover.
+Scatter stones across the body or concentrate them on the hood and sleeves. Tell us the stone color, spacing and the panels you want to cover. See examples on our [rhinestone and studded hoodies](/products/style/rhinestone-studded-hoodies/).
 
 ### Check It On A Sample
 

@@ -1,10 +1,15 @@
 ---
-title: Star Private Customization Program
-subtitle: Bespoke capsule development for creators, artists, athletes, and flagship streetwear collectives.
+title: Private Label Clothing Manufacturer
+subtitle: Your logo, labels and packaging on streetwear made to order, from 50 pieces per style and color.
 section: service
 heroImage: ../../../assets/images/hero/slide-3.jpg
-seoDescription: Custom private label streetwear capsule manufacturing with low MOQs, exclusive patterns, and signature branded packaging.
+seoDescription: Private label streetwear manufacturer in Dongguan, China. Hoodies, jackets, tracksuits and tees with your labels and packaging. Low MOQ of 50 pcs per style.
 blocks:
+  - type: richText
+    title: How Private Label Works Here
+    paragraphs:
+      - Choose a style from our catalog or send your own design. We make it to order with your fabric, color and artwork, then finish it with your woven neck label, care label, hangtag and packaging.
+      - The minimum order is 50 pieces per style and color, split across your size range. Samples take 3-7 days after the artwork and measurements are confirmed, and bulk production takes 18-25 days.
   - type: zigzag
     eyebrow: EXCLUSIVE CAPSULES
     title: Turn Signatures & Concepts Into Limited Drops

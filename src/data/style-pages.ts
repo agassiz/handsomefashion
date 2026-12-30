@@ -190,4 +190,180 @@ export const STYLE_PAGES: Record<string, StylePageCopy> = {
     ],
     guides: ['embroidery-print-and-rhinestones', 'what-to-include-in-a-tech-pack'],
   },
+  'zip-up-hoodies': {
+    heading: 'Custom Zip-Up Hoodies',
+    label: 'Zip-Up Hoodies',
+    title: 'Custom Zip-Up Hoodies Manufacturer - MOQ 50',
+    description:
+      'Custom zip-up hoodies with your logo in cotton fleece and French terry. Screen print, applique, embroidery or acid wash. MOQ 50 pcs per style.',
+    intro: [
+      'A full zip changes how a hoodie is worn and how it is decorated. It layers easily over a tee, and the front becomes two panels, so the artwork has to work open as well as closed.',
+      'This is our largest hoodie group. Most styles are relaxed or oversized in cotton fleece and cotton-blend fleece, with some boxy and cropped shapes.',
+    ],
+    choices: [
+      { title: 'Zipper', text: 'Metal teeth look heavier and suit washed fabric. Nylon coil is lighter and more flexible. A two-way zip lets the wearer open the hem, and a custom puller is an easy place for your logo.' },
+      { title: 'Artwork across the zip', text: 'A graphic split by the zipper needs careful matching on both panels. If you want a simpler start, use the left chest, the sleeves or the back.' },
+      { title: 'Hood', text: 'A double-layer hood stands up better and hides the inside of the fabric. Check its shape with the zip fully closed, because that is where weak patterns show.' },
+    ],
+    faq: [
+      { question: 'What is the minimum order for custom zip-up hoodies?', answer: 'The minimum is 50 pieces per style and color, split across your size range.' },
+      { question: 'Can the zipper go all the way over the hood?', answer: 'It can be discussed as a custom pattern. Send a reference photo so we can confirm the construction and make a sample.' },
+      { question: 'How do you stop the front from waving?', answer: 'Waving usually comes from the fabric stretching while the zipper is sewn, or from shrinkage after washing. Check the front on a washed sample before you approve bulk production.' },
+    ],
+    guides: ['hoodie-fabric-weight-gsm-guide', 'acid-wash-garment-wash-pigment-dye'],
+  },
+  'embroidered-hoodies': {
+    heading: 'Custom Embroidered Hoodies',
+    label: 'Embroidered Hoodies',
+    title: 'Custom Embroidered Hoodies Manufacturer',
+    description:
+      'Custom embroidered hoodies with chest logos, raised script and back artwork. Pullover or zip-up in fleece and French terry. MOQ 50 pcs per style.',
+    intro: [
+      'Embroidery holds its color and texture for years, which makes a simple logo look more considered than a print of the same size. It is a strong choice for a brand mark you plan to repeat every season.',
+      'The styles below range from a small chest logo to raised script, tonal flames and a dragon across the back, on pullover and zip-up bodies.',
+    ],
+    choices: [
+      { title: 'Flat or raised', text: 'Flat stitching keeps small details readable. Raised embroidery uses foam under the thread, so it needs thick, simple letters.' },
+      { title: 'Size and stitch count', text: 'Cost follows the number of stitches more than the number of colors. A large filled shape can cost more than several small logos, and applique may be a better option.' },
+      { title: 'Backing', text: 'A backing keeps the fabric flat while it is stitched. Ask for a soft one, or a cover over the inside, when the logo sits against the skin.' },
+    ],
+    faq: [
+      { question: 'Can embroidery go on the front and back?', answer: 'Yes. Each position is quoted separately, so send the size of every logo with your artwork.' },
+      { question: 'What file do you need for embroidery?', answer: 'A vector file such as AI, EPS or PDF is best. The artwork is then converted into a stitch file, and you check the result on a sample.' },
+      { question: 'Will embroidery pucker the fabric?', answer: 'It can on thin fabric or with very dense stitching. A heavier fleece and the right backing reduce the risk.' },
+    ],
+    guides: ['embroidery-print-and-rhinestones', 'what-to-include-in-a-tech-pack'],
+  },
+  'rhinestone-studded-hoodies': {
+    heading: 'Custom Rhinestone & Studded Hoodies',
+    label: 'Rhinestone & Studded Hoodies',
+    title: 'Custom Rhinestone & Studded Hoodies Manufacturer',
+    description:
+      'Custom hoodies with rhinestones or metal studs on the chest, hood, pockets and sleeves, often over a washed fabric. MOQ 50 pcs per style.',
+    intro: [
+      'Stones and studs catch the light in a way that ink and thread cannot. Rhinestones sparkle, while metal studs give a flatter, tougher shine.',
+      'Metal studs appear on most of the hoodies below, usually along the sleeves and pockets, and a smaller group uses rhinestones. Many combine them with applique or a print, in an oversized fit.',
+    ],
+    choices: [
+      { title: 'Rhinestone or stud', text: 'Rhinestones suit scattered patterns and glowing outlines. Studs suit straight lines, pocket edges and lettering. Both can be used on one hoodie.' },
+      { title: 'Coverage', text: 'The number of stones drives the cost and the weight. Covering the sleeves or the hood first gives a strong effect without filling the whole body.' },
+      { title: 'Wash order', text: 'Stones and studs normally go on after a garment wash, so the finish stays bright. Tell us early if you want a worn metal look.' },
+    ],
+    faq: [
+      { question: 'Will the rhinestones fall off?', answer: 'Any stone can come loose with rough washing. Wash and rub a sample before approving bulk, and tell customers to wash the hoodie inside out in cold water.' },
+      { question: 'Can I choose the stone color and size?', answer: 'Yes. Send the color, the size and a layout drawing that shows the spacing, and we will confirm what is available.' },
+      { question: 'What is the minimum order?', answer: 'The minimum is 50 pieces per style and color.' },
+    ],
+    guides: ['embroidery-print-and-rhinestones', 'hoodie-fabric-weight-gsm-guide'],
+  },
+  'bomber-jackets': {
+    heading: 'Custom Bomber Jackets',
+    label: 'Bomber Jackets',
+    title: 'Custom Bomber Jackets With Logo - Manufacturer',
+    description:
+      'Custom bomber jackets with your logo in nylon, canvas, denim, faux leather and suede-look fabric. Your lining, ribbing and trims. MOQ 50 pcs per style.',
+    intro: [
+      'A bomber is defined by its short body, ribbed cuffs and hem, and a zip or snap front. Change the fabric and the same shape moves from a light flight jacket to a heavy winter piece.',
+      'The range below covers nylon, canvas and denim along with leather-look, PU and suede-look styles, mostly in a regular fit.',
+    ],
+    choices: [
+      { title: 'Shell fabric', text: 'Nylon is light and gives the classic flight look. Canvas and denim take a garment wash well. Faux leather and suede-look fabric feel dressier and need no wash effect.' },
+      { title: 'Lining and filling', text: 'An unpadded lining suits spring and layering. Padding adds warmth and volume, so measure the sample with the filling inside. A bright lining is a low-risk way to add your brand color.' },
+      { title: 'Collar and ribbing', text: 'A rib collar keeps the flight-jacket look, while corduroy or pile collars look warmer. Match the rib color to the shell for a clean finish, or contrast it for a team feel.' },
+    ],
+    faq: [
+      { question: 'What is the difference between a bomber and a varsity jacket?', answer: 'A varsity jacket usually has contrast sleeves, a snap front and patches. A bomber is often one color with a zip front and less decoration. The two can be mixed.' },
+      { question: 'Where can I place my logo?', answer: 'Common positions are the left chest, the sleeve and the back. Embroidery works on most shells, and an embossed logo is possible on faux leather.' },
+      { question: 'What is the minimum order for custom bomber jackets?', answer: 'The minimum is 50 pieces per style and color.' },
+    ],
+    guides: ['fall-outerwear-production-calendar', 'faux-leather-jacket-material-guide'],
+  },
+  'quarter-zip-sweatshirts': {
+    heading: 'Custom Quarter-Zip Sweatshirts',
+    label: 'Quarter-Zip Sweatshirts',
+    title: 'Custom Quarter-Zip Sweatshirts With Logo',
+    description:
+      'Custom quarter-zip and half-zip pullovers with your logo in fleece, sherpa, waffle and stretch knit. Embroidery or print. MOQ 50 pcs per style.',
+    intro: [
+      'A quarter-zip sits between a sweatshirt and a jacket. It looks tidy enough for work or travel, and the stand collar makes it warmer than a crewneck.',
+      'Styles include brushed fleece, sherpa, waffle knit and a few stretch performance knits, in regular, relaxed and oversized fits.',
+    ],
+    choices: [
+      { title: 'Zip length', text: 'A quarter zip opens to the upper chest and leaves more room for a front graphic. A half zip is easier to put on and vents better.' },
+      { title: 'Collar', text: 'The collar should stand up when closed and lie flat when open. A contrast lining shows only when unzipped, which is a subtle place for a second color.' },
+      { title: 'Fabric', text: 'Fleece and sherpa are warm and casual. Waffle knit adds texture at a lighter weight. A polyester-spandex knit suits sports and golf.' },
+    ],
+    faq: [
+      { question: 'Is a quarter-zip suitable for company or team orders?', answer: 'Yes. A small embroidered chest logo is the usual choice, and names or numbers can be discussed when you send the order list.' },
+      { question: 'Can the zipper match my brand color?', answer: 'Yes. Send a Pantone code for the tape and choose the teeth and puller finish. Check the color on the sample.' },
+      { question: 'What is the minimum order?', answer: 'The minimum is 50 pieces per style and color, split across your size range.' },
+    ],
+    guides: ['company-merch-employees-actually-wear', 'hoodie-fabric-weight-gsm-guide'],
+  },
+  'wide-leg-sweatpants': {
+    heading: 'Custom Wide-Leg & Baggy Sweatpants',
+    label: 'Wide-Leg & Baggy Sweatpants',
+    title: 'Custom Wide-Leg & Baggy Sweatpants Manufacturer',
+    description:
+      'Custom wide-leg and baggy sweatpants for men in fleece and French terry, plus nylon and woven pants. Leg prints, patches and washes. MOQ 50 pcs.',
+    intro: [
+      'A wide leg needs the right fabric to fall well. Too light and it clings, too heavy and it bunches at the ankle, so fabric and pattern should be chosen together.',
+      'Most of these are fleece or terry sweatpants with a relaxed fit and a print, patch or wash on the leg. A few nylon and woven pants use the same wide shape for warmer weather.',
+    ],
+    choices: [
+      { title: 'Leg opening', text: 'Give the hem width in your size chart, not just the word "wide". A few centimeters change how the pants sit on a shoe.' },
+      { title: 'Length', text: 'Baggy pants are often worn long and stacked. Decide whether the hem should touch the floor, and check it on a fit model wearing shoes.' },
+      { title: 'Leg artwork', text: 'Vertical prints and side panels suit a wide leg because there is space for them. Place the design with the pants worn, since folds hide part of it.' },
+    ],
+    faq: [
+      { question: 'Can I order a matching hoodie?', answer: 'Yes. Send both pieces together so the fabric can be cut from the same dye lot and the artwork can be balanced.' },
+      { question: 'Do the pants have pockets and a drawstring?', answer: 'Side pockets and a drawstring waist are common, and both can be changed. List the pocket type and cord finish in your tech pack.' },
+      { question: 'What is the minimum order?', answer: 'The minimum is 50 pieces per style and color.' },
+    ],
+    guides: ['what-to-include-in-a-tech-pack', 'build-a-capsule-from-one-fabric'],
+  },
+  'nylon-tracksuits': {
+    heading: 'Custom Nylon & Windbreaker Tracksuits',
+    label: 'Nylon Tracksuits',
+    title: 'Custom Nylon & Windbreaker Tracksuits',
+    description:
+      'Custom nylon tracksuits and windbreaker sets for men with contrast panels, piping and printed logos. Your colors and labels. MOQ 50 pcs per style.',
+    intro: [
+      'Nylon sets are light, pack small and have the crisp sound and shine of vintage sportswear. They sell in seasons when fleece is too warm.',
+      'Color blocking and piping do most of the work here. About half of the styles are plain dyed with contrast panels, and the others add screen-printed logos or racing graphics.',
+    ],
+    choices: [
+      { title: 'Surface', text: 'A crinkled or matte nylon hides creases and looks relaxed. A smooth, shiny one shows color strongly but also shows every fold.' },
+      { title: 'Lining', text: 'A mesh lining stops the fabric from sticking to the skin. Leaving it out saves weight and cost, so test both on a sample.' },
+      { title: 'Panels and piping', text: 'Every extra panel adds cutting and sewing time. Choose the lines people will see from a distance, and keep the rest simple.' },
+    ],
+    faq: [
+      { question: 'Are these tracksuits waterproof?', answer: 'Do not assume so. Nylon blocks some wind and light rain, but waterproofing needs a coating and sealed seams. Tell us if you need a specific finish.' },
+      { question: 'Can I sell the jacket and pants separately?', answer: 'Yes. Give us the quantity and size breakdown for each piece when you ask for a quote.' },
+      { question: 'How long does production take?', answer: 'Samples usually take 3-7 days after the details are confirmed. Bulk production takes 18-25 days, and shipping is separate.' },
+    ],
+    guides: ['build-a-capsule-from-one-fabric', 'how-to-read-a-clothing-factory-quote'],
+  },
+  'oversized-t-shirts': {
+    heading: 'Custom Oversized T-Shirts',
+    label: 'Oversized T-Shirts',
+    title: 'Custom Oversized T-Shirt Manufacturer - MOQ 50',
+    description:
+      'Custom oversized and boxy T-shirts for streetwear brands in cotton jersey, waffle knit and mesh. Print, embroidery or wash. MOQ 50 pcs per style.',
+    intro: [
+      'An oversized tee is a pattern, not a regular tee in a bigger size. The shoulder drops, the sleeve widens and the body gets broader without becoming much longer.',
+      'Most styles below are cotton jersey with a screen print. You will also find faded washes, layered sleeves, football-style mesh and a few long sleeves.',
+    ],
+    choices: [
+      { title: 'Oversized or boxy', text: 'Oversized adds room everywhere and drapes past the hip. Boxy is wide but shorter, with a squarer outline that works well with baggy pants.' },
+      { title: 'Fabric weight', text: 'A firm, heavier jersey keeps the shape. A light one collapses and looks like the wrong size. Ask for swatches and compare them on the body.' },
+      { title: 'Collar', text: 'A wide body needs a solid neck. A thicker, tighter rib stops the collar from stretching and makes the tee look more premium.' },
+    ],
+    faq: [
+      { question: 'How should I build the size chart?', answer: 'Start from a tee you like and measure chest width, body length, shoulder and sleeve. Then we can grade the other sizes from that base.' },
+      { question: 'Can I order acid wash oversized tees?', answer: 'Yes. Some styles here already use an acid wash. Approve a light and a dark shade limit, because each piece comes out slightly different.' },
+      { question: 'What is the minimum order?', answer: 'The minimum is 50 pieces per style and color, split across your size range.' },
+    ],
+    guides: ['acid-wash-garment-wash-pigment-dye', 'what-to-include-in-a-tech-pack'],
+  },
 };

@@ -61,4 +61,4 @@ No. It is light, and it works well for warm climates and layering. It will not g
 
 Yes, but the pattern may need changes. Heavier fabric takes up more room in the seams and drapes differently, so sample both.
 
-See our [custom hoodies](/products/category/mens-hoodies/), [sweatshirts](/products/category/mens-sweatshirts/) and [sweat sets](/products/category/mens-sets/), or [ask for fabric advice](/contact/).
+See our [custom hoodies](/products/category/mens-hoodies/), [zip-up hoodies](/products/style/zip-up-hoodies/), [sweatshirts](/products/category/mens-sweatshirts/) and [sweat sets](/products/category/mens-sets/), or [ask for fabric advice](/contact/).

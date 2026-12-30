@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import preact from '@astrojs/preact';
 import tailwindcss from '@tailwindcss/vite';
+import { matchesStyle } from './src/lib/style-match.mjs';
 
 const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
 
@@ -17,7 +18,7 @@ const noIndexPages = readdirSync(new URL(PAGES_DIR, import.meta.url), { recursiv
   .map((name) => `/${name.slice(0, -3)}/`);
 const styleRules = JSON.parse(read('./src/data/style-rules.json'));
 const thinStyles = styleRules.styles
-  .filter((s) => products.filter((p) => p.subcategory === s.subcategory && p.attrs[s.attr] === s.value).length < styleRules.minProducts)
+  .filter((s) => products.filter((p) => matchesStyle(s, p)).length < styleRules.minProducts)
   .map((s) => `/products/style/${s.id}/`);
 const excluded = new Set(['/wishlist/', ...noIndexPages, ...thinStyles]);
 

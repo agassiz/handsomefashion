@@ -52,6 +52,12 @@ const specRows: { label: string; value: string; href?: string }[] = [
   ...product.specs,
 ];
 
+// 搜索结果里的标题和描述：买家按 “custom + 款式” 搜索；页面大标题保持原样
+const MAX_DESCRIPTION_LENGTH = 160;
+const seoTitle = `Custom ${product.title}`;
+const longDescription = `${product.summary} Your logo, colors and labels. MOQ ${product.moq}.`;
+const seoDescription = longDescription.length <= MAX_DESCRIPTION_LENGTH ? longDescription : product.summary;
+
 const ld = productLd(
   {
     slug: product.slug,
@@ -73,7 +79,7 @@ const ld = productLd(
 );
 ---
 
-<BaseLayout title={product.title} description={product.summary} ogImage={ogImage.src}>
+<BaseLayout title={seoTitle} description={seoDescription} ogImage={ogImage.src}>
   <JsonLd slot="head" data={ld} />
   <Breadcrumb
     crumbs={[

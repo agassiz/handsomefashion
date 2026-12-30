@@ -1,9 +1,9 @@
 ---
-title: Streetwear OEM & ODM Solutions
+title: Cut And Sew & OEM Clothing Manufacturer
 subtitle: Tailored production programs designed around your brand's volume stage, drop cadence, and creative complexity.
 section: service
 heroImage: ../../../assets/images/hero/slide-3.jpg
-seoDescription: Compare low-MOQ Private Label blocks, full Cut & Sew OEM workflows, and turnkey creator capsule solutions at Handsome Fashion.
+seoDescription: Cut and sew streetwear manufacturer in China. Compare low MOQ private label, full OEM production and creator capsules, with samples in 3-7 days.
 blocks:
   - type: grid
     eyebrow: SOLUTIONS BY BRAND STAGE

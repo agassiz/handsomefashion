@@ -1,8 +1,8 @@
 ---
-title: Transparent Price Explanation
+title: Custom Clothing Manufacturing Cost & MOQ
 subtitle: Understand how fabric GSM, craft complexity, trim tooling, and order quantity shape your garment unit cost.
 section: service
-seoDescription: Detailed breakdown of custom streetwear manufacturing pricing, sampling fees, MOQ tiers, and craft costing factors.
+seoDescription: What decides the cost of custom clothing, from fabric GSM and print to order quantity. See sample fees and how the unit price changes from 50 to 500 pcs.
 blocks:
   - type: grid
     eyebrow: COST DRIVERS

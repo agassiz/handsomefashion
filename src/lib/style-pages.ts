@@ -2,24 +2,29 @@
 import { getEntry } from 'astro:content';
 import rules from '../data/style-rules.json';
 import { STYLE_PAGES, type StylePageCopy } from '../data/style-pages';
-import { productsInCategory, type Product } from './catalog';
+import { allProducts, type Product } from './catalog';
+import { matchesStyle, ruleCategories, type StyleRule } from './style-match.mjs';
 
 export interface StylePage extends StylePageCopy {
   id: string;
+  /** 主分类 */
   subcategory: string;
+  /** 产品来自哪些分类（含主分类） */
+  subcategories: string[];
   href: string;
   products: Product[];
   indexable: boolean;
 }
 
-export const stylePages: StylePage[] = rules.styles.map((rule) => {
+export const stylePages: StylePage[] = (rules.styles as StyleRule[]).map((rule) => {
   const copy = STYLE_PAGES[rule.id];
   if (!copy) throw new Error(`专题 ${rule.id} 缺少文案：请补充 src/data/style-pages.ts`);
-  const products = productsInCategory(rule.subcategory).filter((p) => p.attrs[rule.attr] === rule.value);
+  const products = allProducts.filter((p) => matchesStyle(rule, p));
   return {
     ...copy,
     id: rule.id,
     subcategory: rule.subcategory,
+    subcategories: ruleCategories(rule),
     href: `/products/style/${rule.id}/`,
     products,
     indexable: products.length >= rules.minProducts,
@@ -27,7 +32,7 @@ export const stylePages: StylePage[] = rules.styles.map((rule) => {
 });
 
 export const linkedStyles = stylePages.filter((s) => s.indexable);
-export const stylesInCategory = (id: string) => linkedStyles.filter((s) => s.subcategory === id);
+export const stylesInCategory = (id: string) => linkedStyles.filter((s) => s.subcategories.includes(id));
 export const stylesOfProduct = (slug: string) => linkedStyles.filter((s) => s.products.some((p) => p.slug === slug));
 
 /** 读取指南；文件名写错时让构建失败，不输出失效链接 */

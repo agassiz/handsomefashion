@@ -34,7 +34,7 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
   },
   'mens-sweatshirts': {
     heading: "Custom Men's Sweatshirts",
-    title: 'Custom Sweatshirts Manufacturer - Crewneck & Half-Zip',
+    title: 'Custom Sweatshirts Manufacturer - Crew & Quarter-Zip',
     description:
       'Custom crewneck, quarter-zip and polo-collar sweatshirts in fleece, waffle knit and French terry. Your print, embroidery and labels. MOQ 50 pcs.',
     guide: 'hoodie-fabric-weight-gsm-guide',
@@ -88,13 +88,13 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
     ],
   },
   'mens-sets': {
-    heading: 'Custom Tracksuits & Sweat Sets',
-    title: 'Custom Tracksuits Manufacturer - Sweat & Track Sets',
+    heading: 'Custom Tracksuits & Sweatsuits',
+    title: 'Custom Tracksuit & Sweatsuit Manufacturer',
     description:
-      'Custom hoodie-and-pants sets, nylon tracksuits and velour sets with print, embroidery or applique on both pieces. MOQ 50 pcs per style.',
+      'Custom sweatsuits, hoodie and sweatpants sets, and nylon tracksuits with print, embroidery or applique on both pieces. MOQ 50 pcs per style.',
     guide: 'hoodie-fabric-weight-gsm-guide',
     intro: [
-      'Matching hoodie-and-pants sets, crewneck sweat sets and zip-up tracksuits. Choose cotton or cotton-blend fleece for a heavier set, or nylon for a lighter track style.',
+      'Matching hoodie and sweatpants sets, crewneck sweatsuits and zip-up tracksuits. Choose cotton or cotton-blend fleece for a heavier set, or nylon for a lighter track style.',
       'Artwork can run across both the top and the pants in screen print, embroidery, applique or chenille. The minimum order is 50 pieces per style, with bulk production in 18-25 days.',
     ],
   },

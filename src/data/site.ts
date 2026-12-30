@@ -49,8 +49,8 @@ export const SITE_CONFIG: SiteConfig = {
   audit: 'amfori BSCI social audit by SGS on 6 February 2026, valid until 12 February 2027',
   seo: {
     titleSuffix: ' | Handsome Fashion',
-    defaultTitle: 'Handsome Fashion | Custom Streetwear & Private Label Manufacturer',
+    defaultTitle: 'Custom Streetwear Manufacturer in China | Handsome Fashion',
     defaultDescription:
-      'Custom streetwear manufacturer specializing in varsity and bomber jackets, heavyweight hoodies, washed tees, private label trims, and flexible OEM/ODM production.',
+      'Dongguan streetwear factory for private label brands: custom hoodies, varsity jackets, tracksuits and tees with your logo and labels. MOQ 50 pcs per style.',
   },
 };

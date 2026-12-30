@@ -1,13 +1,21 @@
 {
   "minProducts": 12,
   "styles": [
-    { "id": "chenille-varsity-jackets", "subcategory": "mens-varsity", "attr": "craft", "value": "Chenille Patch" },
-    { "id": "faux-leather-varsity-jackets", "subcategory": "mens-varsity", "attr": "fabric", "value": "PU Leather" },
-    { "id": "screen-print-hoodies", "subcategory": "mens-hoodies", "attr": "craft", "value": "Screen Print" },
-    { "id": "applique-hoodies", "subcategory": "mens-hoodies", "attr": "craft", "value": "Applique" },
-    { "id": "acid-wash-hoodies", "subcategory": "mens-hoodies", "attr": "craft", "value": "Acid Wash" },
-    { "id": "distressed-faux-leather-jackets", "subcategory": "mens-leather", "attr": "craft", "value": "Distressed Finish" },
-    { "id": "printed-tracksuits-sweat-sets", "subcategory": "mens-sets", "attr": "craft", "value": "Screen Print" },
-    { "id": "graphic-tees", "subcategory": "mens-tees", "attr": "craft", "value": "Screen Print" }
+    { "id": "chenille-varsity-jackets", "subcategory": "mens-varsity", "attrs": { "craft": ["Chenille Patch"] } },
+    { "id": "faux-leather-varsity-jackets", "subcategory": "mens-varsity", "attrs": { "fabric": ["PU Leather"] } },
+    { "id": "bomber-jackets", "subcategory": "mens-varsity", "alsoIn": ["mens-leather", "mens-outerwear"], "titleWords": ["bomber"] },
+    { "id": "zip-up-hoodies", "subcategory": "mens-hoodies", "titleWords": ["zip"] },
+    { "id": "screen-print-hoodies", "subcategory": "mens-hoodies", "attrs": { "craft": ["Screen Print"] } },
+    { "id": "applique-hoodies", "subcategory": "mens-hoodies", "attrs": { "craft": ["Applique"] } },
+    { "id": "embroidered-hoodies", "subcategory": "mens-hoodies", "attrs": { "craft": ["Embroidery"] } },
+    { "id": "acid-wash-hoodies", "subcategory": "mens-hoodies", "attrs": { "craft": ["Acid Wash"] } },
+    { "id": "rhinestone-studded-hoodies", "subcategory": "mens-hoodies", "textWords": ["rhinestone", "stud"] },
+    { "id": "quarter-zip-sweatshirts", "subcategory": "mens-sweatshirts", "titleWords": ["quarter-zip", "quarter zip", "half-zip", "half zip"] },
+    { "id": "distressed-faux-leather-jackets", "subcategory": "mens-leather", "attrs": { "craft": ["Distressed Finish"] } },
+    { "id": "printed-tracksuits-sweat-sets", "subcategory": "mens-sets", "attrs": { "craft": ["Screen Print"] } },
+    { "id": "nylon-tracksuits", "subcategory": "mens-sets", "attrs": { "fabric": ["Nylon"] } },
+    { "id": "wide-leg-sweatpants", "subcategory": "mens-pants", "titleWords": ["wide", "baggy"] },
+    { "id": "oversized-t-shirts", "subcategory": "mens-tees", "attrs": { "fit": ["Oversized", "Boxy"] }, "titleWords": ["tee"] },
+    { "id": "graphic-tees", "subcategory": "mens-tees", "attrs": { "craft": ["Screen Print"] } }
   ]
 }
