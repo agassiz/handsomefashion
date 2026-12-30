@@ -44,8 +44,12 @@ const retiredRedirects = [
     .map(([slug, sub]) => [`/products/${slug}`, usedIds.has(sub) ? `/products/category/${sub}/` : '/products/']),
   ...retired.posts.filter((id) => !postDates.has(`/blog/${id}/`)).map((id) => [`/blog/${id}`, '/blog/']),
 ];
-// 前台只有一层分类：大类、空分类和空合集没有页面，旧网址（含翻页）跳到产品列表
+// 前台只有一层分类：大类、空分类和空合集没有页面，旧网址（含翻页）跳到产品列表。
+// 后台已删除的分类不在 taxonomy 里，由 retired.categories 补上；同名分类重新有产品后不再跳转。
 const emptyListings = [
+  ...retired.categories
+    .filter((id) => !usedIds.has(id) && !taxonomy.categories.some((c) => c.id === id || c.children.some((s) => s.id === id)))
+    .map((id) => `/products/category/${id}`),
   ...taxonomy.categories.flatMap((c) => [c.id, ...c.children.map((s) => s.id).filter((id) => !usedIds.has(id))]).map((id) => `/products/category/${id}`),
   ...taxonomy.collections.filter((c) => !usedIds.has(c.id)).map((c) => `/collections/${c.id}`),
 ];
